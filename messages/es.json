@@ -222,7 +222,9 @@
     "clusterMessage": "Ver este Cluster en la aplicación Spektt.",
     "showdownMessage": "Ver este Showdown en la aplicación Spektt.",
     "collectionMessage": "Ver esta colección en la aplicación Spektt.",
-    "articleMessage": "Lee este artículo en la aplicación Spektt."
+    "articleMessage": "Lee este artículo en la aplicación Spektt.",
+    "collabInviteTitle": "Te han invitado a colaborar",
+    "collabInviteMessage": "Un creador te dio crédito en su publicación. Descarga Spektt, regístrate y vuelve a abrir este enlace en tu teléfono para aceptar."
   },
   "featured": {
     "title": "Cómo Spektt destaca a los creadores",

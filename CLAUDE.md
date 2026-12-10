@@ -179,7 +179,7 @@ User taps spektt.com/profile/kaycee
   dev/preview middleware locally
 - Mobile app `app.config.js` — `associatedDomains` (iOS) + `intentFilters` (Android)
 
-**Slug URLs:** `/profile/{username}` · `/c/{clusterSlug}` · `/s/{showdownSlug}` · `/col/{collectionSlug}`
+**Slug URLs:** `/profile/{username}` · `/c/{clusterSlug}` · `/s/{showdownSlug}` · `/col/{collectionSlug}` · `/i/{code}` (a collab invite link — single-use; the page never shows the code and is `noindex`)
 
 These are also the app's OWN route segments as of 2026-08-28 — `(protected)/s/[slug]` etc.
 Expo Router resolves an incoming link itself, and when the shapes disagreed it pushed an
