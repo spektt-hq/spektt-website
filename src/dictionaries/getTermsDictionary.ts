@@ -1,3 +1,4 @@
+import type { LegalDocData } from '@/components/legal/legal-doc'
 import type { Locale } from './locales'
 
 const dictionaries = {
@@ -8,8 +9,8 @@ const dictionaries = {
   ar: () => import('../../messages/legal/terms-ar.json').then((m) => m.default),
 }
 
-export async function getTermsDictionary(locale: Locale) {
-  return dictionaries[locale]()
+export async function getTermsDictionary(locale: Locale): Promise<LegalDocData> {
+  return (await dictionaries[locale]()) as LegalDocData
 }
 
 export type TermsDictionary = Awaited<ReturnType<typeof getTermsDictionary>>

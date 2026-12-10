@@ -1,600 +1,221 @@
 {
   "pageTitle": "Política de Privacidade",
-  "effectiveDate": "Data de Vigência: July 30th, 2026",
-  "lastUpdated": "Última Atualização: November 26th, 2026",
-  "intro": "Spektt (\"nós\", \"nosso\" ou \"nos\") é operado pela Axlume Tech Limited, uma empresa registrada na República Federal da Nigéria. Estamos comprometidos em proteger sua privacidade. Esta Política de Privacidade explica quais informações pessoais coletamos, como as usamos, com quem as compartilhamos e seus direitos em relação aos seus dados ao usar o aplicativo móvel Spektt (\"App\") e serviços relacionados em spektt.com. Ao criar uma conta ou usar o App, você concorda com a coleta e o uso de suas informações conforme descrito aqui.",
-  "toc": {
-    "title": "Índice",
-    "items": [
-      "1. Quem Somos",
-      "2. Informações que Coletamos",
-      "3. Como Usamos Suas Informações",
-      "4. Compartilhamento de Suas Informações",
-      "5. Mensagens Diretas",
-      "6. Clusters (Grupos Comunitários)",
-      "7. Showdowns e Pagamentos de Prêmios",
-      "8. Privacidade Infantil",
-      "9. Seus Direitos",
-      "10. Retenção de Dados",
-      "11. Segurança de Dados",
-      "12. Transferências Internacionais de Dados",
-      "13. Base Legal para Processamento",
-      "14. Links de Terceiros",
-      "15. Alterações nesta Política de Privacidade",
-      "16. Contato"
-    ]
-  },
-  "s1": {
-    "heading": "1. QUEM SOMOS",
-    "body": "Spektt é uma plataforma de comunidade criativa criada para fotógrafos, videomakers, animadores 3D, engenheiros de som, artistas digitais e outros criativos, e para as marcas que patrocinam os seus Showdowns.",
-    "legalEntity": "Entidade Legal: Axlume Tech Limited",
-    "registration": "Registro: Corporate Affairs Commission (CAC), República Federal da Nigéria",
-    "contactLabel": "Contato:",
-    "contactItems": [
-      "Geral: hello@spektt.com",
-      "Suporte: support@spektt.com",
-      "Solicitações de privacidade: legal@spektt.com (linha de assunto: \"Privacy Request\")",
-      "Website: spektt.com"
-    ],
-    "taxId": "Número de Identificação Fiscal: 2623715363203"
-  },
-  "s2": {
-    "heading": "2. INFORMAÇÕES QUE COLETAMOS",
-    "s2_1_heading": "2.1 Informações que Você Fornece Diretamente",
-    "accountHeading": "Conta e Identidade",
-    "accountItems": [
-      "Nome completo e nome de usuário (identificador exclusivo)",
-      "Endereço de e-mail e senha (a senha é criptografada pelo Firebase Authentication — nunca a armazenamos em texto simples)",
-      "Foto de perfil (avatar)",
-      "Data de nascimento (necessária para verificação de idade, elegibilidade para Showdown e conformidade legal)",
-      "Categoria / função criativa (ex.: fotógrafo, videomaker, animador 3D)",
-      "Texto de localização exibido (a cidade ou região que você escolhe mostrar em seu perfil)",
-      "País e região (códigos ISO — derivados da sua localização GPS durante o onboarding)"
-    ],
-    "contentHeading": "Conteúdo Criativo",
-    "contentItems": [
-      "Fotos e vídeos que você envia, incluindo legendas, descrições e tags",
-      "Comentários e respostas que você publica nos uploads de outros usuários",
-      "Coleções e seleções Spotlight"
-    ],
-    "contestHeading": "Participação em Concursos e Showdown",
-    "contestItems": [
-      "Entradas de concursos enviadas para Showdowns",
-      "Votos que você dá em entradas de concursos",
-      "Se você participar de um Showdown apresentado por uma marca, essa marca vê os totais (participações, visualizações, votos após os resultados e quantos participantes há por cidade, pela localização do seu perfil), nunca o seu nome nem o seu voto",
-      "Pontuações de jurados (se você for designado como jurado em um Premium Showdown)",
-      "Detalhes de pagamento de prêmio: Se você ganhar um Premium Showdown com prêmio em dinheiro, coletamos o nome do seu banco, número da conta, nome da conta e Tax ID opcional exclusivamente para pagar seu prêmio. Esses dados são armazenados apenas pelo tempo necessário para concluir o pagamento e cumprir as regulamentações financeiras e fiscais nigerianas."
-    ],
-    "clustersHeading": "Clusters",
-    "clustersItems": [
-      "Clusters que você cria ou aos quais se junta, sua função e data de entrada",
-      "Publicações que você faz dentro de um Cluster",
-      "Ações de moderação que você realiza como administrador ou moderador (banimentos, suspensões, remoções de conteúdo)"
-    ],
-    "dmHeading": "Mensagens Diretas",
-    "dmItems": [
-      "O conteúdo das mensagens que você envia e recebe",
-      "O texto da solicitação de mensagem (primeira mensagem ao iniciar uma conversa)",
-      "Metadados da conversa: identidades dos participantes, timestamps, status de leitura, contagens de não lidas e status da conversa"
-    ],
-    "subsHeading": "Assinaturas",
-    "subsItems": [
-      "Status da assinatura Spektt Pro, datas de início e expiração",
-      "O processamento de pagamentos é tratado inteiramente pela Apple (App Store) ou Google (Google Play) e RevenueCat. Nunca recebemos ou armazenamos o número do seu cartão ou endereço de cobrança."
-    ],
-    "feedbackHeading": "Feedback e suporte",
-    "feedbackItems": [
-      "Feedback e relatórios de bugs que você envia pelo App",
-      "Mensagens que você nos envia por e-mail (support@spektt.com ou legal@spektt.com)"
-    ],
-    "reportsHeading": "Denúncias e recursos",
-    "reportsItems": [
-      "Denúncias que você envia sobre outros usuários, uploads ou Clusters, com o motivo e os detalhes que você adicionar",
-      "Recursos que você envia se sua conta for suspensa"
-    ],
-    "s2_2_heading": "2.2 Informações que Coletamos Automaticamente",
-    "locationHeading": "Dados de Localização",
-    "locationItems": [
-      "A localização aproximada do seu dispositivo, coletada uma única vez durante o onboarding com sua permissão e convertida em cidade, região e país. Não solicitamos sua localização precisa e as coordenadas brutas não são armazenadas.",
-      "Endereço IP público — armazenado apenas como hash SHA-256 para detecção de fraude e prevenção de manipulação de votos. O IP bruto nunca é armazenado.",
-      "O país de onde vem sua conexão com a internet, verificado apenas quando você reivindica um prêmio em dinheiro, para confirmar que você é elegível. Ele é identificado em nossos próprios servidores a partir do seu endereço IP público; guardamos apenas o país e nunca armazenamos o IP."
-    ],
-    "deviceHeading": "Dados do Dispositivo e Técnicos",
-    "deviceItems": [
-      "Tipo de dispositivo, sistema operacional, versão do SO, versão do aplicativo, preferência de idioma",
-      "Verificação do app autêntico: seu telefone pede ao Google Play Integrity (Android) ou ao Apple DeviceCheck (iOS) que confirme que as solicitações vêm do app autêntico do Spektt em um dispositivo real. Recebemos apenas esse veredito — não seus contatos, arquivos ou outros dados pessoais.",
-      "Proteção contra dispositivos banidos: guardamos um sinal do dispositivo para que um telemóvel usado por uma conta banida permanentemente não possa simplesmente ser usado para voltar, e para limitar contas falsas. Nunca é usado para publicidade. Se uma conta for banida permanentemente por uma violação grave das nossas Diretrizes da comunidade, os dispositivos em que foi usada deixam de poder ser usados com o Spektt; o banimento é levantado se um recurso for aceite."
-    ],
-    "gamificationHeading": "Dados de Gamificação e Engajamento",
-    "gamificationItems": [
-      "XP ganho, nível atual, categoria, badges conquistados",
-      "Totais semanais e mensais de XP, total de visualizações, votos recebidos e dados",
-      "O número de visualizações e votos que seu trabalho recebeu de outras contas com e-mail verificado e em situação regular, e de membros que seu Cluster ganhou (usado para conceder XP e badges)",
-      "Visualizações, curtidas e comentários que seus uploads recebem"
-    ],
-    "notifHeading": "Tokens de Notificação Push",
-    "notifItems": [
-      "Tokens push (por dispositivo, para entrega de notificações push): um token do Firebase Cloud Messaging no Android e um token do Apple Push Notification service no iOS. Removidos imediatamente após logout ou exclusão da conta."
-    ],
-    "crashHeading": "Dados de Erros e Falhas",
-    "crashItems": [
-      "Relatórios de falhas enviados ao Sentry incluem tipo de erro, stack trace, versão do aplicativo e SO do dispositivo. Eles não incluem seu nome, e-mail ou conteúdo de mensagens."
-    ],
-    "safetyHeading": "Verificações Automáticas de Segurança",
-    "safetyItems": [
-      "Cada foto que você publica é verificada automaticamente ao chegar: nudez e violência explícita (Google Cloud Vision), códigos QR e comparação com um índice de impressões digitais que detecta cópias do trabalho de outras pessoas. As fotos e a imagem de capa de cada vídeo também são comparadas com material conhecido de abuso sexual infantil (Arachnid Shield, operado pelo Centro Canadense de Proteção Infantil).",
-      "Textos públicos — legendas, descrições, tags, comentários, nomes de perfil e textos de Clusters e Showdowns — são verificados pelo serviço de moderação da OpenAI para detectar conteúdo nocivo. Mensagens privadas nunca são enviadas à OpenAI nem a qualquer outro terceiro.",
-      "Todos os textos, incluindo mensagens privadas, são verificados nos próprios servidores da Spektt em busca de padrões de golpe, como números de telefone, pedidos de pagamento ou compra de votos. Guardamos apenas o registro de que um padrão foi identificado, não o texto da mensagem, e nenhuma pessoa lê suas mensagens a menos que uma seja denunciada.",
-      "Essas verificações ajudam nossos moderadores, e a decisão é tomada por uma pessoa, com uma exceção: uma correspondência com material conhecido de abuso sexual infantil é removida imediatamente, a conta é banida permanentemente e o caso é comunicado às autoridades competentes, conforme exige a lei."
-    ],
-    "brandHeading": "Contas de marca (empresas que se cadastram para patrocinar Showdowns; o solicitante deve ter 18 anos ou mais)",
-    "brandItems": [
-      "Nome, logotipo, site, setor e texto «Sobre» da marca, exibidos publicamente na página da marca",
-      "Um e-mail de trabalho no domínio do site da marca e o nome completo do solicitante: privados, vistos apenas pelo solicitante e pela equipe da Spektt, nunca exibidos na página da marca",
-      "Um código de 6 dígitos que enviamos a esse endereço para confirmá-lo (guardado apenas como hash; apagado após o uso, ou junto com a conta)",
-      "As verificações: a data de registro do domínio do site (dos registros públicos de domínios), se o nome é parecido com o de uma marca conhecida e, se uma pessoa analisar, a decisão dela e o motivo informado à marca",
-      "As consultas que uma marca envia a criadores: a mensagem (guardada como qualquer mensagem direta), quantas ela enviou naquele dia e, só para a equipe, se uma mensagem pediu que um criador pagasse uma taxa, e quantas pessoas bloquearam ou denunciaram a marca nos últimos 30 dias (não quem). Uma marca nunca vê a idade nem a data de nascimento de um criador; só verificamos se ele tem 18 anos ou mais",
-      "Showdowns de marca e dinheiro: os Showdowns que uma marca propõe (brief, datas, prêmios, decisões de análise); o número da sua conta bancária dedicada aos pagamentos; o seu crédito e cada pagamento, reembolso e cobrança, com a referência do processador de pagamentos e qual membro da equipe da Spektt o registrou ou confirmou",
-      "Patrocínio de Clusters: os convites do administrador de um Cluster (a proposta e o brief redigido, e a resposta da marca); se a marca aceita convites, e as categorias e o tamanho mínimo de Cluster que escolheu (mostrados aos administradores de Clusters para que saibam quem podem convidar); os Clusters que ela pediu que nunca mais a convidassem (privado)",
-      "O Console privado da marca: os criadores, publicações e Showdowns que ela guardou (um nome, uma imagem e um link de cada; só a marca os vê e ninguém é avisado); os relatórios dos seus próprios Showdowns, feitos apenas de totais"
-    ],
-    "openHeading": "Disponível para trabalhar (criadores)",
-    "openItems": [
-      "Se você ativou «Disponível para trabalhar», exibido publicamente no seu perfil. Isso permite que marcas verificadas enviem a você uma consulta, que você pode aceitar, recusar, bloquear ou denunciar. Desative a qualquer momento em Editar perfil",
-      "Guardado por uma marca: uma marca verificada pode guardar o seu perfil, as suas publicações ou um Showdown de que você participou em uma lista privada do Console dela (o seu nome, a sua imagem e um link, nada privado). Só essa marca vê a lista e você não é avisado. Uma publicação que você apaga, ou que é removida, sai de todas as listas; apagar a sua conta tira você de todas"
-    ]
-  },
-  "s3": {
-    "heading": "3. COMO USAMOS SUAS INFORMAÇÕES",
-    "tableHeadPurpose": "Finalidade",
-    "tableHeadData": "Dados Utilizados",
-    "tableHeadBasis": "Base Legal",
-    "tableRows": [
-      [
-        "Criar e gerenciar sua conta",
-        "Dados da conta, informações de perfil",
-        "Execução de contrato"
-      ],
-      [
-        "Verificar sua idade para elegibilidade ao Showdown",
-        "Data de nascimento",
-        "Execução de contrato + Obrigação legal"
-      ],
-      [
-        "Verificar contas de marca e evitar falsidade ideológica",
-        "E-mail de trabalho, nome do solicitante, nome da marca, domínio do site e a sua data de registro",
-        "Interesses legítimos + Execução de contrato"
-      ],
-      [
-        "Consultas de marca: permitir que marcas contatem criadores Disponíveis para trabalhar e proteger os criadores de golpes",
-        "Configuração Disponível para trabalhar, idade do criador (verificada, nunca compartilhada), mensagens de consulta, número de bloqueios e denúncias, alertas de pedido de taxa",
-        "Execução de contrato + Interesses legítimos"
-      ],
-      [
-        "Fornecer o feed e descoberta de conteúdo",
-        "Conteúdo, dados de perfil, localização/país",
-        "Execução de contrato"
-      ],
-      [
-        "Entregar mensagens diretas",
-        "Conteúdo de mensagens, metadados",
-        "Execução de contrato"
-      ],
-      [
-        "Executar Showdowns e pagar prêmios em dinheiro",
-        "Dados de concurso, detalhes de pagamento de prêmio",
-        "Execução de contrato"
-      ],
-      [
-        "Determinar a elegibilidade para Showdowns por país",
-        "País (código ISO); ao reivindicar um prêmio em dinheiro, o país da sua conexão",
-        "Obrigação legal"
-      ],
-      [
-        "Prevenção de fraude e manipulação de votos, incluindo decidir se as visualizações, os votos e a participação em Clusters de uma conta geram XP para outras pessoas; confirmar o app autêntico, impedir o retorno de usuários banidos permanentemente e limitar contas falsas",
-        "IP com hash, histórico de votação, atividade da conta, status de verificação do e-mail, idade e status da conta; vereditos de integridade do dispositivo, Android ID com hash, indicador DeviceCheck (iOS)",
-        "Interesses legítimos"
-      ],
-      [
-        "Moderação de segurança e aplicação das Diretrizes",
-        "Relatórios, conteúdo, conteúdo de mensagens (somente relatado)",
-        "Obrigação legal + Interesses legítimos"
-      ],
-      [
-        "Verificações automáticas de segurança em publicações e textos",
-        "Fotos publicadas e imagens de capa de vídeos, textos públicos, texto de mensagens (somente padrões de golpe)",
-        "Obrigação legal + Interesses legítimos"
-      ],
-      [
-        "Enviar notificações push",
-        "Tokens push, preferências de notificação",
-        "Consentimento (revogável em Configurações)"
-      ],
-      [
-        "Enviar e-mails transacionais (OTP, alertas)",
-        "Endereço de e-mail",
-        "Execução de contrato"
-      ],
-      [
-        "Gerar rankings e dados de classificação",
-        "XP, dados de gamificação",
-        "Interesses legítimos"
-      ],
-      [
-        "Gerenciamento de assinaturas",
-        "Status da assinatura, data de expiração",
-        "Execução do contrato"
-      ],
-      [
-        "Melhorar o App e corrigir bugs",
-        "Dados de falhas (Sentry), dados de uso",
-        "Interesses legítimos"
-      ],
-      [
-        "Cumprir leis financeiras e fiscais nigerianas",
-        "Dados bancários, Tax ID",
-        "Obrigação legal"
-      ],
-      [
-        "Cumprir a lei de proteção de dados aplicável (NDPA 2023)",
-        "Dados da conta, dados de idade",
-        "Obrigação legal"
+  "effectiveDate": "Data de entrada em vigor: 30 de julho de 2026",
+  "lastUpdated": "Última atualização: 10 de dezembro de 2026",
+  "tocTitle": "Sumário",
+  "intro": [
+    "O Spektt é operado pela **Axlume Tech Limited**, uma empresa registrada na Nigéria (\"Spektt\", \"nós\"). Esta política explica quais informações pessoais coletamos quando você usa o app Spektt e o spektt.com, por quê, quem as vê, por quanto tempo as guardamos e quais são os seus direitos."
+  ],
+  "sections": [
+    {
+      "title": "1. Quem somos",
+      "blocks": [
+        {
+          "p": "O Spektt é uma plataforma global onde fotógrafos, videomakers, artistas 3D, engenheiros de som e artistas digitais compartilham seu trabalho, encontram sua comunidade, conhecem marcas e são contratados."
+        },
+        {
+          "p": "**Axlume Tech Limited**, registrada na Corporate Affairs Commission, Nigéria · NIF 2623715363203. Dúvidas e solicitações sobre privacidade: **legal@spektt.com** (assunto: \"Privacy Request\") · Suporte: support@spektt.com"
+        }
       ]
-    ],
-    "notDoLabel": "O que NÃO fazemos:",
-    "notDoItems": [
-      "Não vendemos seus dados pessoais para terceiros",
-      "Não lemos, escaneamos ou analisamos mensagens privadas para publicidade ou aprendizado de máquina. Nossos servidores verificam o texto das mensagens apenas em busca de padrões de golpe, e nenhuma pessoa o lê a menos que seja denunciado",
-      "Não usamos suas mensagens privadas para treinar algoritmos ou personalizar seu feed",
-      "Não compartilhamos seus detalhes de pagamento de prêmio além do exigido pela lei nigeriana",
-      "Não solicitamos sua localização precisa nem guardamos coordenadas brutas — a localização é capturada uma única vez durante o onboarding e convertida em cidade, região e país. A única outra verificação acontece quando você reivindica um prêmio em dinheiro: identificamos o país da sua conexão e guardamos apenas esse país"
-    ]
-  },
-  "s4": {
-    "heading": "4. COMPARTILHAMENTO DE SUAS INFORMAÇÕES",
-    "intro": "Não vendemos seus dados pessoais. Compartilhamos suas informações apenas nas seguintes circunstâncias:",
-    "usersHeading": "Com outros usuários (por design)",
-    "usersItems": [
-      "Seu perfil (nome de usuário, avatar, categoria criativa, contagens de seguidores/seguindo, categoria XP) é visível para todos os usuários conectados",
-      "Seus uploads, comentários e atividade em Cluster são visíveis de acordo com o escopo de cada recurso",
-      "Sua classificação no Leaderboard, categoria XP e contagem de badges são publicamente visíveis em seu perfil",
-      "Seu nome de usuário aparece ao lado das entradas de concurso durante os Showdowns"
-    ],
-    "providersHeading": "Com nossos provedores de serviço",
-    "providerTableHeadProvider": "Provedor",
-    "providerTableHeadPurpose": "Finalidade",
-    "providerTableHeadData": "Dados Processados",
-    "providerRows": [
-      [
-        "Google Firebase / Firestore",
-        "Banco de dados principal, autenticação, dados em tempo real",
-        "Todos os dados de conta e conteúdo do usuário"
-      ],
-      [
-        "Bunny.net Stream",
-        "Hospedagem de vídeo, codificação e streaming HLS",
-        "Vídeos que você envia"
-      ],
-      [
-        "Cloudflare Images",
-        "CDN e entrega de imagens",
-        "Fotos que você envia"
-      ],
-      [
-        "RevenueCat",
-        "Gerenciamento de assinatura e validação de compra",
-        "Status da assinatura, data de expiração, data de compra"
-      ],
-      [
-        "Google Firebase Cloud Messaging · Apple Push Notification service",
-        "Entrega de notificações push",
-        "Tokens push; conteúdo das notificações"
-      ],
-      [
-        "Amazon Web Services (SES)",
-        "Entrega de e-mails transacionais",
-        "Endereço de e-mail (e o e-mail de trabalho de uma marca), códigos OTP e de verificação de marca, conteúdo de alertas"
-      ],
-      [
-        "Registros públicos de domínios (RDAP, via IANA e rdap.org)",
-        "Consultar quando o domínio do site de uma marca foi registrado",
-        "Apenas o nome de domínio, nenhum dado pessoal"
-      ],
-      [
-        "Pixelpay (PixelPay Systems Limited, Nigéria)",
-        "Contas bancárias dedicadas das marcas e recebimento das suas transferências para prêmios e taxas de Showdowns",
-        "O nome e os dados de conta de uma marca, as transferências que ela faz (valor, dados bancários do remetente, referência)"
-      ],
-      [
-        "Sentry",
-        "Monitoramento de erros e falhas",
-        "Relatórios de falhas, stack traces (sem PII)"
-      ],
-      [
-        "ipify.org",
-        "Consulta de IP público (detecção de fraude)",
-        "IP público do seu dispositivo no momento da solicitação"
-      ],
-      [
-        "DB-IP (db-ip.com)",
-        "Banco de dados de IP para país, usado apenas quando um vencedor reivindica um prêmio em dinheiro (geolocalização de IP por DB-IP, CC BY 4.0)",
-        "Nenhum: a consulta é feita em nossos próprios servidores e nada é enviado ao DB-IP"
-      ],
-      [
-        "Google Play Integrity · Apple DeviceCheck",
-        "Confirmar o app autêntico em um dispositivo real; o indicador de dispositivo banido (iOS)",
-        "Um token de integridade de uso único do seu dispositivo; no iOS, dois bits que a Apple guarda para o Spektt no dispositivo"
-      ],
-      [
-        "Arachnid Shield (Centro Canadense de Proteção Infantil)",
-        "Detecção de material conhecido de abuso sexual infantil",
-        "Cada foto que você publica e a imagem de capa de cada vídeo"
-      ],
-      [
-        "Google Cloud Vision",
-        "Detecção de nudez e violência explícita",
-        "Fotos que você publica"
-      ],
-      [
-        "OpenAI",
-        "Moderação de textos públicos",
-        "Legendas, descrições, tags, comentários, nomes de perfil, textos de Clusters e Showdowns (nunca mensagens privadas)"
-      ],
-      [
-        "Apple / Google",
-        "Processamento de pagamento para Spektt Pro",
-        "Dados de compra de assinatura (Spektt nunca recebe dados de cartão)"
+    },
+    {
+      "title": "2. O que coletamos",
+      "blocks": [
+        {
+          "p": "**O que você nos fornece**"
+        },
+        {
+          "ul": [
+            "**Sua conta:** nome, nome de usuário, e-mail, senha (nunca a vemos nem a guardamos em texto simples), data de nascimento, sua área criativa, foto de perfil, bio e a cidade ou região que você escolher exibir.",
+            "**Seu trabalho e sua atividade:** publicações (fotos, vídeos, legendas), comentários, coleções, destaques, colaborações para as quais você convida pessoas ou das quais participa, Clusters que você cria ou dos quais participa, inscrições e votos em Showdowns, denúncias, recursos e feedback.",
+            "**Mensagens:** as mensagens que você envia e recebe, e as solicitações de mensagem.",
+            "**Contas de marca:** os dados públicos da marca (nome, logotipo, site, setor, descrição) e, de forma privada, o nome do solicitante e um e-mail corporativo do domínio da marca, que confirmamos com um código.",
+            "**Dinheiro:** se você ganhar um prêmio em dinheiro ou receber presentes em um país onde fazemos pagamentos, o nome do seu banco, o número da conta, o titular e, se quiser, seu número fiscal — apenas para pagar você."
+          ]
+        },
+        {
+          "p": "**O que obtemos quando você usa o Spektt**"
+        },
+        {
+          "ul": [
+            "**Localização aproximada,** uma única vez no cadastro e com sua permissão, convertida em cidade, região e país. Nunca pedimos localização precisa nem guardamos coordenadas.",
+            "**Informações do dispositivo e do app:** tipo de dispositivo, sistema operacional, versão e idioma do app, e relatórios de falhas (que não contêm nome, e-mail nem conteúdo de mensagens).",
+            "**Sinais de segurança:** informações sobre seu dispositivo e sua conexão que nos ajudam a confirmar o app autêntico, manter usuários banidos fora e limitar contas falsas (veja o §7).",
+            "**Seu progresso:** XP, nível, ranking, selos e posições na tabela de classificação, e as visualizações, curtidas, votos e presentes que seu trabalho recebe.",
+            "**Notificações:** um token de notificação para cada dispositivo em que você entra, removido quando você sai."
+          ]
+        },
+        {
+          "p": "**Pagamentos.** O Spektt Pro e os presentes são comprados pela Apple ou pelo Google. Eles processam seu pagamento; nunca recebemos os dados do seu cartão. Recebemos o que você comprou e se está ativo, reembolsado ou expirado."
+        }
       ]
-    ],
-    "lawHeading": "Com autoridades policiais ou reguladores",
-    "lawBody": "Podemos divulgar suas informações se exigido por lei, ordem judicial ou autoridade governamental, ou para prevenir fraude ou proteger a segurança de nossos usuários.",
-    "transferHeading": "Em conexão com uma transferência empresarial",
-    "transferBody": "Se a Axlume Tech Limited for adquirida ou transferir seus ativos, seus dados poderão ser transferidos para a entidade adquirente. Notificaremos você antes que seus dados passem a estar sujeitos a uma política de privacidade diferente."
-  },
-  "s5": {
-    "heading": "5. MENSAGENS DIRETAS",
-    "s5_1_heading": "5.1 Como as Mensagens Funcionam",
-    "s5_1_body": "Para iniciar uma conversa, você deve enviar uma solicitação de mensagem que o destinatário deve aceitar antes que uma conversa completa possa começar. Isso protege todos os usuários contra contato não solicitado.",
-    "s5_2_heading": "5.2 O Que Armazenamos",
-    "s5_2_items": [
-      "O conteúdo completo das mensagens que você envia e recebe",
-      "O texto da solicitação de mensagem (a primeira mensagem usada para iniciar uma conversa)",
-      "Metadados da conversa: identidades dos participantes, timestamps, status de leitura, contagens de não lidas e status da conversa",
-      "Ações de bloqueio e denúncia realizadas dentro das conversas"
-    ],
-    "s5_3_heading": "5.3 Quem Pode Ler Suas Mensagens",
-    "s5_3_body": "Suas mensagens são acessíveis apenas para você e o outro participante, e para moderadores de segurança autorizados da Spektt somente quando uma mensagem tiver sido denunciada. Para proteger você contra golpes, nossos servidores verificam automaticamente o texto das mensagens em busca de padrões como números de telefone, pedidos de pagamento ou compra de votos. Essa verificação é feita nos próprios servidores da Spektt, o texto nunca é enviado a terceiros e guardamos apenas o registro de que um padrão foi identificado — não a mensagem.",
-    "s5_4_heading": "5.4 Pré-visualizações de Notificações Push",
-    "s5_4_body": "Desativar \"Mensagens\" nas Configurações de Notificação do aplicativo (Configurações → Notificações) desativa completamente as notificações push de mensagens — incluindo a prévia — em vez de apenas ocultar o texto da prévia. Você também pode gerenciar a visibilidade do conteúdo das notificações (por exemplo, ocultá-lo na tela de bloqueio) através das configurações de notificação do sistema operacional do seu dispositivo.",
-    "s5_5_heading": "5.5 Proteção Contra Spam",
-    "s5_5_body": "Um usuário cuja solicitação de mensagem você recusou não poderá entrar em contato novamente por 30 dias. Esse registro é automaticamente removido após o período de 30 dias. Usuários bloqueados não podem enviar mensagens para você.",
-    "s5_6_heading": "5.6 Exclusão de Mensagens",
-    "s5_6_body": "Mensagens excluídas são substituídas por \"Esta mensagem foi excluída\" para ambos os participantes e removidas permanentemente de nossos servidores dentro de 30 dias. Conversas excluídas são removidas da sua visualização imediatamente e eliminadas dentro de 30 dias.",
-    "s5_7_heading": "5.7 Idade",
-    "s5_7_body": "Assim como o resto do Spektt, as mensagens são apenas para adultos (consulte a seção 8). A idade é baseada na data de nascimento inserida durante a configuração da conta."
-  },
-  "s6": {
-    "heading": "6. CLUSTERS (GRUPOS COMUNITÁRIOS)",
-    "p1": "Quando você entra ou cria um Cluster, coletamos e armazenamos seu registro de associação, função e data de entrada. As publicações que você faz dentro de um Cluster são visíveis para todos os membros do Cluster. Se você for banido de um Cluster, seu registro de associação e motivo do banimento serão retidos para fins de moderação.",
-    "p2": "Se você for administrador de um Cluster, seu nome de usuário aparecerá publicamente como administrador. Ações de moderação (banimentos, suspensões, remoções de conteúdo) são registradas em uma trilha de auditoria imutável incluindo o nome de usuário do moderador, motivo e timestamp.",
-    "p3": "A inatividade de administradores é monitorada — após 30 dias de inatividade você recebe um aviso; após 45 dias, a propriedade é transferida automaticamente para proteger a comunidade."
-  },
-  "s7": {
-    "heading": "7. SHOWDOWNS E PAGAMENTOS DE PRÊMIOS",
-    "items": [
-      "Dados da entrada: Sua entrada no Showdown e nome de usuário são visíveis para todos os participantes durante o Showdown. As contagens de votos ficam ocultas até o término do Showdown.",
-      "Julgamento: Se você for designado como jurado, suas pontuações individuais permanecerão privadas até que os resultados sejam anunciados.",
-      "Resultados: Nomes de usuário dos vencedores e classificações são anunciados publicamente. Seus dados bancários e Tax ID nunca são divulgados publicamente.",
-      "Reivindicação de prêmio: Você tem 14 dias para enviar sua reivindicação. Um imposto retido de 10% é deduzido em conformidade com as regulamentações fiscais nigerianas. Pagamentos de prêmios em dinheiro estão atualmente disponíveis apenas para titulares de contas bancárias nigerianas.",
-      "Prêmios não reivindicados: um prêmio não reivindicado em 14 dias é repassado ao próximo participante elegível (no máximo duas vezes); um prêmio que ninguém reivindica não é concedido. Os registros de prêmios não reivindicados são mantidos para a contabilidade interna.",
-      "Retenção: Detalhes de pagamento de prêmio (informações bancárias) são retidos pelo período exigido pelas regulamentações financeiras nigerianas após o pagamento, independentemente da exclusão da conta."
-    ]
-  },
-  "s8": {
-    "heading": "8. PRIVACIDADE INFANTIL",
-    "p1": "O Spektt é para adultos com 18 anos ou mais. Não coletamos intencionalmente informações pessoais de menores de 18 anos. Se soubermos que alguém com menos de 18 anos criou uma conta, encerraremos essa conta e excluiremos os dados associados prontamente.",
-    "p2": "A idade é baseada na data de nascimento inserida durante a configuração da conta, que não pode ser alterada depois.",
-    "p3": "Se você acredita que alguém com menos de 18 anos tem uma conta, entre em contato pelo legal@spektt.com."
-  },
-  "s9": {
-    "heading": "9. SEUS DIREITOS",
-    "intro": "Para exercer qualquer um dos direitos abaixo, entre em contato conosco em legal@spektt.com com a linha de assunto \"Privacy Request.\"",
-    "s9_1_heading": "9.1 Direito de Acesso",
-    "s9_1_body": "Você pode solicitar uma cópia dos dados pessoais que mantemos sobre você.",
-    "s9_2_heading": "9.2 Direito de Correção",
-    "s9_2_body": "Você pode atualizar a maioria das informações de perfil diretamente no App (Perfil → Editar Perfil ou Configurações). Para dados que você não pode editar no aplicativo, entre em contato conosco.",
-    "s9_3_heading": "9.3 Direito de Exclusão (Exclusão de Conta)",
-    "s9_3_body": "Exclua sua conta a qualquer momento em Configurações → Excluir Conta.",
-    "s9_3_items": [
-      "Período de carência: sua conta é bloqueada imediatamente e programada para exclusão definitiva em 30 dias. Seus envios e participações em concursos continuam visíveis até a exclusão ser concluída",
-      "Janela de cancelamento: Faça login novamente dentro de 30 dias para cancelar a exclusão e restaurar sua conta",
-      "Após 30 dias: as informações do perfil (nome, nome de usuário, e-mail, avatar), os envios, as mensagens diretas, as participações em Clusters, as participações salvas, o histórico de visualização e os registros de votos são excluídos definitivamente, e seu nome de usuário volta a ficar disponível. Os comentários são anonimizados, e as denúncias que você fez permanecem registradas sem o seu nome. Um registro mínimo da conta é mantido para que prêmios e registros de auditoria continuem coerentes: seu ID de usuário, sua função criativa e seus XP, nível, patamar e emblemas. Ele não contém dados de contato, data de nascimento, localização, endereço IP nem dados do dispositivo. As curtidas e visualizações que você deu permanecem apenas como contagens ligadas a esse ID anônimo. Os vínculos de dispositivo de uma conta excluída também são excluídos — exceto que, se a conta foi banida permanentemente, o banimento dos seus dispositivos continua valendo (o Android ID com hash, o ID da conta banida e o motivo), para que excluir uma conta não seja uma forma de contornar um banimento. O arquivo da sua foto de perfil também é excluído. Suas participações em Showdowns que ainda não têm resultado são retiradas; uma participação em um Showdown cujos resultados já foram decididos permanece no registro público desse concurso, exibida como \"Deleted User\", sem nome, nome de usuário ou foto, e o trabalho exibido é mantido."
-    ],
-    "s9_4_heading": "9.4 Direito de Cancelamento",
-    "s9_4_items": [
-      "Notificações push: Desative nas configurações do dispositivo ou nas Configurações de Notificação do aplicativo",
-      "Análises / relatórios de falhas: O Sentry coleta apenas dados de falhas anonimizados; entre em contato conosco se tiver alguma preocupação"
-    ],
-    "s9_5_heading": "9.5 Usuários Nigerianos (NDPA 2023 / NDPR)",
-    "s9_5_body": "Sob a Nigeria Data Protection Act 2023 e o NDPR, você tem o direito de saber quais dados mantemos, corrigir dados imprecisos, solicitar exclusão, retirar consentimento e apresentar uma reclamação à Nigeria Data Protection Commission (NDPC) em ndpc.gov.ng.",
-    "s9_6_heading": "9.6 Outros Usuários Internacionais (GDPR e equivalentes)",
-    "s9_6_body": "Se você estiver localizado no Espaço Econômico Europeu ou em uma jurisdição com legislação equivalente de proteção de dados, você também terá o direito à portabilidade de dados e de apresentar uma reclamação à sua autoridade supervisora local.",
-    "s9_4_note": "A classificação no Leaderboard é parte essencial da experiência Spektt para todo usuário ativo e não é um recurso opcional do qual você pode ser excluído mantendo sua conta ativa."
-  },
-  "s10": {
-    "heading": "10. RETENÇÃO DE DADOS",
-    "tableHeadType": "Tipo de Dado",
-    "tableHeadPeriod": "Período de Retenção",
-    "tableRows": [
-      [
-        "Solicitação de marca (e-mail de trabalho, nome do solicitante, verificações, uma decisão da equipe)",
-        "Até a conta ser apagada; uma decisão da equipe também fica no registro de moderação"
-      ],
-      [
-        "Sinais de consultas de marca (contagem diária, bloqueios e denúncias contra uma marca, alertas de pedido de taxa)",
-        "A contagem diária: um dia. Bloqueios e denúncias: 30 dias. Alertas de pedido de taxa: até a conta da marca ser apagada"
-      ],
-      [
-        "Dados de perfil da conta",
-        "Até a exclusão da conta (dados do perfil apagados após o período de carência de 30 dias; apenas um registro de conta mínimo e não pessoal é mantido — veja a Seção 9.3)"
-      ],
-      [
-        "Uploads (fotos / vídeos)",
-        "Até serem excluídos por você ou após exclusão da conta — exceto um trabalho em um Showdown já decidido, mantido de forma anônima no registro desse concurso (Seção 9.3)"
-      ],
-      [
-        "Comentários",
-        "Anonimizados (\"[deleted]\") após exclusão da conta — estrutura da thread preservada"
-      ],
-      [
-        "Mensagens diretas",
-        "Até você excluí-las ou sua conta ser excluída"
-      ],
-      [
-        "Conteúdo de mensagens excluídas",
-        "Removido permanentemente dentro de 30 dias após exclusão"
-      ],
-      [
-        "Detalhes de pagamento de prêmio (informações bancárias)",
-        "Retidos conforme exigido pelas regulamentações financeiras nigerianas (mínimo de 7 anos) após o pagamento"
-      ],
-      [
-        "Entradas de concursos (Showdowns encerrados)",
-        "Retidos indefinidamente como histórico de competição"
-      ],
-      [
-        "Dados de gamificação (XP, badges, nível)",
-        "Mantidos após a exclusão da conta no registro mínimo da conta, para que os prêmios continuem coerentes (Seção 9.3)"
-      ],
-      [
-        "Logs e relatórios de moderação",
-        "Retidos indefinidamente (integridade da trilha de auditoria)"
-      ],
-      [
-        "Recursos",
-        "Retidos indefinidamente (trilha de auditoria)"
-      ],
-      [
-        "Tokens de notificação push",
-        "Limpos imediatamente após logout ou exclusão da conta"
-      ],
-      [
-        "Dados de solicitação de mensagem recusada",
-        "Removidos 30 dias após a recusa da solicitação"
-      ],
-      [
-        "Endereço IP com hash; identificador de dispositivo com hash (Android) e vínculos de dispositivo",
-        "Mantidos enquanto a conta existir; excluídos com a conta (Seção 9.3). Um registro de banimento de dispositivo é mantido até que o banimento seja suspenso após recurso"
-      ],
-      [
-        "Dados de falhas (Sentry)",
-        "Retidos conforme a política de retenção de dados do Sentry (90 dias por padrão)"
+    },
+    {
+      "title": "3. Como usamos",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Para quê",
+              "Base legal"
+            ],
+            "rows": [
+              [
+                "Fazer funcionar sua conta, seu perfil, o feed, as mensagens, os Clusters, as colaborações e os Showdowns",
+                "Contrato"
+              ],
+              [
+                "Verificar sua idade (o Spektt é para maiores de 18) e sua elegibilidade para Showdowns e pagamentos conforme o país",
+                "Contrato, obrigação legal"
+              ],
+              [
+                "Pagar prêmios e presentes, e manter os registros financeiros exigidos por lei",
+                "Contrato, obrigação legal"
+              ],
+              [
+                "Verificar marcas e proteger criadores contra falsificação de identidade e golpes",
+                "Interesse legítimo"
+              ],
+              [
+                "Manter o Spektt seguro: moderação, aplicação das nossas Diretrizes da comunidade, prevenção de fraude, contas falsas e manipulação de votos",
+                "Obrigação legal, interesse legítimo"
+              ],
+              [
+                "Classificações, XP e selos",
+                "Interesse legítimo"
+              ],
+              [
+                "Notificações push",
+                "Consentimento (desative quando quiser em Configurações)"
+              ],
+              [
+                "E-mails que precisamos enviar (códigos, alertas, avisos da conta)",
+                "Contrato"
+              ],
+              [
+                "Corrigir bugs e melhorar o Spektt",
+                "Interesse legítimo"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "**Não vendemos seus dados pessoais. Não usamos suas mensagens privadas para publicidade, análises ou treinamento de IA. Não mostramos publicidade direcionada.**"
+        }
       ]
-    ]
-  },
-  "s11": {
-    "heading": "11. SEGURANÇA DE DADOS",
-    "intro": "Implementamos medidas de segurança padrão da indústria para proteger seus dados pessoais:",
-    "items": [
-      "Todos os dados são armazenados no Google Firestore com regras de segurança rigorosas — os clientes podem apenas ler e gravar dados aos quais estão explicitamente autorizados a acessar",
-      "As senhas são tratadas inteiramente pelo Firebase Authentication e nunca são armazenadas em texto simples pela Spektt",
-      "Chaves secretas e credenciais (chaves de mídia, e-mail, push e webhooks de pagamento) são armazenadas no servidor e nunca são incluídas no App; o App contém apenas chaves públicas seguras para o cliente (como sua configuração do Firebase e a chave SDK do RevenueCat)",
-      "Arquivos de mídia são servidos através das nossas CDNs — Cloudflare Images (fotos) e Bunny.net Stream (vídeo) — com proteção DDoS e entrega criptografada (HTTPS/TLS)",
-      "Ações de administradores e moderadores são registradas em uma trilha de auditoria imutável no Firestore",
-      "Endereços IP usados para detecção de fraude são armazenados apenas como hashes SHA-256 — o IP bruto nunca é persistido"
-    ],
-    "caveat": "Nenhum método de transmissão pela internet é 100% seguro. Embora nos esforcemos para proteger seus dados, não podemos garantir segurança absoluta."
-  },
-  "s12": {
-    "heading": "12. TRANSFERÊNCIAS INTERNACIONAIS DE DADOS",
-    "p1": "Spektt é operado pela Axlume Tech Limited na Nigéria. Seus dados são armazenados principalmente em servidores do Google Firebase / Firestore, que podem estar localizados nos Estados Unidos ou União Europeia. Cloudflare (imagens) e Bunny.net (vídeo) distribuem mídia globalmente. Google e Apple (notificações push), Amazon Web Services (SES), RevenueCat e Sentry também processam dados em servidores fora da Nigéria.",
-    "p2": "Ao usar o App, você consente com a transferência de suas informações para esses servidores. Quando exigido por lei, implementamos salvaguardas apropriadas para tais transferências."
-  },
-  "s13": {
-    "heading": "13. BASE LEGAL PARA PROCESSAMENTO (NDPA 2023 / GDPR)",
-    "tableHeadActivity": "Atividade de Processamento",
-    "tableHeadBasis": "Base Legal",
-    "tableRows": [
-      [
-        "Criar e manter sua conta",
-        "Execução de contrato"
-      ],
-      [
-        "Entregar mensagens entre usuários",
-        "Execução de contrato"
-      ],
-      [
-        "Publicar uploads e conteúdo",
-        "Execução de contrato"
-      ],
-      [
-        "Processar entradas de Showdown e pagar prêmios",
-        "Execução de contrato"
-      ],
-      [
-        "Determinar elegibilidade por país/idade",
-        "Execução de contrato + Obrigação legal"
-      ],
-      [
-        "Moderação de segurança (relatórios, banimentos, suspensões)",
-        "Obrigação legal + Interesses legítimos"
-      ],
-      [
-        "Prevenir fraude e manipulação de votos",
-        "Interesses legítimos"
-      ],
-      [
-        "Verificar contas de marca (checagens de falsidade ideológica)",
-        "Interesses legítimos"
-      ],
-      [
-        "Enviar notificações push",
-        "Consentimento (revogável a qualquer momento nas Configurações)"
-      ],
-      [
-        "Enviar e-mails transacionais (OTP, alertas)",
-        "Execução de contrato"
-      ],
-      [
-        "Gerar leaderboards e classificações de gamificação",
-        "Interesses legítimos"
-      ],
-      [
-        "Reter detalhes de pagamento de prêmio para conformidade fiscal",
-        "Obrigação legal (regulamentações financeiras nigerianas)"
-      ],
-      [
-        "Reter logs de auditoria e registros de moderação",
-        "Obrigação legal"
-      ],
-      [
-        "Monitoramento de falhas e erros (Sentry)",
-        "Interesses legítimos"
+    },
+    {
+      "title": "4. Quem vê suas informações",
+      "blocks": [
+        {
+          "ul": [
+            "**Outras pessoas no Spektt** veem o que é público por natureza: seu perfil, suas publicações, comentários, colaborações e atividade em Clusters (as publicações de um Cluster só para os membros), suas inscrições em Showdowns (anônimas durante a votação, com seu nome nos resultados), seu XP, ranking e selos. Sua data de nascimento, e-mail, coordenadas de localização e dados bancários nunca são exibidos.",
+            "**As marcas** com que você se relaciona veem o que você escolhe compartilhar: uma proposta que você aceita, seu perfil público e seu trabalho. Uma marca pode salvar em particular seu perfil ou suas publicações públicas em uma lista; ela nunca vê sua idade nem seus dados privados. Uma marca que apresenta um Showdown vê apenas totais (inscrições, visualizações, votos após os resultados, participantes por cidade), nunca quem votou em quem.",
+            "**Criadores em destaque.** Se escrevermos um artigo sobre você, será apenas com o seu consentimento, e você pode pedir que o retiremos.",
+            "**Prestadores de serviço** que operam partes do Spektt para nós, sob contrato e apenas conforme nossas instruções: hospedagem em nuvem e banco de dados, armazenamento e entrega de fotos e vídeos, envio de e-mails e notificações, processamento de pagamentos e assinaturas (Apple, Google e um serviço de assinaturas), um provedor de pagamentos nigeriano para os pagamentos das marcas, relatórios de falhas, e serviços de segurança que verificam fotos e texto público em busca de conteúdo nocivo e material conhecido de abuso sexual infantil. **Mensagens privadas nunca são enviadas a um serviço de segurança.**",
+            "**Autoridades,** quando a lei exigir, ou para proteger a segurança de alguém, prevenir fraudes ou defender nossos direitos. Denunciamos material de abuso sexual infantil às autoridades competentes, como a lei exige.",
+            "**Um comprador,** se a Axlume Tech Limited for incorporada ou vendida. Avisaremos você antes que seus dados passem a seguir outra política."
+          ]
+        }
       ]
-    ]
-  },
-  "s14": {
-    "heading": "14. LINKS DE TERCEIROS",
-    "body": "O App pode conter links para websites externos. Esta Política de Privacidade aplica-se apenas ao App Spektt e ao website spektt.com. Não somos responsáveis pelas práticas de privacidade de websites de terceiros."
-  },
-  "s15": {
-    "heading": "15. ALTERAÇÕES NESTA POLÍTICA DE PRIVACIDADE",
-    "intro": "Podemos atualizar esta Política de Privacidade periodicamente. Quando fizermos alterações materiais, iremos:",
-    "items": [
-      "Atualizar a data de \"Última Atualização\" no topo deste documento",
-      "Publicar a política atualizada em spektt.com/privacy",
-      "Quando exigido por lei, notificá-lo via notificação no aplicativo ou e-mail"
-    ],
-    "closing": "Seu uso contínuo do App após a publicação da política atualizada constitui sua aceitação das alterações."
-  },
-  "s16": {
-    "heading": "16. CONTATO",
-    "intro": "Se você tiver dúvidas sobre esta Política de Privacidade ou desejar exercer seus direitos de dados, entre em contato conosco em:",
-    "items": [
-      "E-mail: legal@spektt.com (assunto: \"Privacy Request\")",
-      "Website: spektt.com/contact",
-      "Empresa: Axlume Tech Limited, República Federal da Nigéria"
-    ],
-    "ndpc": "Para usuários nigerianos, você também pode entrar em contato com a Nigeria Data Protection Commission (NDPC) em ndpc.gov.ng se acreditar que seus direitos sob a Nigeria Data Protection Act 2023 foram violados."
-  }
+    },
+    {
+      "title": "5. Mensagens",
+      "blocks": [
+        {
+          "p": "Uma conversa começa com uma solicitação que a outra pessoa precisa aceitar. Suas mensagens são vistas por você e pela pessoa com quem você conversa — e pela equipe de segurança do Spektt **apenas se um de vocês as denunciar**. Para proteger você de golpes, nossos próprios sistemas verificam o texto das mensagens em busca de coisas como pedidos de pagamento e compra de votos; nenhuma pessoa lê o texto e ele não é enviado a mais ninguém. Se alguém recusar sua solicitação, você não poderá escrever para essa pessoa por 30 dias. Ao apagar uma mensagem ou conversa, ela é removida dos nossos servidores em até 30 dias. As prévias de mensagens nas notificações passam pelo serviço de notificações da Apple ou do Google; desative as notificações de mensagens em Configurações para interrompê-las."
+        }
+      ]
+    },
+    {
+      "title": "6. Showdowns, prêmios e presentes",
+      "blocks": [
+        {
+          "ul": [
+            "**Showdowns:** as inscrições são anônimas enquanto a votação está aberta; os resultados mostram os vencedores pelo nome. As notas dos jurados ficam privadas até os resultados.",
+            "**Prêmios em dinheiro:** quem vence tem 14 dias para resgatar o prêmio com os dados bancários. Uma retenção de 10 % é descontada, como exige a lei nigeriana. Por enquanto, prêmios em dinheiro só são pagos em contas bancárias nigerianas. Quando você resgata, verificamos o país de origem da sua conexão e guardamos apenas o país.",
+            "**Presentes:** quando você envia um presente, o criador vê que foi você, quando e o valor. Os criadores recebem sua parte depois de um período de retenção, assim que seus dados de pagamento forem verificados. Os reembolsos são feitos pela Apple ou pelo Google."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7. Segurança e prevenção de fraudes",
+      "blocks": [
+        {
+          "p": "Para manter o Spektt justo e seguro, verificamos fotos e texto público em busca de conteúdo nocivo, procuramos golpes nas mensagens (como descrito no §5) e usamos sinais do dispositivo e da conexão para confirmar o app autêntico, impedir que usuários banidos permanentemente voltem, limitar contas falsas e barrar a manipulação de votos e o abuso de presentes. Esses sinais são usados apenas para segurança e nunca para publicidade. As verificações automáticas ajudam nossos moderadores; quem decide é uma pessoa — exceto com material conhecido de abuso sexual infantil, que é removido na hora, a conta é banida e o caso é denunciado como a lei exige. Se uma conta for banida permanentemente, os dispositivos que ela usou não poderão mais ser usados com o Spektt; o banimento é suspenso se um recurso for aceito."
+        }
+      ]
+    },
+    {
+      "title": "8. Menores de idade",
+      "blocks": [
+        {
+          "p": "O Spektt é para pessoas com **18 anos ou mais**. Não coletamos intencionalmente dados de ninguém mais novo e encerramos qualquer conta que pertença a menores de 18. Denuncie para legal@spektt.com."
+        }
+      ]
+    },
+    {
+      "title": "9. Seus direitos",
+      "blocks": [
+        {
+          "p": "Escreva para legal@spektt.com (assunto \"Privacy Request\") para:"
+        },
+        {
+          "ul": [
+            "obter uma cópia dos seus dados ou corrigi-los (a maioria você mesmo pode editar no app);",
+            "excluir sua conta — ou fazer isso você mesmo em **Configurações → Excluir conta**;",
+            "retirar seu consentimento (por exemplo, desativar as notificações), ou se opor a um tratamento baseado em nosso interesse legítimo;",
+            "levar seus dados para outro serviço (portabilidade)."
+          ]
+        },
+        {
+          "p": "**Excluir sua conta:** ela é bloqueada na hora e excluída após **30 dias**; entre novamente nesse prazo para cancelar. Depois, seu perfil, publicações, mensagens, participações, quem você segue e seu histórico são excluídos, seus comentários são anonimizados e seu nome de usuário fica livre. Guardamos só o necessário: um registro anônimo mínimo para que as conquistas continuem válidas; uma obra já classificada em um Showdown encerrado, exibida como \"Usuário excluído\"; os registros financeiros que a lei nos obriga a manter; e, se a conta tiver sido banida, o banimento."
+        },
+        {
+          "p": "**Nigéria:** de acordo com a Nigeria Data Protection Act 2023, você também pode reclamar à Nigeria Data Protection Commission (ndpc.gov.ng). **Em outros países,** você pode reclamar à autoridade de proteção de dados local."
+        }
+      ]
+    },
+    {
+      "title": "10. Por quanto tempo guardamos",
+      "blocks": [
+        {
+          "p": "Guardamos suas informações enquanto sua conta existir e as excluímos como descrito no §9 quando você exclui a conta. Algumas coisas ficam guardadas por mais tempo porque precisam: registros financeiros de prêmios, presentes e pagamentos (pelo menos 7 anos, como exige a lei nigeriana), registros de moderação e auditoria, e um banimento enquanto estiver em vigor. Outros registros duram pouco: mensagens apagadas somem em até 30 dias, tokens de notificação quando você sai, e relatórios de falhas após cerca de 90 dias."
+        }
+      ]
+    },
+    {
+      "title": "11. Segurança",
+      "blocks": [
+        {
+          "p": "Seus dados são criptografados durante a transmissão, o acesso a eles é limitado ao que cada pessoa e cada sistema precisa, e as ações da equipe são registradas. Nenhum sistema é perfeitamente seguro; se um incidente afetar você, avisaremos você e as autoridades, como a lei exige."
+        }
+      ]
+    },
+    {
+      "title": "12. Transferências internacionais",
+      "blocks": [
+        {
+          "p": "Estamos na Nigéria; nossos prestadores armazenam e processam dados em outros países, incluindo os Estados Unidos e a União Europeia. Quando a lei exige, usamos salvaguardas como proteções contratuais nessas transferências."
+        }
+      ]
+    },
+    {
+      "title": "13. Alterações",
+      "blocks": [
+        {
+          "p": "Atualizaremos a data acima quando esta política mudar e avisaremos você no app ou por e-mail antes que uma mudança importante passe a valer."
+        }
+      ]
+    },
+    {
+      "title": "14. Contato",
+      "blocks": [
+        {
+          "p": "**legal@spektt.com** (assunto \"Privacy Request\") · spektt.com/contact · Axlume Tech Limited, Nigéria."
+        }
+      ]
+    }
+  ]
 }

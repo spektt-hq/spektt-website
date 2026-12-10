@@ -3,7 +3,7 @@ import { getDictionary } from '@/dictionaries/getDictionary'
 import { getPrivacyDictionary } from '@/dictionaries/getPrivacyDictionary'
 import { type Locale } from '@/dictionaries/locales'
 import { pageHead } from '@/lib/pageHead'
-import PrivacyContent from '@/components/legal/privacy-content'
+import LegalDoc from '@/components/legal/legal-doc'
 
 export const Route = createFileRoute('/$locale/privacy')({
   loader: async ({ params }) => {
@@ -26,5 +26,5 @@ export const Route = createFileRoute('/$locale/privacy')({
 
 function PrivacyRoute() {
   const { d } = Route.useLoaderData()
-  return <PrivacyContent d={d} />
+  return <LegalDoc d={d} />
 }

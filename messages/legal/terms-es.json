@@ -1,356 +1,148 @@
 {
   "pageTitle": "Términos y Condiciones",
-  "effectiveDate": "Fecha de entrada en vigor: July 30th, 2026",
-  "lastUpdated": "Última actualización: November 26th, 2026",
-  "intro": "Estos Términos y Condiciones (\"Términos\") regulan su uso de la aplicación móvil y el sitio web de Spektt en spektt.com (\"Plataforma\", \"Servicio\", \"App\"), operados por Axlume Tech Limited (\"Spektt\", \"nosotros\", \"nos\", \"nuestro\"), una empresa registrada bajo la Corporate Affairs Commission (CAC) de la República Federal de Nigeria. Al crear una cuenta o utilizar el Servicio, usted acepta estos Términos en su totalidad. Si no está de acuerdo, debe dejar de utilizar el Servicio y eliminar su cuenta.",
-  "toc": {
-    "title": "Tabla de Contenidos",
-    "items": [
-      "1. Descripción General del Servicio",
-      "2. Elegibilidad y Restricciones de Edad",
-      "3. Registro y Seguridad de la Cuenta",
-      "4. Contenido que Usted Sube",
-      "5. Conducta Prohibida",
-      "6. Showdowns",
-      "7. Licencias de Contenido y Mensajes Privados",
-      "8. Mensajería Directa",
-      "9. Protección Infantil y CSAM",
-      "10. Clusters",
-      "11. Controles de Bloqueo y Seguridad",
-      "12. Gamificación (XP, Niveles y Insignias)",
-      "13. Suscripción Spektt Pro",
-      "14. Propiedad Intelectual y Marcas Registradas",
-      "15. Infracción de Derechos de Autor",
-      "16. Limitación de Responsabilidad",
-      "17. Exención de Responsabilidad e Indemnización",
-      "18. Terminación de la Cuenta",
-      "19. Términos Generales",
-      "20. Contacto"
-    ]
-  },
-  "s1": {
-    "heading": "1. DESCRIPCIÓN GENERAL DEL SERVICIO",
-    "s1_1_heading": "1.1 Qué es Spektt",
-    "s1_1_body": "Spektt es una plataforma de comunidad creativa creada para fotógrafos, videógrafos, animadores 3D, ingenieros de sonido, artistas digitales y otros creativos. La plataforma permite a los usuarios registrados (\"Creativos\", \"usted\", \"su\") subir y compartir trabajos creativos, competir en Showdowns, aumentar su audiencia, ganar XP e insignias, comunicarse con otros creativos y organizar o unirse a comunidades creativas llamadas Clusters.",
-    "s1_2_heading": "1.2 Servicios Proporcionados",
-    "s1_2_body": "Nuestros servicios incluyen herramientas para la carga y visualización de contenido, competencias creativas (Showdowns), grupos comunitarios (Clusters), mensajería directa, gamificación (XP, niveles, insignias, clasificaciones), funciones opcionales de suscripción paga (Spektt Pro), cuentas de marca y artículos escritos por Spektt.",
-    "s1_3_heading": "1.3 Aceptación de los Términos",
-    "s1_3_body": "Al descargar, instalar o utilizar la App, usted confirma que ha leído, entendido y acepta quedar sujeto a estos Términos y a nuestra Política de Privacidad. Si utiliza el Servicio en nombre de una organización, declara que tiene autoridad para vincular a dicha organización a estos Términos. Si utiliza Spektt como marca (una cuenta de empresa), también se aplican nuestras Condiciones para marcas (spektt.com/brand-terms); para las cuentas de marca y los Showdowns de marca, prevalecen sobre estos Términos.",
-    "s1_4_heading": "1.4 Contenido y Comunicaciones — Definiciones",
-    "s1_4_visual": "\"Contenido Visual\" significa las fotos y videos que usted sube a la plataforma.",
-    "s1_4_public": "\"Comunicaciones Públicas\" significa comentarios, subtítulos, descripciones, etiquetas, publicaciones de Cluster y otro contenido que usted publica públicamente en la plataforma.",
-    "s1_4_private": "\"Mensajes Privados\" significa mensajes directos enviados entre usted y otro usuario a través de la función de mensajería de Spektt. Los Mensajes Privados están explícitamente excluidos de todas las concesiones de licencia de contenido en estos Términos — consulte la Sección 7 para más detalles.",
-    "s1_5_heading": "1.5 Privacidad",
-    "s1_5_body": "Nuestra Política de Privacidad explica cómo recopilamos, usamos y protegemos sus datos personales y forma parte de estos Términos."
-  },
-  "s2": {
-    "heading": "2. ELEGIBILIDAD Y RESTRICCIONES DE EDAD",
-    "s2_1_heading": "2.1 Edad Mínima",
-    "s2_1_body": "Spektt es solo para adultos. Debes tener al menos 18 años para usar Spektt. Al crear una cuenta, confirmas que cumples este requisito. Si tienes menos de 18 años, no debes usar el Servicio.",
-    "s2_2_heading": "2.2 Cuentas de menores de 18 años",
-    "s2_2_body": "Si sabemos que una cuenta pertenece a alguien menor de 18 años, la cerramos y eliminamos sus datos (consulta nuestra Política de Privacidad). Todas las funciones —mensajería, Clusters, Showdowns y Spektt Pro— son solo para adultos; los premios en efectivo de los Showdowns Premium además requieren una cuenta bancaria nigeriana.",
-    "s2_3_heading": "2.3 Información Precisa",
-    "s2_3_body": "Debe proporcionar información precisa al crear su cuenta, incluida su fecha de nacimiento real. Proporcionar una fecha de nacimiento falsa para eludir las restricciones de edad constituye una violación de estos Términos y puede resultar en la terminación permanente de la cuenta."
-  },
-  "s3": {
-    "heading": "3. REGISTRO Y SEGURIDAD DE LA CUENTA",
-    "s3_1_heading": "3.1 Creación de Cuenta",
-    "s3_1_body": "Para usar Spektt debe registrarse con un nombre completo válido, nombre de usuario, dirección de correo electrónico y contraseña. Toda la información debe ser precisa y mantenerse actualizada.",
-    "s3_2_heading": "3.2 Nombre de Usuario e Identidad",
-    "s3_2_body": "No puede utilizar el nombre o la dirección de correo electrónico de otra persona sin permiso. Los nombres de usuario y los nombres visibles no deben ser ofensivos, vulgares ni estar destinados a hacerse pasar por otra persona, una marca o el propio Spektt.",
-    "s3_3_heading": "3.3 Seguridad de la Cuenta",
-    "s3_3_body": "Usted es responsable de mantener la confidencialidad de su contraseña y de toda actividad que ocurra bajo su cuenta. Notifíquenos inmediatamente en support@spektt.com si sospecha de acceso no autorizado a su cuenta.",
-    "s3_4_heading": "3.4 Una Cuenta por Persona",
-    "s3_4_body": "Cada persona puede tener solo una cuenta de Spektt. Crear múltiples cuentas para manipular votos, evadir suspensiones o eludir cualquier restricción de la plataforma constituye una violación de estos Términos y puede resultar en prohibiciones permanentes de todas las cuentas asociadas."
-  },
-  "s4": {
-    "heading": "4. CONTENIDO QUE USTED SUBE",
-    "s4_1_heading": "4.1 Qué Puede Subir",
-    "s4_1_body": "Cada publicación admite una pieza de contenido multimedia — una sola foto o un solo video — seleccionada desde su galería. Usted debe poseer los derechos de todo lo que suba. El contenido que incluya personas identificables requiere su consentimiento.",
-    "s4_2_heading": "4.2 Propiedad del Contenido",
-    "s4_2_body": "Usted conserva la plena propiedad de los derechos de autor de todo el Contenido Visual y las Comunicaciones Públicas que suba. Spektt no reclama la propiedad de su contenido.",
-    "s4_3_heading": "4.3 Licencia que Usted Otorga a Spektt (Contenido Público)",
-    "s4_3_body": "Al subir Contenido Visual o publicar Comunicaciones Públicas en Spektt, usted otorga a Axlume Tech Limited una licencia no exclusiva, mundial y libre de regalías para usar, reproducir, mostrar, distribuir y promocionar dicho contenido con el propósito de operar y comercializar el Servicio. Esta licencia se aplica únicamente a su contenido público, no se aplica a los Mensajes Privados (consulte la Sección 7.3), y finaliza cuando elimina el contenido o su cuenta, sujeto a retrasos técnicos razonables de propagación y obligaciones legales de conservación. No le da derecho a ninguna compensación adicional más allá de los premios o funciones ofrecidos expresamente por Spektt.",
-    "s4_4_heading": "4.4 Sus Garantías",
-    "s4_4_intro": "Al subir contenido, usted garantiza que:",
-    "s4_4_items": [
-      "Posee o tiene los derechos, licencias y permisos necesarios para dicho contenido",
-      "El contenido no infringe ninguna propiedad intelectual, privacidad u otros derechos de terceros",
-      "Ha obtenido cualquier autorización requerida de modelos o propiedades",
-      "El contenido cumple con estos Términos y nuestras Directrices de la Comunidad"
-    ],
-    "s4_5_heading": "4.5 Publicaciones",
-    "s4_5_body": "No hay límite de lo que puedes publicar, en ningún plan. Para proteger la Plataforma, Spektt puede restringir las subidas automatizadas o masivas que parezcan abusivas; esto nunca afecta al uso normal."
-  },
-  "s5": {
-    "heading": "5. CONDUCTA PROHIBIDA",
-    "intro": "No debe utilizar Spektt para:",
-    "content_heading": "Violaciones de contenido",
-    "content_items": [
-      "Subir contenido que no posee o para el cual no tiene derechos",
-      "Publicar contenido explícito, pornográfico o sexualmente sugestivo",
-      "Publicar contenido violento, gráfico o perturbador",
-      "Publicar contenido odioso, discriminatorio o abusivo basado en raza, etnia, religión, género, orientación sexual, discapacidad u origen nacional",
-      "Publicar contenido que promueva o glorifique la violencia, la autolesión o actividades ilegales",
-      "Hacerse pasar por cualquier persona, marca u organización",
-      "Subir contenido generado por IA sin revelarlo claramente como tal",
-      "Publicar contenido con marcas de agua de otras plataformas"
-    ],
-    "platform_heading": "Manipulación de la plataforma",
-    "platform_items": [
-      "Crear múltiples cuentas para manipular votos, resultados de concursos o métricas de la plataforma",
-      "Coordinarse con otros para inflar artificialmente los votos (\"anillos de votos\")",
-      "Usar bots, scripts o herramientas automatizadas para interactuar con la plataforma",
-      "Intentar acceder a la cuenta o datos privados de otro usuario",
-      "Realizar ingeniería inversa, modificar o explotar el software del Servicio",
-      "Extraer, recopilar datos o extraer sistemáticamente contenido sin permiso",
-      "Intentar eludir las funciones de seguridad o las restricciones de edad"
-    ],
-    "messaging_heading": "Violaciones de mensajería",
-    "messaging_items": [
-      "Enviar mensajes acosadores, amenazantes o abusivos",
-      "Enviar contenido promocional no solicitado o spam",
-      "Compartir contenido explícito o para adultos mediante mensajes privados",
-      "Solicitar a menores para cualquier propósito mediante mensajes",
-      "Intentar contactar a un usuario que haya rechazado su solicitud de mensaje utilizando cuentas alternativas",
-      "Compartir información privada de otra persona sin su consentimiento mediante mensajes"
-    ],
-    "general_heading": "General",
-    "general_items": [
-      "Usar la plataforma para cualquier propósito ilegal",
-      "Vender, transferir o reasignar su cuenta a otra persona",
-      "Usar marcas registradas de Spektt en nombres comerciales, logotipos o productos sin permiso por escrito"
-    ]
-  },
-  "s6": {
-    "heading": "6. SHOWDOWNS",
-    "s6_1_heading": "6.1 Dos Tipos de Showdowns",
-    "s6_1_body": "Spektt organiza dos tipos de competencias creativas: Pulse Showdowns — 100% votados por fans con premios de XP e insignias; y Premium Showdowns — evaluación en dos etapas que combina votos de fans (60%) y puntuaciones de jueces expertos (40%), con premios reales en efectivo pagados a una cuenta bancaria nigeriana.",
-    "s6_2_heading": "6.2 Elegibilidad para Showdowns",
-    "s6_2_body": "Para participar en cualquier Showdown debe tener 18 años o más, no estar ubicado en Qatar, UAE o Arabia Saudita, y no haber sido asignado como juez de ese Showdown. Para los Premium Showdowns (premios en efectivo), además debe ser titular de una cuenta bancaria nigeriana.",
-    "s6_3_heading": "6.3 Reglas de Participación",
-    "s6_3_items": [
-      "Una participación por usuario por Showdown",
-      "Puede enviar una nueva carga o seleccionar una publicación existente de su perfil",
-      "Su participación debe ser un trabajo original que le pertenezca y que cumpla con la temática del Showdown",
-      "Las participaciones no pueden retirarse una vez que comienza la etapa de votación"
-    ],
-    "s6_4_heading": "6.4 Visualización y Aleatorización de Participaciones",
-    "s6_4_body": "Las participaciones se muestran en un orden aleatorio único para cada espectador, determinado por una combinación de su ID de usuario y el ID del Showdown. Esto es intencional — diseñado para garantizar una visibilidad justa para todas las participaciones independientemente de la cantidad de seguidores. No es un fallo del sistema.",
-    "s6_5_heading": "6.5 Votación",
-    "s6_5_items": [
-      "Cada usuario registrado de Spektt puede emitir un voto por Showdown",
-      "Puede votar en múltiples Showdowns; solo cuentan para un resultado los votos de cuentas con correo electrónico verificado",
-      "Los conteos de votos permanecen ocultos hasta que finaliza el Showdown",
-      "La manipulación de votos resulta en descalificación inmediata y medidas sobre la cuenta"
-    ],
-    "s6_6_heading": "6.6 Determinación del Ganador",
-    "s6_6_pulse": "Pulse: las participaciones se clasifican por número de votos. Los empates se resuelven por hora de envío (gana la enviada antes). Se muestran las 15 primeras.",
-    "s6_6_premium": "Premium: Spektt elige a los jueces de cada Showdown Premium (de tres a siete); nunca lo hace el organizador, una marca presentadora ni un administrador de Cluster. Los jueces califican las 20 participaciones más votadas por los fans (cada juez da a cada participación una puntuación de 0 a 100). Puntuación Final = (Puntuación de Voto Normalizada × 60%) + (Promedio de Puntuación de los Jueces × 40%). Se muestran los 15 mejores. Los empates se resuelven por los votos de los fans y, después, por la hora de envío (gana la enviada antes).",
-    "s6_7_heading": "6.7 Decisiones de los Jueces",
-    "s6_7_body": "Las puntuaciones y decisiones de los jueces son definitivas. Spektt no interfiere con las calificaciones individuales de los jueces. Las violaciones genuinas de las reglas (manipulación de votos, participación plagiada, participante no elegible) pueden reportarse mediante la función de reporte en la App o a showdowns@spektt.com. El desacuerdo con las puntuaciones o votos de la comunidad no constituye motivo de disputa.",
-    "s6_8_heading": "6.8 Premios — Pulse Showdowns",
-    "s6_8_body": "Bonificaciones de XP e insignias de posición (oro, plata, bronce). Estas no tienen valor monetario y no pueden intercambiarse por dinero.",
-    "s6_9_heading": "6.9 Premios — Premium Showdowns (Efectivo)",
-    "s6_9_intro": "Los premios en efectivo se otorgan al 1.º, 2.º y 3.º lugar. Los montos de los premios se muestran en la página de detalles del Showdown.",
-    "s6_9_items": [
-      "Se le notificará cuando se anuncien los resultados",
-      "Tiene 14 días desde el anuncio para presentar su reclamación",
-      "Debe proporcionar el nombre de su banco, número de cuenta y nombre de la cuenta. El ID fiscal es opcional pero recomendado",
-      "Se deduce un impuesto de retención del 10% de acuerdo con la legislación fiscal nigeriana",
-      "Los premios se pagan únicamente a cuentas bancarias nigerianas (formato NUBAN de 10 dígitos)",
-      "Si no reclama dentro de los 14 días, su premio pasa al participante elegible mejor clasificado que no haya recibido un premio, que dispone entonces de 7 días para reclamarlo. Un premio pasa al siguiente como máximo dos veces; uno que siga sin reclamarse no se otorga (en un Showdown presentado por una marca, vuelve a la marca). Consulte las Reglas oficiales de los Showdowns §9",
-      "Spektt no es responsable de los pagos fallidos causados por datos bancarios incorrectos proporcionados por el ganador"
-    ],
-    "s6_10_heading": "6.10 Participaciones Insuficientes",
-    "s6_10_body": "Si un Showdown no alcanza el mínimo de participaciones (5 para Pulse, 10 para Premium) al cierre del período de envío, su organizador puede ampliar el período de envío, con una nueva fecha límite de hasta 30 días; si no se amplía en 7 días, se cerrará sin resultado y no se otorgarán premios. Un Showdown presentado por una marca se amplía una vez, automáticamente, 7 días; si sigue sin alcanzarlo, se cierra y el bote de la marca vuelve a su crédito (Condiciones para marcas §8).",
-    "s6_11_heading": "6.11 Showdowns Cancelados",
-    "s6_11_body": "Spektt se reserva el derecho de cancelar cualquier Showdown en cualquier momento. En caso de cancelación, no se otorgarán premios y las participaciones no serán elegibles para compensación.",
-    "s6_7a_heading": "6.7A Descalificación y Reincorporación de Participaciones",
-    "s6_7a_body": "Los moderadores de Spektt pueden descalificar una participación que infrinja estos Términos (plagio, manipulación de votos, participante no elegible) en cualquier momento mientras el Showdown siga activo. Una participación descalificada se elimina de los resultados y se notifica al participante la descalificación y el motivo. Mientras el Showdown siga activo, un moderador puede revertir una descalificación y reincorporar la participación. Una vez que el Showdown termina, las decisiones de descalificación son definitivas y no pueden apelarse mediante el proceso estándar de disputas — consulte la Sección 6.7."
-  },
-  "s7": {
-    "heading": "7. LICENCIAS DE CONTENIDO Y MENSAJES PRIVADOS",
-    "s7_1_heading": "7.1 Licencia de Contenido Público",
-    "s7_1_body": "La licencia que usted otorga a Spektt en la Sección 4.3 se aplica únicamente a su contenido público — Contenido Visual y Comunicaciones Públicas que publique en la plataforma. Tras la eliminación de la cuenta, eliminaremos su contenido según lo descrito en la Política de Privacidad, sujeto a nuestras obligaciones legales de conservación.",
-    "s7_2_heading": "7.2 Licencia de Comunicaciones Públicas",
-    "s7_2_body": "Usted otorga a Spektt el derecho de mostrar y distribuir sus Comunicaciones Públicas (comentarios, subtítulos, publicaciones de Cluster) como parte de la operación del Servicio.",
-    "s7_2_important_label": "IMPORTANTE — Los Mensajes Privados están excluidos:",
-    "s7_2_important_body": "Los mensajes directos privados no están cubiertos por esta licencia ni por ninguna otra concesión de licencia en estos Términos. Spektt no reclama ningún derecho para usar, reproducir, publicar o comercializar el contenido de sus mensajes privados para ningún propósito distinto de entregarlos al destinatario previsto y hacer cumplir nuestras políticas de seguridad cuando un mensaje sea reportado.",
-    "s7_3_heading": "7.3 Licencia Promocional",
-    "s7_3_body": "Usted otorga a Spektt permiso para usar su Contenido Visual público y la información de su perfil con fines promocionales sin aprobación ni compensación adicional. Spektt hará esfuerzos razonables para darle crédito cuando use su trabajo con fines promocionales. Esta licencia promocional explícitamente no se aplica a los Mensajes Privados."
-  },
-  "s8": {
-    "heading": "8. MENSAJERÍA DIRECTA",
-    "s8_1_heading": "8.1 Sistema de Solicitud de Mensajes",
-    "s8_1_body": "Para iniciar una conversación, debe enviar una solicitud de mensaje. El destinatario puede aceptarla o rechazarla. La conversación completa solo es posible una vez que su solicitud haya sido aceptada. Solo puede enviar un mensaje como parte de la solicitud.",
-    "s8_2_heading": "8.2 Solicitudes Rechazadas",
-    "s8_2_body": "Si su solicitud es rechazada, no podrá contactar nuevamente a ese usuario durante 30 días por ningún medio en la plataforma. Eludir esta restricción mediante cuentas alternativas constituye una violación y puede resultar en la terminación permanente de la cuenta.",
-    "s8_3_heading": "8.3 Conversaciones Aceptadas",
-    "s8_3_body": "Una vez aceptada, ambas partes pueden enviarse mensajes libremente, sujetas a estos Términos. Cualquiera de las partes puede bloquear a la otra en cualquier momento para finalizar la conversación.",
-    "s8_4_heading": "8.4 Conducta Prohibida en Mensajería",
-    "s8_4_items": [
-      "Contenido sexual, explícito o para adultos de cualquier tipo",
-      "Acoso, amenazas, intimidación o discurso de odio",
-      "Contenido promocional no solicitado o spam",
-      "Compartir información personal de terceros sin consentimiento",
-      "Cualquier contenido que viole la ley aplicable, incluidas las leyes de protección infantil",
-      "Eludir el sistema de solicitud de mensajes utilizando múltiples cuentas",
-      "Solicitar a menores para cualquier propósito",
-      "Coordinar actividades ilegales"
-    ],
-    "s8_5_heading": "8.5 Moderación",
-    "s8_5_body": "Spektt no lee proactivamente los mensajes privados. Revisaremos el contenido de los mensajes únicamente cuando un mensaje haya sido reportado por un participante.",
-    "s8_6_heading": "8.6 Eliminación de Mensajes",
-    "s8_6_body": "Los mensajes eliminados se reemplazan con \"Este mensaje fue eliminado\" para ambos participantes y se eliminan permanentemente de nuestros servidores dentro de 30 días. Eliminar una conversación la elimina inmediatamente de su vista y la elimina permanentemente de nuestros servidores dentro de 30 días.",
-    "s8_7_heading": "8.7 Terminación de Cuenta y Mensajes",
-    "s8_7_body": "Tras la eliminación de la cuenta, sus conversaciones se eliminan inmediatamente de su vista. Los mensajes de cuentas bloqueadas pueden conservarse como evidencia en investigaciones de moderación en curso. Cuando la eliminación se completa tras el periodo de gracia de 30 días, sus conversaciones — y todos sus mensajes — se eliminan permanentemente para ambos participantes."
-  },
-  "s9": {
-    "heading": "9. PROTECCIÓN INFANTIL Y CSAM",
-    "p1": "Spektt tiene una política de tolerancia cero frente al material de abuso sexual infantil (CSAM) o cualquier contenido que explote sexualmente, ponga en peligro o solicite a menores. Esto se aplica a todas las áreas de la plataforma, incluidos mensajes privados, cargas, comentarios y Clusters.",
-    "p2": "Cualquier usuario que sea encontrado compartiendo, distribuyendo, solicitando o poseyendo dicho material será bloqueado inmediata y permanentemente y reportado a las autoridades nacionales e internacionales pertinentes encargadas de hacer cumplir la ley, incluidas NAPTIP y NCMEC cuando corresponda.",
-    "p3": "Si encuentra dicho contenido en cualquier parte de la plataforma, repórtelo inmediatamente utilizando la función de reporte en la App o enviando un correo a legal@spektt.com. No interactúe ni comparta el contenido."
-  },
-  "s10": {
-    "heading": "10. CLUSTERS",
-    "s10_1_heading": "10.1 Qué son los Clusters",
-    "s10_1_body": "Los Clusters son comunidades creativas temáticas en Spektt con su propio feed, Showdowns y moderación. Todos los Clusters son abiertos — cualquier usuario puede encontrarlos y unirse a ellos.",
-    "s10_2_heading": "10.2 Creación de un Cluster",
-    "s10_2_body": "Cualquier usuario puede crear un Cluster cuando su cuenta tenga al menos 7 días; las cuentas gratuitas además deben haber subido al menos 4 obras. Las cuentas gratuitas pueden crear Clusters hasta el límite de su cuenta; las cuentas Spektt Pro pueden crear Clusters ilimitados. Al crear un Cluster, te conviertes en su administrador y aceptas la responsabilidad de moderarlo de acuerdo con estos Términos.",
-    "s10_3_heading": "10.3 Responsabilidades del Administrador del Cluster",
-    "s10_3_body": "Como administrador de un Cluster puede: organizar Cluster Showdowns, eliminar publicaciones, bloquear o suspender miembros, nombrar moderadores, fijar publicaciones, archivar el Cluster y transferir derechos de administrador. Spektt se reserva el derecho de intervenir en cualquier Cluster por violaciones que afecten a toda la plataforma independientemente de la moderación a nivel de Cluster.",
-    "s10_4_heading": "10.4 Inactividad del Administrador",
-    "s10_4_body": "Si un administrador de Cluster permanece inactivo durante 30 días, recibirá una advertencia. Después de 45 días de inactividad, los derechos de administrador se transfieren automáticamente al moderador más antiguo o al miembro con más tiempo en el Cluster.",
-    "s10_5_heading": "10.5 Cluster Showdowns",
-    "s10_5_body": "Los Cluster Showdowns siguen las mismas reglas de Pulse y Premium que los Showdowns globales (consulte la Sección 6). Un Cluster solo puede tener un Showdown activo a la vez — no se puede crear un nuevo Showdown de Cluster mientras otro siga en curso (desde «Próximamente» hasta los resultados). Esta restricción no se aplica a los Showdowns globales."
-  },
-  "s11": {
-    "heading": "11. CONTROLES DE BLOQUEO Y SEGURIDAD",
-    "p1": "Los usuarios pueden bloquear a otros usuarios en cualquier momento. El bloqueo impide que el usuario bloqueado le envíe mensajes o solicitudes de mensaje, limita su capacidad de interactuar con su contenido, no le notifica que ha sido bloqueado y puede ser revertido por el usuario que realizó el bloqueo en cualquier momento.",
-    "p2": "Spektt no media disputas relacionadas con bloqueos. Los usuarios bloqueados que crean que un bloqueo fue aplicado por error deben contactar a support@spektt.com."
-  },
-  "s12": {
-    "heading": "12. GAMIFICACIÓN (XP, NIVELES E INSIGNIAS)",
-    "s12_1_heading": "12.1 Naturaleza de las Funciones de Gamificación",
-    "s12_1_body": "XP, niveles, rangos, insignias y posiciones en la clasificación no tienen valor monetario y no pueden intercambiarse por dinero, transferirse ni retirarse de la plataforma.",
-    "s12_2_heading": "12.2 Cómo Ganar XP",
-    "s12_2_body": "La XP premia lo que la comunidad da a tu trabajo: participar y clasificarte en Showdowns, los votos que reciben tus participaciones (sumados al publicarse los resultados), los hitos de vistas y votos, y el crecimiento de un Cluster que creaste. Publicar, dar me gusta, votar y unirte o crear un Cluster no dan XP. Solo las cuentas con correo verificado y en regla generan XP para otros, y tus propias vistas y votos nunca cuentan. Spektt puede introducir otras formas de ganar XP con el tiempo. Los usuarios de Spektt Pro obtienen un multiplicador de XP que crece con el nivel: 1,25× en Newcomer y Emerging, 1,5× en Rising Star y Established, 1,75× en Verified y 2× en Legendary.",
-    "s12_3_heading": "12.3 Derechos de Spektt sobre la Gamificación",
-    "s12_3_body": "Spektt se reserva el derecho de ajustar valores de XP, criterios de insignias, umbrales de niveles, metodología de clasificación o cualquier otro aspecto del sistema de gamificación en cualquier momento sin previo aviso ni compensación. El XP acumulado y las insignias obtenidas no se eliminarán retroactivamente excepto en casos de violación de cuenta. Una participación en un Showdown descalificada pierde la XP que ganó por votos."
-  },
-  "s13": {
-    "heading": "13. SUSCRIPCIÓN SPEKTT PRO",
-    "s13_1_heading": "13.1 Qué es Spektt Pro",
-    "s13_1_body": "Spektt Pro es una suscripción de pago opcional que desbloquea Spotlights y Colecciones ilimitados, creación ilimitada de Clusters, marcadores de showdowns y listas de participaciones guardadas ilimitados, una insignia Pro, un aumento de XP escalonado según el nivel (ver Sección 12.2) y otros beneficios. Las publicaciones son ilimitadas en todos los planes. Los precios actuales se muestran en la App.",
-    "s13_2_heading": "13.2 Cómo Funcionan los Pagos",
-    "s13_2_body": "Todos los pagos son procesados completamente por Apple (App Store) o Google (Google Play). Spektt no recibe ni almacena los datos de su tarjeta de pago.",
-    "s13_3_heading": "13.3 Renovación de la Suscripción",
-    "s13_3_body": "Las suscripciones se renuevan automáticamente a menos que se cancelen antes de la fecha de renovación mediante la configuración de suscripción de su dispositivo.",
-    "s13_4_heading": "13.4 Reembolsos",
-    "s13_4_body": "Las solicitudes de reembolso son gestionadas exclusivamente por Apple o Google. Spektt no puede emitir reembolsos directamente.",
-    "s13_5_heading": "13.5 Cambios en el Servicio",
-    "s13_5_body": "Spektt puede modificar, suspender o discontinuar las funciones de Spektt Pro en cualquier momento. Los cambios materiales se comunicarán mediante notificación en la App o correo electrónico."
-  },
-  "s14": {
-    "heading": "14. PROPIEDAD INTELECTUAL Y MARCAS REGISTRADAS",
-    "s14_1_heading": "14.1 Propiedad de Spektt",
-    "s14_1_body": "Las marcas registradas de Spektt — incluyendo \"Spektt,\" \"spektt.com\" y los logotipos, diseños y nombres de servicio asociados — son propiedad de Axlume Tech Limited y están protegidas bajo la ley aplicable. No puede utilizar marcas registradas de Spektt en relación con ningún producto, servicio, nombre comercial o dominio sin nuestro permiso por escrito.",
-    "s14_2_heading": "14.2 Contenido de la Plataforma",
-    "s14_2_body": "Todo el software, diseño, código y contenido no generado por usuarios de la plataforma es propiedad de Axlume Tech Limited. No puede copiar, modificar, distribuir ni crear obras derivadas sin permiso por escrito."
-  },
-  "s15": {
-    "heading": "15. INFRACCIÓN DE DERECHOS DE AUTOR",
-    "s15_1_heading": "15.1 Política",
-    "s15_1_body": "Spektt respeta los derechos de propiedad intelectual y eliminará contenido infractor y tomará medidas contra infractores reincidentes.",
-    "s15_2_heading": "15.2 Reporte de Infracción",
-    "s15_2_intro": "Para reportar contenido que considere que infringe sus derechos de autor, envíe un correo a legal@spektt.com con:",
-    "s15_2_items": [
-      "Su información de contacto",
-      "Una descripción de la obra protegida por derechos de autor y del contenido presuntamente infractor (incluyendo su ubicación en la plataforma)",
-      "Una declaración de buena fe de que el uso no está autorizado",
-      "Una declaración, bajo pena de perjurio, de que la información es precisa y de que usted es el titular de los derechos o está autorizado para actuar en su nombre",
-      "Su firma (electrónica es aceptable)"
-    ],
-    "s15_3_heading": "15.3 Contra-Notificación",
-    "s15_3_body": "Si cree que el contenido fue eliminado por error, envíe un correo a legal@spektt.com con su información de contacto, una descripción del contenido eliminado, una declaración bajo pena de perjurio de que el contenido fue eliminado por error y su consentimiento a la jurisdicción de la República Federal de Nigeria.",
-    "s15_4_heading": "15.4 Obligación de Notificación de Infracción",
-    "s15_4_body": "Si llega a saber que el contenido que ha utilizado en Spektt es objeto de una reclamación por infracción, debe cesar inmediatamente el uso de dicho contenido y notificarnos en legal@spektt.com."
-  },
-  "s16": {
-    "heading": "16. LIMITACIÓN DE RESPONSABILIDAD",
-    "s16_1_heading": "16.1 Servicio Proporcionado \"Tal Como Está\"",
-    "s16_1_body": "El Servicio se proporciona \"TAL COMO ESTÁ\" y \"SEGÚN DISPONIBILIDAD\". Spektt no ofrece garantías — expresas o implícitas — incluidas garantías de comerciabilidad, idoneidad para un propósito particular o no infracción.",
-    "s16_2_heading": "16.2 De Qué No Somos Responsables",
-    "s16_2_intro": "En la máxima medida permitida por la ley aplicable, Spektt no es responsable de:",
-    "s16_2_items": [
-      "Errores o interrupciones en el Servicio",
-      "Contenido publicado por otros usuarios",
-      "Pérdida de datos o contenido",
-      "Daños indirectos, incidentales, especiales o consecuentes",
-      "Pérdida de ganancias o interrupción del negocio",
-      "Acciones u omisiones de servicios de terceros (Apple, Google, Firebase, Cloudflare, etc.)"
-    ],
-    "s16_3_heading": "16.3 Límite de Responsabilidad",
-    "s16_3_body": "La responsabilidad máxima de Spektt por daños directos se limita al total de las tarifas de suscripción Spektt Pro que usted haya pagado en los 12 meses anteriores a la reclamación, si corresponde.",
-    "s16_4_heading": "16.4 Exclusiones",
-    "s16_4_body": "Las limitaciones anteriores no se aplican a la responsabilidad derivada de muerte o lesiones personales causadas por nuestra negligencia, ni a daños causados por nuestra negligencia grave o conducta dolosa."
-  },
-  "s17": {
-    "heading": "17. EXENCIÓN DE RESPONSABILIDAD E INDEMNIZACIÓN",
-    "s17_1_heading": "17.1 Exención",
-    "s17_1_body": "En la medida permitida por la legislación nigeriana aplicable, usted libera a Axlume Tech Limited, sus directores, empleados, contratistas y sucesores de reclamaciones derivadas de la conducta de otros usuarios en la plataforma.",
-    "s17_2_heading": "17.2 Sus Obligaciones de Indemnización",
-    "s17_2_intro": "Usted acepta defender, indemnizar y mantener indemne a Axlume Tech Limited frente a todas las reclamaciones, daños, pérdidas y gastos (incluidos honorarios legales razonables) derivados de:",
-    "s17_2_items": [
-      "Su violación de estos Términos",
-      "Contenido que publique en la plataforma",
-      "Su uso del Servicio",
-      "Cualquier violación de derechos de terceros que usted cause"
-    ],
-    "s17_3_heading": "17.3 Derechos de Defensa",
-    "s17_3_body": "Spektt puede, a su propio costo, asumir el control de la defensa de cualquier reclamación sujeta a su obligación de indemnización."
-  },
-  "s18": {
-    "heading": "18. TERMINACIÓN DE LA CUENTA",
-    "s18_1_heading": "18.1 Terminación por Parte del Usuario",
-    "s18_1_body": "Puede eliminar su cuenta en cualquier momento desde Configuración → Eliminar Cuenta. La eliminación inicia un período de gracia de 30 días durante el cual su cuenta permanece bloqueada pero no eliminada permanentemente. Después de 30 días, comienza la eliminación permanente. Puede cancelar la eliminación durante esos 30 días volviendo a iniciar sesión.",
-    "s18_2_heading": "18.2 Terminación por Parte de Spektt",
-    "s18_2_body": "Podemos suspender o terminar permanentemente su cuenta si viola estos Términos, participa en fraude o abuso, o si determinamos que su presencia es perjudicial para otros usuarios o la comunidad. En casos graves (CSAM, amenazas, manipulación coordinada), la terminación es inmediata y permanente sin previo aviso.",
-    "s18_3_heading": "18.3 Efectos de la Terminación",
-    "s18_3_body": "Tras la terminación, su acceso al Servicio finaliza inmediatamente. Los usuarios eliminados no pueden volver a registrarse sin permiso expreso por escrito de Spektt."
-  },
-  "s19": {
-    "heading": "19. TÉRMINOS GENERALES",
-    "s19_1_heading": "19.1 Modificaciones de los Términos",
-    "s19_1_body": "Podemos actualizar estos Términos en cualquier momento. Cuando realicemos cambios materiales, actualizaremos la fecha de \"Última actualización\", publicaremos los Términos revisados en spektt.com/terms y, cuando la ley lo exija, te notificaremos mediante una notificación en la App o por correo electrónico. El uso continuado del Servicio después de publicarse los Términos actualizados constituye su aceptación de los cambios.",
-    "s19_2_heading": "19.2 Legislación Aplicable",
-    "s19_2_body": "Estos Términos se rigen por las leyes de la República Federal de Nigeria. Las disputas estarán sujetas a la jurisdicción exclusiva de los tribunales nigerianos. Esto se aplica salvo que la ley aplicable disponga otra cosa.",
-    "s19_3_heading": "19.3 Divisibilidad",
-    "s19_3_body": "Si alguna disposición se considera inválida o inaplicable, las disposiciones restantes continuarán en pleno vigor y efecto.",
-    "s19_4_heading": "19.4 No Renuncia",
-    "s19_4_body": "El hecho de que Spektt no haga cumplir alguna disposición no constituye una renuncia a su derecho de hacerla cumplir en el futuro.",
-    "s19_5_heading": "19.5 Cesión",
-    "s19_5_body": "Spektt puede ceder o transferir sus derechos y obligaciones en relación con una fusión, adquisición o venta de activos. Usted no puede ceder sus derechos sin nuestro consentimiento por escrito.",
-    "s19_6_heading": "19.6 Fuerza Mayor",
-    "s19_6_body": "Spektt no es responsable de retrasos o fallos causados por eventos fuera de nuestro control razonable, incluidos desastres naturales, acciones gubernamentales, fallos de infraestructura o actos de terceros.",
-    "s19_7_heading": "19.7 Sin Relación de Agencia",
-    "s19_7_body": "Nada en estos Términos crea una sociedad, agencia, relación laboral o empresa conjunta entre usted y Axlume Tech Limited.",
-    "s19_8_heading": "19.8 Acuerdo Completo",
-    "s19_8_body": "Estos Términos, junto con nuestra Política de Privacidad, constituyen el acuerdo completo entre usted y Axlume Tech Limited con respecto a su uso de Spektt.",
-    "s19_9_heading": "19.9 Cambios en el Servicio",
-    "s19_9_body": "Spektt puede modificar, suspender o discontinuar cualquier parte del Servicio en cualquier momento. No somos responsables de ninguna modificación, suspensión o discontinuación.",
-    "s19_10_heading": "19.10 Almacenamiento de Contenido",
-    "s19_10_body": "No dependa únicamente de Spektt como única copia de seguridad de su trabajo creativo. Mantenga sus propias copias de cualquier contenido que suba."
-  },
-  "s20": {
-    "heading": "20. CONTACTO",
-    "intro": "Para preguntas, inquietudes, avisos legales o reclamaciones de derechos de autor:",
-    "legal": "Legal / Privacidad: legal@spektt.com",
-    "support": "Soporte: support@spektt.com",
-    "showdowns": "Disputas de Showdown: showdowns@spektt.com",
-    "website": "Sitio web: spektt.com/contact",
-    "company": "Empresa: Axlume Tech Limited, República Federal de Nigeria",
-    "closing": "Gracias por formar parte de la comunidad de Spektt."
-  }
+  "effectiveDate": "Fecha de entrada en vigor: 30 de julio de 2026",
+  "lastUpdated": "Última actualización: 10 de diciembre de 2026",
+  "tocTitle": "Índice",
+  "intro": [
+    "Estos Términos regulan tu uso de la app Spektt y de spektt.com («Spektt»), operados por **Axlume Tech Limited**, una sociedad registrada en Nigeria («nosotros»). Al crear una cuenta o usar Spektt, los aceptas, junto con nuestra **Política de Privacidad**, nuestras **Normas de la comunidad** y las **Reglas de los Showdowns**, que forman parte de ellos. Las marcas aceptan además las **Condiciones para marcas**. Si no estás de acuerdo, no uses Spektt."
+  ],
+  "sections": [
+    {
+      "title": "1. Quién puede usar Spektt",
+      "blocks": [
+        {
+          "ul": [
+            "Debes tener **18 años o más** e indicar tu fecha de nacimiento real. Cerramos las cuentas de personas menores.",
+            "**Una cuenta por persona.** Las cuentas adicionales usadas para votar, eludir una suspensión o saltarse un límite pueden ser bloqueadas todas.",
+            "Usa tu propio nombre y tus propios datos. No suplantes a una persona, una marca ni a Spektt.",
+            "Eres responsable de tu cuenta y de su contraseña. Avisa a support@spektt.com si alguien más accede a ella.",
+            "No puedes vender ni transferir tu cuenta."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2. Tu contenido",
+      "blocks": [
+        {
+          "ul": [
+            "**Lo que publicas es tuyo.** No reclamamos la propiedad de tu trabajo.",
+            "**Lo que publiques debe ser tuyo,** o debes tener los derechos y permisos necesarios, incluido el consentimiento de las personas reconocibles. Etiqueta el trabajo hecho con IA como pide la app, e indica las colaboraciones pagadas.",
+            "**La licencia que nos das.** Sobre tu contenido **público** (publicaciones, comentarios, perfil) concedes a Axlume Tech Limited una licencia no exclusiva, mundial y gratuita para alojarlo, mostrarlo, distribuirlo y promocionarlo con el fin de operar y dar a conocer Spektt — por ejemplo, destacando tu trabajo en nuestros canales, con crédito cuando sea razonablemente posible. Termina para cada contenido cuando lo borras o borras tu cuenta, salvo cuando deba quedar una copia (el registro de un Showdown terminado, una conservación legal) y durante el tiempo que tarden en eliminarse las copias.",
+            "**Los mensajes privados quedan excluidos.** No reclamamos ningún derecho a usar tus mensajes salvo para entregarlos y actuar ante una denuncia.",
+            "**Colaboraciones.** Cuando invitas a personas a una publicación o aceptas una invitación, la publicación se acredita a todos los que figuran en ella y aparece en el perfil de cada uno. Cada uno confirma que tiene derecho a publicarla. Un colaborador puede salir de una publicación, lo que retira su nombre; quien la publicó puede borrarla. Una norma incumplida por una publicación en colaboración puede contar contra todos los acreditados.",
+            "**Artículos.** Solo te destacamos en un artículo con tu consentimiento, y lo retiramos, o tu parte, si lo pides.",
+            "Guarda tus propias copias: Spektt no es un servicio de copia de seguridad."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3. Normas de conducta",
+      "blocks": [
+        {
+          "p": "Cumple las **Normas de la comunidad**. En particular, no: publiques trabajo que no sea tuyo, contenido sexual, violencia explícita, odio, acoso o amenazas; envíes spam ni estafes a nadie; manipules votos, visualizaciones, XP o regalos (con bots, cuentas adicionales o grupos organizados); eludas bloqueos, sanciones o límites de edad; accedas a cuentas o datos ajenos; ni extraigas datos, hagas ingeniería inversa o ataques Spektt."
+        },
+        {
+          "p": "**Protección infantil:** tolerancia cero. El material de abuso sexual infantil, o cualquier contenido que sexualice, ponga en peligro o solicite a un menor, supone un bloqueo permanente inmediato y una denuncia a las autoridades. Denúncialo en la app o en legal@spektt.com."
+        },
+        {
+          "p": "Podemos retirar contenido, limitar funciones o suspender o bloquear una cuenta que incumpla estos Términos o las Normas. Puedes apelar una suspensión en la app."
+        }
+      ]
+    },
+    {
+      "title": "4. Mensajes, Clusters y seguridad",
+      "blocks": [
+        {
+          "p": "Los mensajes empiezan con una solicitud que la otra persona debe aceptar. Los Clusters son comunidades gestionadas por sus administradores según estos Términos; un administrador inactivo puede perder el Cluster en favor de sus moderadores. Puedes bloquear y denunciar a cualquiera. Nuestro equipo de seguridad solo lee los mensajes cuando se denuncian."
+        }
+      ]
+    },
+    {
+      "title": "5. Showdowns",
+      "blocks": [
+        {
+          "p": "Los Showdowns siguen las **Reglas de los Showdowns** (spektt.com/showdown-rules): quién puede participar, cómo funcionan la votación y el jurado, los premios, los impuestos, las reclamaciones y las disputas. La participación es gratuita. Los premios en efectivo están sujetos a los requisitos de elegibilidad, verificación y retención allí descritos. Nuestras decisiones sobre descalificaciones y resultados conforme a esas reglas son definitivas, salvo que la ley diga otra cosa."
+        }
+      ]
+    },
+    {
+      "title": "6. Regalos",
+      "blocks": [
+        {
+          "ul": [
+            "**Los fans** pueden enviar un regalo a un creador, comprado a través de Apple o Google. Un regalo es una muestra de apoyo voluntaria: no compra **nada** al creador — ni bienes, ni servicios, ni contenido, ni atención — y no da XP. No es una donación benéfica.",
+            "**Los reembolsos** los gestionan Apple o Google según sus normas; nosotros no podemos concederlos. Un regalo reembolsado se descuenta del saldo del creador.",
+            "**Los creadores** reciben su parte del precio de un regalo tras la comisión de la tienda, los impuestos que correspondan y la parte de Spektt, como se muestra en la app. Un regalo queda disponible tras un periodo de retención y se paga una vez verificados tus datos de pago, en los países donde pagamos y por encima del mínimo indicado en la app. Eres responsable de los impuestos sobre lo que recibes.",
+            "**Podemos retener, revertir o rechazar** regalos o pagos relacionados con fraude, medios de pago robados, regalos a uno mismo, regalos concertados o un incumplimiento de estos Términos, y podemos cerrar los regalos de una cuenta. Las marcas no pueden enviar ni recibir regalos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "7. Spektt Pro",
+      "blocks": [
+        {
+          "p": "Spektt Pro es una suscripción opcional cuyas ventajas y precio se muestran en la app. La cobran Apple o Google, se renueva automáticamente hasta que la canceles en los ajustes de tu tienda, y ellos gestionan los reembolsos. Podemos cambiar las funciones de Pro; te avisaremos de un cambio importante antes de que se aplique a un periodo pagado."
+        }
+      ]
+    },
+    {
+      "title": "8. XP, niveles e insignias",
+      "blocks": [
+        {
+          "p": "El XP, los niveles, los rangos, las insignias y las posiciones en la clasificación **no tienen valor económico** y no pueden venderse, transferirse ni canjearse por dinero. Podemos cambiar su funcionamiento en cualquier momento y retirar el XP obtenido incumpliendo las normas (por ejemplo, el de una participación descalificada)."
+        }
+      ]
+    },
+    {
+      "title": "9. Nuestra propiedad y derechos de autor",
+      "blocks": [
+        {
+          "p": "El nombre, el logotipo, la app y el diseño de Spektt pertenecen a Axlume Tech Limited; no los uses sin permiso por escrito."
+        },
+        {
+          "p": "**Reclamaciones de derechos de autor:** escribe a legal@spektt.com con tus datos de contacto, la obra, dónde está la copia en Spektt, una declaración de que crees de buena fe que el uso no está autorizado, una declaración de que tu aviso es exacto y de que eres el titular o estás autorizado a actuar en su nombre, y tu firma. Si tu contenido se retiró por error, envíanos una contranotificación con los mismos datos y tu aceptación de la jurisdicción nigeriana. Retiramos el contenido infractor y bloqueamos a los infractores reincidentes."
+        }
+      ]
+    },
+    {
+      "title": "10. Cierre de tu cuenta",
+      "blocks": [
+        {
+          "p": "Puedes eliminar tu cuenta en **Configuración → Eliminar cuenta**: se bloquea al instante y se elimina a los 30 días, salvo que vuelvas a iniciar sesión para cancelarlo (consulta la Política de Privacidad para saber qué se conserva). Podemos suspender o cerrar una cuenta que incumpla estos Términos o perjudique a otros — de inmediato en los casos graves. Quien haya sido bloqueado por nosotros no puede abrir una cuenta nueva."
+        }
+      ]
+    },
+    {
+      "title": "11. Responsabilidad",
+      "blocks": [
+        {
+          "p": "Spektt se ofrece «tal cual» y «según disponibilidad». En la medida en que lo permita la ley, no somos responsables del contenido o la conducta de otros usuarios, de interrupciones, de pérdidas de datos ni de pérdidas indirectas o consecuentes, y nuestra responsabilidad total ante ti se limita a lo que nos hayas pagado en los 12 meses anteriores a la reclamación. Nada de esto limita la responsabilidad por muerte o lesiones causadas por nuestra negligencia, por fraude, ni nada que la ley no nos permita limitar. Aceptas cubrir nuestros costes razonables derivados de reclamaciones causadas por tu incumplimiento de estos Términos o por el contenido que publiques."
+        }
+      ]
+    },
+    {
+      "title": "12. Disposiciones generales",
+      "blocks": [
+        {
+          "ul": [
+            "**Cambios:** podemos actualizar estos Términos; cambiaremos la fecha de arriba y te avisaremos en la app o por correo antes de que se aplique un cambio importante. Seguir usando Spektt después supone aceptarlo.",
+            "**Ley aplicable:** estos Términos se rigen por las leyes de Nigeria, y los tribunales nigerianos resuelven las disputas, salvo que la ley de tu país te dé derecho a acudir a tus propios tribunales.",
+            "Si una parte de estos Términos no es aplicable, el resto sigue vigente. No exigir una cláusula no supone renunciar a ella. Podemos transferir estos Términos en una fusión o venta; tú no puedes sin nuestro consentimiento. No somos responsables de hechos fuera de nuestro control razonable.",
+            "Estos Términos, junto con los documentos citados al principio, constituyen el acuerdo completo entre tú y nosotros sobre Spektt."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "13. Contacto",
+      "blocks": [
+        {
+          "p": "Legal y privacidad: **legal@spektt.com** · Soporte: support@spektt.com · Disputas de Showdowns: showdowns@spektt.com · spektt.com/contact · Axlume Tech Limited, Nigeria."
+        }
+      ]
+    }
+  ]
 }

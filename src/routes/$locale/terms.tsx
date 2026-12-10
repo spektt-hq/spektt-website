@@ -3,7 +3,7 @@ import { getDictionary } from '@/dictionaries/getDictionary'
 import { getTermsDictionary } from '@/dictionaries/getTermsDictionary'
 import { type Locale } from '@/dictionaries/locales'
 import { pageHead } from '@/lib/pageHead'
-import TermsContent from '@/components/legal/terms-content'
+import LegalDoc from '@/components/legal/legal-doc'
 
 export const Route = createFileRoute('/$locale/terms')({
   loader: async ({ params }) => {
@@ -26,5 +26,5 @@ export const Route = createFileRoute('/$locale/terms')({
 
 function TermsRoute() {
   const { d } = Route.useLoaderData()
-  return <TermsContent d={d} />
+  return <LegalDoc d={d} />
 }
