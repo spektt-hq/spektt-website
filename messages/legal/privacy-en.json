@@ -103,7 +103,7 @@
     "deviceItems": [
       "Device type, operating system, OS version, app version, language preference",
       "Genuine-app check: your phone asks Google Play Integrity (Android) or Apple DeviceCheck (iOS) to confirm that requests come from the genuine Spektt app on a real device. We receive only that verdict — not your contacts, files or other personal data.",
-      "Banned-device protection: on Android we store a SHA-256 hash of your device's Android ID (unique to Spektt on that device; it resets on a factory reset), linked to the accounts used on that device (the most recent five), and count new accounts per device per day (at most three). On iOS we store no device identifier — Apple keeps a small flag for Spektt on the device (DeviceCheck). If an account is permanently banned for a serious violation of our Community Guidelines, the devices it was used on can no longer be used with Spektt; the ban is lifted if an appeal succeeds."
+      "Banned-device protection: we keep a device signal so that a phone used by a permanently banned account can't simply be used to come back, and to limit fake accounts. It is never used for advertising. If an account is permanently banned for a serious violation of our Community Guidelines, the devices it was used on can no longer be used with Spektt; the ban is lifted if an appeal succeeds."
     ],
     "gamificationHeading": "Gamification & Engagement Data",
     "gamificationItems": [

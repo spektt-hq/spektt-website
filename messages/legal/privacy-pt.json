@@ -103,7 +103,7 @@
     "deviceItems": [
       "Tipo de dispositivo, sistema operacional, versão do SO, versão do aplicativo, preferência de idioma",
       "Verificação do app autêntico: seu telefone pede ao Google Play Integrity (Android) ou ao Apple DeviceCheck (iOS) que confirme que as solicitações vêm do app autêntico do Spektt em um dispositivo real. Recebemos apenas esse veredito — não seus contatos, arquivos ou outros dados pessoais.",
-      "Proteção contra dispositivos banidos: no Android armazenamos um hash SHA-256 do Android ID do seu dispositivo (exclusivo do Spektt nesse dispositivo; ele é redefinido em uma restauração de fábrica), vinculado às contas usadas nesse dispositivo (as cinco mais recentes), e contamos as novas contas por dispositivo por dia (no máximo três). No iOS não armazenamos nenhum identificador do dispositivo — a Apple guarda um pequeno indicador para o Spektt no dispositivo (DeviceCheck). Se uma conta for banida permanentemente por uma violação grave das nossas Diretrizes da Comunidade, os dispositivos em que ela foi usada não poderão mais ser usados com o Spektt; o banimento é suspenso se um recurso for aceito."
+      "Proteção contra dispositivos banidos: guardamos um sinal do dispositivo para que um telemóvel usado por uma conta banida permanentemente não possa simplesmente ser usado para voltar, e para limitar contas falsas. Nunca é usado para publicidade. Se uma conta for banida permanentemente por uma violação grave das nossas Diretrizes da comunidade, os dispositivos em que foi usada deixam de poder ser usados com o Spektt; o banimento é levantado se um recurso for aceite."
     ],
     "gamificationHeading": "Dados de Gamificação e Engajamento",
     "gamificationItems": [
