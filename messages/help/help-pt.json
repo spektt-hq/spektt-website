@@ -135,7 +135,7 @@
         },
         {
           "q": "Meus dados estão seguros com o Spektt?",
-          "a": "Sim. Seus dados são armazenados com segurança na infraestrutura do Google Cloud (Firebase). Nunca vendemos seus dados pessoais para terceiros. Detalhes completos em spektt.com/privacy."
+          "a": "Sim. Seus dados ficam em provedores de nuvem reconhecidos, são criptografados durante a transmissão e só as pessoas e os sistemas que precisam deles têm acesso. Nunca vendemos seus dados pessoais. Todos os detalhes em spektt.com/privacy."
         },
         {
           "q": "Como reporto um bug ou envio feedback?",
@@ -148,7 +148,7 @@
       "articles": [
         {
           "q": "Que tipos de conteúdo posso enviar?",
-          "a": "Cada publicação suporta uma peça de mídia — uma única foto ou um único vídeo, selecionado da sua galeria. O Spektt aceita os formatos padrão usados pelo seu dispositivo: JPEG e PNG no Android; JPEG, PNG e HEIC no iOS. Para vídeos, qualquer formato que sua câmera armazene (MP4, MOV, etc.) é aceito."
+          "a": "Fotos e vídeos da sua galeria — até 10 em uma única publicação, e você pode misturar os dois. Os formatos comuns são aceitos: JPEG e PNG (e HEIC no iPhone) para fotos, e o que a sua câmera gravar (MP4, MOV etc.) para vídeos."
         },
         {
           "q": "Existe limite de tamanho de arquivo, resolução ou duração?",
@@ -156,15 +156,15 @@
         },
         {
           "q": "Como faço upload de uma publicação?",
-          "a": "Toque no botão \"+\" na navegação inferior. Escolha New Upload, depois selecione o tipo de mídia (imagem ou vídeo) da sua biblioteca. Adicione uma legenda e opcionalmente marque um Cluster. Toque em \"New Upload\" para publicar."
+          "a": "Toque em \"+\" na barra inferior. Escolha até 10 fotos ou vídeos (toque e arraste para mudar a ordem), confira tudo na etapa de Revisão, depois adicione uma legenda, diga se foi usada IA, adicione um rótulo se for uma parceria paga ou o seu próprio negócio, e convide até 2 colaboradores se vocês criaram juntos. Toque em Publicar."
         },
         {
           "q": "Posso enviar várias fotos ou vídeos em uma única publicação?",
-          "a": "Não — cada publicação contém uma única peça de mídia: uma foto ou um vídeo. Isso mantém o feed limpo e consistente."
+          "a": "Sim — até 10 fotos ou vídeos em uma publicação, exibidos como um carrossel que se desliza. Vale saber: um Showdown individual aceita uma única foto ou vídeo, então um carrossel não pode participar dele."
         },
         {
           "q": "Posso editar ou excluir uma publicação após publicá-la?",
-          "a": "Você pode excluir uma publicação a qualquer momento: toque no menu de opções da publicação → Delete. A edição de legenda também está disponível através de Edit Upload."
+          "a": "Sim. Abra o menu de opções da publicação → Editar para mudar a legenda, a descrição e as tags, adicionar o rótulo de IA ou mudar o rótulo de parceria paga. As fotos e os vídeos em si não podem ser trocados. Para excluir, abra o menu de opções → Excluir. Uma publicação inscrita em um Showdown em andamento não pode ser editada nem excluída até o Showdown terminar."
         },
         {
           "q": "Quem pode ver minhas publicações?",
@@ -172,7 +172,7 @@
         },
         {
           "q": "O que acontece com meu conteúdo após o upload?",
-          "a": "As fotos são entregues via Cloudflare Images (CDN global). Os vídeos são codificados e transmitidos via Bunny.net Stream. Isso garante carregamento rápido para espectadores em qualquer lugar do mundo."
+          "a": "Suas fotos e vídeos são armazenados e entregues por uma rede global, para carregar rápido onde quer que estejam seus espectadores. Vídeos novos são processados primeiro para rodar sem travar — você pode ver \"Processando\" por alguns instantes."
         },
         {
           "q": "Meu upload continua falhando. O que devo fazer?",
@@ -181,6 +181,43 @@
         {
           "q": "Posso publicar conteúdo que mostra outras pessoas?",
           "a": "Você deve ter consentimento de qualquer pessoa identificável no seu conteúdo antes de publicar. Publicar a imagem de alguém sem consentimento viola nossas Diretrizes da Comunidade."
+        }
+      ]
+    },
+    {
+      "id": "collabs",
+      "articles": [
+        {
+          "q": "O que é uma colaboração?",
+          "a": "Uma publicação feita por dois ou três criadores juntos. Ela é creditada a todos que fazem parte dela, aparece no perfil de cada um (também na aba Colaborações) e chega a todos os seguidores deles."
+        },
+        {
+          "q": "Como convido alguém para uma colaboração?",
+          "a": "Ao criar a publicação, na etapa Detalhes, adicione até 2 colaboradores. Eles recebem um convite e têm 7 dias para aceitar — a publicação vai ao ar na hora com o seu nome e o nome deles entra quando aceitam. Você pode convidar qualquer pessoa para quem poderia mandar mensagem: não alguém que você bloqueou ou que bloqueou você, nem uma marca."
+        },
+        {
+          "q": "Posso convidar alguém que ainda não está no Spektt?",
+          "a": "Sim. Em vez de escolher uma pessoa, use um link de convite para essa vaga e compartilhe onde quiser. Quando a pessoa se cadastrar e abrir o link, ela recebe o convite como qualquer outra e decide se aceita. Cada link funciona uma vez, dura 7 dias e você pode cancelá-lo enquanto estiver aberto."
+        },
+        {
+          "q": "Como aceito ou recuso um convite?",
+          "a": "Abra o convite pelas notificações ou pela própria publicação, veja a publicação e toque em Aceitar ou Recusar. Se você não fizer nada em 7 dias, o convite expira (avisamos você na véspera). Recusar apenas deixa a publicação como do outro criador."
+        },
+        {
+          "q": "Posso sair de uma colaboração ou remover alguém?",
+          "a": "Um colaborador pode sair de uma publicação a qualquer momento: o nome dele sai e ela deixa o perfil dele. Quem publicou pode cancelar um convite ainda sem resposta ou excluir a publicação."
+        },
+        {
+          "q": "Posso adicionar colaboradores depois de publicar?",
+          "a": "Não. Os colaboradores são convidados quando a publicação é criada, para que ninguém seja adicionado a um trabalho que não aceitou desde o início."
+        },
+        {
+          "q": "Quem recebe o crédito e o XP?",
+          "a": "Todos que fazem parte recebem o crédito completo — colaborar nunca divide o que você ganha. E todos respondem por ela: se uma publicação colaborativa violar as Diretrizes da comunidade, isso pode contar contra cada criador creditado."
+        },
+        {
+          "q": "Uma publicação colaborativa pode participar de um Showdown?",
+          "a": "Ainda não: um Showdown individual aceita uma obra de uma só pessoa. Showdowns em dupla estão planejados."
         }
       ]
     },
@@ -209,11 +246,11 @@
         },
         {
           "q": "Existem restrições sobre quem pode participar?",
-          "a": "Sim. Dois tipos de restrições se aplicam:\n\nIdade — Os Showdowns, como todo o Spektt, são apenas para adultos com 18 anos ou mais.\n\nGeografia — Usuários no Catar, Emirados Árabes Unidos e Arábia Saudita não podem participar de nenhum Showdown. Premium Showdowns (prêmios em dinheiro) estão atualmente abertos apenas para participantes nigerianos — os pagamentos são feitos para contas bancárias nigerianas. Se sua região for restrita, você verá um aviso na página de detalhes do Showdown.\n\nJurados não podem participar dos Showdowns que foram designados para julgar."
+          "a": "Sim. Dois tipos de restrições se aplicam:\n\nIdade — Os Showdowns, como todo o Spektt, são apenas para adultos com 18 anos ou mais.\n\nGeografia — Usuários no Catar, Emirados Árabes Unidos e Arábia Saudita não podem participar de nenhum Showdown. Premium Showdowns (prêmios em dinheiro) estão atualmente abertos apenas para participantes nigerianos — os pagamentos são feitos para contas bancárias nigerianas. Se sua região for restrita, você verá um aviso na página de detalhes do Showdown.\n\nJurados não podem participar dos Showdowns que foram designados para julgar.\n\nCada inscrição é uma única foto ou vídeo, só seu: carrosséis e publicações colaborativas não podem participar de um Showdown individual."
         },
         {
-          "q": "A ordem das entradas é aleatória? Por que vejo as entradas em uma ordem diferente da do meu amigo?",
-          "a": "Sim — a ordem das entradas é intencionalmente randomizada usando um embaralhamento determinístico. A ordem que você vê é baseada em uma combinação única do seu ID de usuário e do ID do Showdown, então cada usuário vê uma ordem consistente diferente. Você sempre verá a mesma ordem para si mesmo, mas ela será diferente da que qualquer outra pessoa vê.\n\nIsso evita que entradas de criadores com muitos seguidores apareçam sempre primeiro e dá a cada entrada uma chance justa de visibilidade."
+          "q": "Por que vejo as inscrições em uma ordem diferente do meu amigo?",
+          "a": "Cada votante vê as inscrições em uma ordem própria, para que nenhuma tenha vantagem só por ficar sempre no topo. A sua ordem continua a mesma sempre que você volta a esse Showdown."
         },
         {
           "q": "Como funciona a votação?",
@@ -365,6 +402,47 @@
         {
           "q": "Reembolsos estão disponíveis?",
           "a": "Solicitações de reembolso são processadas pela Apple ou Google. O Spektt não pode emitir reembolsos diretamente. Entre em contato com o Suporte Apple ou Suporte Google Play para solicitações de reembolso."
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "articles": [
+        {
+          "q": "O que são presentes?",
+          "a": "Uma forma de os fãs apoiarem um criador diretamente. Existem seis presentes com preço fixo; o criador recebe a maior parte do que você paga. Um presente é um agradecimento — não compra nada do criador e não é uma doação beneficente."
+        },
+        {
+          "q": "Como envio um presente?",
+          "a": "Abra o perfil do criador e toque no botão de presente ao lado do nome dele, escolha um presente e pague pela App Store ou pelo Google Play. Seus recibos ficam em Configurações → Presentes → Enviados."
+        },
+        {
+          "q": "Quem pode receber presentes?",
+          "a": "Criadores com a conta em dia que compartilham trabalho original. Uma barra de desbloqueio em Configurações → Presentes mostra o que ainda falta — por exemplo um e-mail verificado, algumas publicações originais e alguns seguidores, e nenhuma advertência recente. O Spektt também pode liberar os presentes para um criador. Marcas não podem enviar nem receber presentes."
+        },
+        {
+          "q": "Quanto de um presente fica com o criador?",
+          "a": "A loja de apps fica primeiro com a taxa dela (geralmente 15 %). O Spektt fica com 25 % do que sobra, e o criador recebe o restante. O criador vê cada presente e a divisão em Configurações → Presentes → Recebidos."
+        },
+        {
+          "q": "Quando e como os criadores recebem?",
+          "a": "Um presente fica retido por cerca de 30 dias, porque as lojas ainda podem reembolsá-lo, e depois fica disponível. Os pagamentos saem todo mês quando o seu saldo passa do mínimo mostrado no app. Na Nigéria, adicione seus dados bancários em Configurações → Presentes e nós os verificamos antes do seu primeiro pagamento; em outros países o saldo vai se acumulando até os pagamentos serem liberados no seu país."
+        },
+        {
+          "q": "Posso pedir reembolso de um presente?",
+          "a": "Os reembolsos são feitos pela Apple ou pelo Google, segundo as regras deles — o Spektt não pode concedê-los. Um presente reembolsado é descontado do saldo do criador."
+        },
+        {
+          "q": "Os presentes afetam XP, classificação ou Showdowns?",
+          "a": "Não. Dar ou receber presentes nunca muda o XP, a classificação nem o resultado de um Showdown."
+        },
+        {
+          "q": "Por que não vejo o botão de presente em um perfil?",
+          "a": "Talvez a pessoa ainda não tenha os presentes liberados, talvez seja uma marca, ou um de vocês bloqueou o outro."
+        },
+        {
+          "q": "Um presente é pagamento por um trabalho ou serviço?",
+          "a": "Não. Um presente é uma demonstração voluntária de apoio. Ele não cria nenhum acordo, e o criador não deve nada a você em troca. Para contratar alguém, use \"Disponível para trabalhar\" e as mensagens."
         }
       ]
     },

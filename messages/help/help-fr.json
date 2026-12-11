@@ -135,7 +135,7 @@
         },
         {
           "q": "Mes données sont-elles sécurisées avec Spektt ?",
-          "a": "Oui. Vos données sont stockées de manière sécurisée sur l'infrastructure Google Cloud (Firebase). Nous ne vendons jamais vos données personnelles à des tiers. Tous les détails sont disponibles sur spektt.com/privacy."
+          "a": "Oui. Vos données sont stockées chez des fournisseurs cloud reconnus, chiffrées pendant leur transmission, et seules les personnes et les systèmes qui en ont besoin y ont accès. Nous ne vendons jamais vos données personnelles. Tous les détails sur spektt.com/privacy."
         },
         {
           "q": "Comment signaler un bug ou donner un avis ?",
@@ -148,7 +148,7 @@
       "articles": [
         {
           "q": "Quels types de contenu puis-je téléverser ?",
-          "a": "Chaque publication prend en charge un seul contenu média — une seule photo ou une seule vidéo, sélectionnée depuis votre pellicule. Spektt accepte les formats standards utilisés par votre appareil : JPEG et PNG sur Android ; JPEG, PNG et HEIC sur iOS. Pour les vidéos, tout format enregistré par votre caméra (MP4, MOV, etc.) est accepté."
+          "a": "Des photos et des vidéos de votre pellicule — jusqu’à 10 dans une même publication, et vous pouvez mélanger les deux. Les formats courants sont acceptés : JPEG et PNG (et HEIC sur iPhone) pour les photos, et ce que votre appareil enregistre (MP4, MOV, etc.) pour les vidéos."
         },
         {
           "q": "Y a-t-il une limite de taille de fichier, de résolution ou de durée ?",
@@ -156,15 +156,15 @@
         },
         {
           "q": "Comment téléverser une publication ?",
-          "a": "Appuyez sur le bouton \"+\" dans la barre de navigation inférieure. Choisissez New Upload, puis sélectionnez le type de média (image ou vidéo) depuis votre bibliothèque. Ajoutez une légende et, en option, associez un Cluster. Appuyez sur \"New Upload\" pour publier."
+          "a": "Touchez « + » dans la barre du bas. Choisissez jusqu’à 10 photos ou vidéos (maintenez et faites glisser pour changer leur ordre), vérifiez-les à l’étape Vérification, puis ajoutez une légende, indiquez si l’IA a été utilisée, ajoutez une mention s’il s’agit d’un partenariat rémunéré ou de votre propre activité, et invitez jusqu’à 2 collaborateurs si vous l’avez créé ensemble. Touchez Publier."
         },
         {
           "q": "Puis-je téléverser plusieurs photos ou vidéos dans une seule publication ?",
-          "a": "Non — chaque publication contient un seul média : une photo ou une vidéo. Cela permet de garder le fil propre et cohérent."
+          "a": "Oui — jusqu’à 10 photos ou vidéos dans une publication, affichées en carrousel que l’on fait défiler. À savoir : un Showdown solo accepte une seule photo ou vidéo, donc un carrousel ne peut pas y participer."
         },
         {
           "q": "Puis-je modifier ou supprimer une publication après sa mise en ligne ?",
-          "a": "Vous pouvez supprimer une publication à tout moment : appuyez sur le menu d'options → Supprimer. La modification de la légende est également disponible via Edit Upload."
+          "a": "Oui. Ouvrez le menu d’options de la publication → Modifier pour changer la légende, la description et les tags, ajouter la mention IA, ou modifier la mention de partenariat rémunéré. Les photos et vidéos elles-mêmes ne peuvent pas être remplacées. Pour supprimer, ouvrez le menu d’options → Supprimer. Une publication inscrite dans un Showdown en cours ne peut être ni modifiée ni supprimée avant la fin du Showdown."
         },
         {
           "q": "Qui peut voir mes publications ?",
@@ -172,7 +172,7 @@
         },
         {
           "q": "Que devient mon contenu après l'avoir téléversé ?",
-          "a": "Les photos sont diffusées via Cloudflare Images (CDN global). Les vidéos sont encodées et diffusées via Bunny.net Stream. Cela garantit un chargement rapide partout dans le monde."
+          "a": "Vos photos et vidéos sont stockées et diffusées depuis un réseau mondial, pour se charger rapidement où que soient vos spectateurs. Les nouvelles vidéos sont d’abord traitées pour une lecture fluide — vous pouvez voir « Traitement » pendant un court moment."
         },
         {
           "q": "Mon upload échoue constamment. Que dois-je faire ?",
@@ -181,6 +181,43 @@
         {
           "q": "Puis-je publier du contenu montrant d'autres personnes ?",
           "a": "Vous devez obtenir le consentement de toute personne identifiable dans votre contenu avant de publier. Publier l'image de quelqu'un sans consentement viole nos Community Guidelines."
+        }
+      ]
+    },
+    {
+      "id": "collabs",
+      "articles": [
+        {
+          "q": "Qu’est-ce qu’une collaboration ?",
+          "a": "Une publication créée à deux ou trois. Elle est créditée à toutes les personnes qui y figurent, apparaît sur le profil de chacune (aussi dans leur onglet Collaborations) et touche tous leurs abonnés."
+        },
+        {
+          "q": "Comment inviter quelqu’un à une collaboration ?",
+          "a": "Pendant la création de la publication, à l’étape Détails, ajoutez jusqu’à 2 collaborateurs. Ils reçoivent une invitation et ont 7 jours pour accepter — la publication est en ligne tout de suite sous votre nom et leur nom s’ajoute quand ils acceptent. Vous pouvez inviter toute personne à qui vous pourriez écrire : ni quelqu’un que vous avez bloqué ou qui vous a bloqué, ni une marque."
+        },
+        {
+          "q": "Puis-je inviter quelqu’un qui n’est pas encore sur Spektt ?",
+          "a": "Oui. Au lieu de choisir une personne, utilisez un lien d’invitation pour cette place et partagez-le où vous voulez. Une fois inscrite, la personne ouvre le lien, reçoit l’invitation comme tout le monde et décide de l’accepter ou non. Chaque lien ne sert qu’une fois, dure 7 jours, et vous pouvez l’annuler tant qu’il est ouvert."
+        },
+        {
+          "q": "Comment accepter ou refuser une invitation ?",
+          "a": "Ouvrez l’invitation depuis vos notifications ou la publication elle-même, regardez la publication, puis touchez Accepter ou Refuser. Sans réponse au bout de 7 jours, l’invitation expire (nous vous le rappelons la veille). Refuser laisse simplement la publication à l’autre créateur."
+        },
+        {
+          "q": "Puis-je quitter une collaboration ou retirer quelqu’un ?",
+          "a": "Un collaborateur peut quitter une publication à tout moment : son nom est retiré et elle disparaît de son profil. La personne qui l’a publiée peut annuler une invitation restée sans réponse, ou supprimer la publication."
+        },
+        {
+          "q": "Puis-je ajouter des collaborateurs après la publication ?",
+          "a": "Non. Les collaborateurs sont invités au moment de la publication, pour que personne ne soit ajouté à un travail qu’il n’a pas accepté dès le départ."
+        },
+        {
+          "q": "Qui reçoit le crédit et l’XP ?",
+          "a": "Toutes les personnes créditées reçoivent le crédit complet — collaborer ne divise jamais ce que vous gagnez. Chacun en répond aussi : si une publication en collaboration enfreint les Règles de la communauté, cela peut compter contre chaque créateur crédité."
+        },
+        {
+          "q": "Une publication en collaboration peut-elle participer à un Showdown ?",
+          "a": "Pas encore : un Showdown solo accepte une œuvre d’une seule personne. Des Showdowns en duo sont prévus."
         }
       ]
     },
@@ -209,11 +246,11 @@
         },
         {
           "q": "Y a-t-il des restrictions pour participer ?",
-          "a": "Oui. Deux types de restrictions s'appliquent :\n\nÂge — Les Showdowns, comme tout Spektt, sont réservés aux adultes de 18 ans et plus.\n\nGéographie — Les utilisateurs au Qatar, aux Émirats arabes unis et en Arabie saoudite ne peuvent pas participer à un Showdown. Les Showdowns Premium (prix en argent) sont actuellement ouverts uniquement aux participants nigérians — les paiements sont effectués sur des comptes bancaires nigérians. Si votre région est restreinte, vous verrez un message sur la page du Showdown.\n\nLes juges ne peuvent pas participer aux Showdowns qu'ils évaluent."
+          "a": "Oui. Deux types de restrictions s'appliquent :\n\nÂge — Les Showdowns, comme tout Spektt, sont réservés aux adultes de 18 ans et plus.\n\nGéographie — Les utilisateurs au Qatar, aux Émirats arabes unis et en Arabie saoudite ne peuvent pas participer à un Showdown. Les Showdowns Premium (prix en argent) sont actuellement ouverts uniquement aux participants nigérians — les paiements sont effectués sur des comptes bancaires nigérians. Si votre région est restreinte, vous verrez un message sur la page du Showdown.\n\nLes juges ne peuvent pas participer aux Showdowns qu'ils évaluent.\n\nChaque participation est une seule photo ou vidéo, de vous seul : les carrousels et les publications en collaboration ne peuvent pas participer à un Showdown solo."
         },
         {
-          "q": "L'ordre des participations est-il aléatoire ? Pourquoi vois-je un ordre différent de celui de mon ami ?",
-          "a": "Oui — l'ordre des participations est volontairement randomisé via un mélange déterministe. L'ordre que vous voyez dépend d'une combinaison unique de votre ID utilisateur et de l'ID du Showdown, donc chaque utilisateur voit un ordre différent mais cohérent. Vous verrez toujours le même ordre, mais différent des autres.\n\nCela empêche les créateurs ayant beaucoup d'abonnés d'apparaître toujours en premier et donne à chaque participation une chance équitable de visibilité."
+          "q": "Pourquoi je ne vois pas les participations dans le même ordre que mon ami ?",
+          "a": "Chaque votant voit les participations dans son propre ordre, pour qu’aucune ne soit avantagée simplement parce qu’elle serait toujours en haut. Votre ordre reste le même chaque fois que vous revenez sur ce Showdown."
         },
         {
           "q": "Comment fonctionne le vote ?",
@@ -365,6 +402,47 @@
         {
           "q": "Les remboursements sont-ils disponibles ?",
           "a": "Les demandes de remboursement sont gérées par Apple ou Google. Spektt ne peut pas effectuer de remboursement directement. Contactez Apple Support ou Google Play Support."
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "articles": [
+        {
+          "q": "Que sont les cadeaux ?",
+          "a": "Une façon pour les fans de soutenir directement un créateur. Il existe six cadeaux à prix fixe ; le créateur reçoit l’essentiel de ce que vous payez. Un cadeau est un remerciement — il n’achète rien au créateur, et ce n’est pas un don caritatif."
+        },
+        {
+          "q": "Comment envoyer un cadeau ?",
+          "a": "Ouvrez le profil du créateur et touchez le bouton cadeau à côté de son nom, choisissez un cadeau et payez via l’App Store ou Google Play. Vos reçus se trouvent dans Paramètres → Cadeaux → Envoyés."
+        },
+        {
+          "q": "Qui peut recevoir des cadeaux ?",
+          "a": "Les créateurs dont le compte est en règle et qui partagent un travail original. Une barre de déblocage dans Paramètres → Cadeaux montre ce qu’il reste à faire — par exemple un e-mail vérifié, quelques publications originales et quelques abonnés, et aucun avertissement récent. Spektt peut aussi ouvrir les cadeaux à un créateur. Les marques ne peuvent ni envoyer ni recevoir de cadeaux."
+        },
+        {
+          "q": "Quelle part d’un cadeau revient au créateur ?",
+          "a": "Le store prend d’abord sa commission (en général 15 %). Spektt garde 25 % du reste, et le créateur reçoit le solde. Chaque cadeau et sa répartition sont visibles par le créateur dans Paramètres → Cadeaux → Reçus."
+        },
+        {
+          "q": "Quand et comment les créateurs sont-ils payés ?",
+          "a": "Un cadeau est retenu environ 30 jours, car les stores peuvent encore le rembourser, puis devient disponible. Les paiements sont versés chaque mois une fois votre solde au-dessus du minimum indiqué dans l’application. Au Nigeria, ajoutez vos coordonnées bancaires dans Paramètres → Cadeaux et nous les vérifions avant votre premier paiement ; ailleurs, votre solde s’accumule jusqu’à l’ouverture des paiements dans votre pays."
+        },
+        {
+          "q": "Puis-je me faire rembourser un cadeau ?",
+          "a": "Les remboursements passent par Apple ou Google, selon leurs règles — Spektt ne peut pas les accorder. Un cadeau remboursé est repris sur le solde du créateur."
+        },
+        {
+          "q": "Les cadeaux influencent-ils l’XP, le classement ou les Showdowns ?",
+          "a": "Non. Offrir ou recevoir des cadeaux ne change jamais l’XP, le classement ni le résultat d’un Showdown."
+        },
+        {
+          "q": "Pourquoi je ne vois pas le bouton cadeau sur un profil ?",
+          "a": "La personne n’a peut-être pas encore ouvert les cadeaux, il s’agit peut-être d’une marque, ou l’un de vous a bloqué l’autre."
+        },
+        {
+          "q": "Un cadeau paie-t-il un travail ou un service ?",
+          "a": "Non. Un cadeau est une marque de soutien volontaire. Il ne crée aucun accord, et le créateur ne vous doit rien en retour. Pour engager quelqu’un, passez par « Disponible pour travailler » et les messages."
         }
       ]
     },

@@ -194,6 +194,13 @@ Once verified, you'll go through a short onboarding: enter your date of birth, s
     related: ['getting-started', 'showdowns', 'community-guidelines'],
   },
   {
+    // Answers come from messages/help/help-{locale}.json (added 2026-12-11); none kept here.
+    id: 'collabs',
+    title: 'Collabs',
+    articles: [],
+    related: ['uploads-content', 'your-profile', 'community-guidelines'],
+  },
+  {
     id: 'showdowns',
     title: 'Showdowns',
     articles: [
@@ -453,6 +460,13 @@ If a requirement isn't met yet, the screen shows which one. Once you're eligible
       },
     ],
     related: ['account-settings', 'milestones'],
+  },
+  {
+    // Answers come from messages/help/help-{locale}.json (added 2026-12-11); none kept here.
+    id: 'gifts',
+    title: 'Gifts',
+    articles: [],
+    related: ['subscriptions-pro', 'account-settings', 'your-profile'],
   },
   {
     id: 'messages',

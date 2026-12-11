@@ -135,7 +135,7 @@
         },
         {
           "q": "Is my data safe with Spektt?",
-          "a": "Yes. Your data is stored securely on Google Cloud (Firebase) infrastructure. We never sell your personal data to third parties. Full details at spektt.com/privacy."
+          "a": "Yes. Your data is stored with established cloud providers, encrypted in transit, and only the people and systems that need it can reach it. We never sell your personal data. Full details at spektt.com/privacy."
         },
         {
           "q": "How do I report a bug or give feedback?",
@@ -148,7 +148,7 @@
       "articles": [
         {
           "q": "What types of content can I upload?",
-          "a": "Each post supports one piece of media — a single photo or a single video, selected from your camera roll. Spektt accepts the standard formats your device uses: JPEG and PNG on Android; JPEG, PNG, and HEIC on iOS. For videos, any format your camera stores (MP4, MOV, etc.) is accepted."
+          "a": "Photos and videos from your camera roll — up to 10 in one post, and you can mix both. Standard formats are accepted: JPEG and PNG (and HEIC on iPhone) for photos, and whatever your camera records (MP4, MOV and so on) for videos."
         },
         {
           "q": "Is there a file size, resolution, or length limit?",
@@ -156,15 +156,15 @@
         },
         {
           "q": "How do I upload a post?",
-          "a": "Tap the \"+\" button in the bottom navigation. Choose New Upload, then select the media type (image or video) from your media library. Add a caption and optionally tag a Cluster. Tap \"New Upload\" to publish."
+          "a": "Tap \"+\" in the bottom bar. Pick up to 10 photos or videos (hold and drag to change their order), check them on the Review step, then add a caption, tell us whether AI was used, add a label if it's a paid partnership or your own business, and invite up to 2 collaborators if you made it together. Tap Post."
         },
         {
           "q": "Can I upload multiple photos or videos in one post?",
-          "a": "No — each post is one piece of media: one photo or one video. This keeps the feed clean and consistent."
+          "a": "Yes — up to 10 photos or videos in one post, shown as a carousel people swipe through. One thing to know: a solo Showdown takes a single photo or video, so a carousel can't be entered in one."
         },
         {
           "q": "Can I edit or delete a post after publishing?",
-          "a": "You can delete a post anytime: tap the options menu on the post → Delete. Caption editing is also available via Edit Upload."
+          "a": "Yes. Open the post's options menu → Edit to change the caption, description and tags, add the AI label, or change the paid-partnership label. The photos and videos themselves can't be swapped. To delete, open the options menu → Delete. A post that is in a running Showdown can't be edited or deleted until the Showdown ends."
         },
         {
           "q": "Who can see my posts?",
@@ -172,7 +172,7 @@
         },
         {
           "q": "What happens to my content after I upload it?",
-          "a": "Photos are delivered via Cloudflare Images (global CDN). Videos are encoded and streamed via Bunny.net Stream. This ensures fast loading for viewers anywhere in the world."
+          "a": "Your photos and videos are stored and delivered from a global network, so they load quickly wherever your viewers are. New videos are processed for smooth playback first — you may see \"Processing\" on one for a short while."
         },
         {
           "q": "My upload keeps failing. What should I do?",
@@ -181,6 +181,43 @@
         {
           "q": "Can I post content that shows other people?",
           "a": "You must have consent from any identifiable person in your content before posting. Posting someone's image without consent violates our Community Guidelines."
+        }
+      ]
+    },
+    {
+      "id": "collabs",
+      "articles": [
+        {
+          "q": "What is a collab?",
+          "a": "A post made by two or three creators together. It's credited to everyone on it, shows on each person's profile (in their Collabs tab too), and reaches all of their followers."
+        },
+        {
+          "q": "How do I invite someone to a collab?",
+          "a": "While making the post, in the Details step, add up to 2 collaborators. They get an invite and have 7 days to accept — the post goes live straight away under your name and their name is added when they accept. You can invite anyone you could message: not someone you've blocked or who blocked you, and not a brand."
+        },
+        {
+          "q": "Can I invite someone who isn't on Spektt yet?",
+          "a": "Yes. Instead of picking a person, use an invite link for that slot and share it anywhere. When they sign up and open the link, they get the invite like anyone else and decide whether to accept. Each link works once, lasts 7 days, and you can cancel it while it's open."
+        },
+        {
+          "q": "How do I accept or decline an invite?",
+          "a": "Open the invite from your notifications or the post itself, look at the post, then tap Accept or Decline. If you do nothing for 7 days the invite lapses (we remind you the day before). Declining simply leaves the post as the other creator's."
+        },
+        {
+          "q": "Can I leave a collab or remove someone?",
+          "a": "A collaborator can leave a post at any time: their name comes off and it leaves their profile. The person who posted it can cancel an invite that hasn't been answered yet, or delete the post."
+        },
+        {
+          "q": "Can I add collaborators after posting?",
+          "a": "No. Collaborators are invited when the post is made, so nobody can be added to work they never agreed to at the start."
+        },
+        {
+          "q": "Who gets the credit and XP?",
+          "a": "Everyone on it gets full credit — collaborating never splits what you earn. Everyone also answers for it: if a collab post breaks the Community Guidelines, it can count against every creator credited on it."
+        },
+        {
+          "q": "Can a collab post be entered in a Showdown?",
+          "a": "Not yet: a solo Showdown takes one piece by one person. Showdowns for duos are planned."
         }
       ]
     },
@@ -209,11 +246,11 @@
         },
         {
           "q": "Are there restrictions on who can enter?",
-          "a": "Yes. Two types of restrictions apply:\n\nAge — Showdowns, like all of Spektt, are for adults aged 18 and over.\n\nGeography — Users in Qatar, UAE, and Saudi Arabia cannot enter any Showdown. Premium Showdowns (cash prizes) are currently open to Nigerian participants only — prize payments are made to Nigerian bank accounts. If your region is restricted, you'll see a notice on the Showdown's detail page.\n\nJudges cannot enter Showdowns they are assigned to judge."
+          "a": "Yes. Two types of restrictions apply:\n\nAge — Showdowns, like all of Spektt, are for adults aged 18 and over.\n\nGeography — Users in Qatar, UAE, and Saudi Arabia cannot enter any Showdown. Premium Showdowns (cash prizes) are currently open to Nigerian participants only — prize payments are made to Nigerian bank accounts. If your region is restricted, you'll see a notice on the Showdown's detail page.\n\nJudges cannot enter Showdowns they are assigned to judge.\n\nEach entry is one photo or one video by you alone: carousels and collab posts can't be entered in a solo Showdown."
         },
         {
-          "q": "Is the order of entries random? Why do I see entries in a different order than my friend?",
-          "a": "Yes — entry order is intentionally randomised using a deterministic shuffle. The order you see is based on a unique combination of your user ID and the Showdown ID, so every user sees a different consistent order. You'll always see the same order yourself, but it's different from what anyone else sees.\n\nThis prevents entries from creators with large followings from always appearing first and gives every entry a fair chance at visibility."
+          "q": "Why do I see entries in a different order than my friend?",
+          "a": "Every voter sees the entries in their own order, so no entry gets an advantage just from always sitting at the top. Your order stays the same each time you come back to that Showdown."
         },
         {
           "q": "How does voting work?",
@@ -365,6 +402,47 @@
         {
           "q": "Are refunds available?",
           "a": "Refund requests are handled by Apple or Google. Spektt cannot issue refunds directly. Contact Apple Support or Google Play Support for refund requests."
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "articles": [
+        {
+          "q": "What are gifts?",
+          "a": "A way for fans to support a creator directly. There are six gifts at fixed prices; the creator receives most of what you pay. A gift is a thank-you — it doesn't buy anything from the creator, and it isn't a charity donation."
+        },
+        {
+          "q": "How do I send a gift?",
+          "a": "Open the creator's profile and tap the gift button next to their name, pick a gift and pay through the App Store or Google Play. You'll find your receipts in Settings → Gifts → Sent."
+        },
+        {
+          "q": "Who can receive gifts?",
+          "a": "Creators whose accounts are in good standing and who share original work. An unlock bar in Settings → Gifts shows what's still needed — for example a verified email, some original posts and a few followers, and no recent strikes. Spektt can also open gifts for a creator. Brands can't send or receive gifts."
+        },
+        {
+          "q": "How much of a gift does the creator get?",
+          "a": "The app store takes its fee first (usually 15%). Spektt keeps 25% of what's left, and the creator gets the rest. Each gift and its split are shown to the creator in Settings → Gifts → Received."
+        },
+        {
+          "q": "When and how do creators get paid?",
+          "a": "A gift is held for about 30 days, because stores can still refund it, then becomes available. Payouts go out monthly once your balance passes the minimum shown in the app. In Nigeria, add your bank details in Settings → Gifts and we verify them before your first payout; elsewhere your balance builds up until payouts open in your country."
+        },
+        {
+          "q": "Can I get a refund on a gift?",
+          "a": "Refunds go through Apple or Google, under their rules — Spektt can't issue them. A refunded gift is taken back from the creator's balance."
+        },
+        {
+          "q": "Do gifts affect XP, rankings or Showdowns?",
+          "a": "No. Giving or receiving gifts never changes XP, the Leaderboard or any Showdown result."
+        },
+        {
+          "q": "Why can't I see the gift button on someone's profile?",
+          "a": "They may not have gifts open yet, you may be viewing a brand, or one of you has blocked the other."
+        },
+        {
+          "q": "Is a gift a payment for work or a service?",
+          "a": "No. A gift is a voluntary show of support. It doesn't create any agreement, and the creator owes you nothing in return. To hire someone, use Open to work and messages instead."
         }
       ]
     },
