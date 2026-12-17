@@ -5,7 +5,7 @@
       "articles": [
         {
           "q": "What is Spektt?",
-          "a": "Spektt is a platform built for creatives — photographers, videographers, 3D animators, sound engineers, digital artists, and more — to share their work, compete in Showdowns, grow their audience, and get discovered. Whether you're showcasing your portfolio, entering competitions to win prizes, or finding your creative community through Clusters, Spektt is built for you."
+          "a": "Spektt is a global platform for creatives — photographers, videographers, 3D animators, sound engineers, digital artists and more — to share their work, find their community, meet brands and get hired. Join Clusters built around your craft or your city, build a portfolio brands can find, switch on Open to work to receive paid-work inquiries, and enter Showdowns when you want to compete."
         },
         {
           "q": "How do I create an account?",
@@ -37,11 +37,11 @@
         },
         {
           "q": "What are brand accounts?",
-          "a": "Companies can join Spektt as brands: choose \"I'm a brand\" when you sign up. Spektt verifies every brand before its page goes live, by confirming a work email at the brand's own website, and a verified brand shows a gold badge. Brands can sponsor cash Showdowns (Spektt still runs them and chooses the judges) and send inquiries about paid work to creators who are Open to work. Brands can't enter or vote in Showdowns, join Clusters or earn XP. The Brand Terms are at spektt.com/brand-terms."
+          "a": "Companies can join Spektt as brands: choose \"I'm a brand\" when you sign up. Spektt verifies every brand before its page goes live — usually by confirming a work email at the brand's own website — and a verified brand shows a gold badge. Brands can sponsor cash Showdowns (Spektt still runs them and chooses the judges) and send inquiries about paid work to creators who are Open to work. Brands can't enter or vote in Showdowns, join Clusters, earn XP, send or receive gifts, or be credited as a collaborator on a creator's post. The Brand Terms are at spektt.com/brand-terms."
         },
         {
           "q": "What are Articles?",
-          "a": "Short stories Spektt's team writes about creators on the platform: their work, how they make it and what they learned. Find them in the Articles section of the Explore tab. Nobody pays to be featured, and we only feature a creator with their consent. How we choose: spektt.com/featured-creators."
+          "a": "Short stories Spektt's team writes about creators on the platform: their work, how they make it and what they learned. Find them in the Articles section of the Explore tab. An article can feature up to three creators who made something together, and each of them agrees before it's published. Spektt also writes brand spotlights about verified brands, labelled \"Paid partnership\" when the brand gave Spektt anything for it. Nobody pays to be featured in an article about a creator. How we choose: spektt.com/featured-creators."
         }
       ]
     },
@@ -50,7 +50,7 @@
       "articles": [
         {
           "q": "What's on my Spektt profile?",
-          "a": "Your profile shows your display name, username, creative category, location, and profile photo, along with your follower/following count and total views. Below that are tabs for your content: Uploads, Spotlights, Awards, Collections, Milestones, and Bookmarks. Visitors to your profile can see your Uploads, Spotlights, and Awards tabs; Milestones and Bookmarks are visible only to you."
+          "a": "Your profile shows your display name, username, creative category, location, and profile photo, along with your follower/following count and total views. Below that are tabs for your content: Uploads, Spotlights, Collabs, Awards, Collections, Milestones, and Bookmarks. Visitors to your profile can see your Uploads, Spotlights, Collabs and Awards tabs; Collections, Milestones and Bookmarks are visible only to you."
         },
         {
           "q": "How do I edit my profile?",
@@ -119,11 +119,15 @@
         },
         {
           "q": "How do I manage my notifications?",
-          "a": "Settings → Account → Notifications Settings. Toggle push notifications on or off for: follows, comments, likes, Showdown updates, Cluster activity, DMs, and more."
+          "a": "Settings → Account Settings → Notification Settings. Switch each kind on or off: likes, comments, replies, mentions, new followers, messages, brand inquiries, gifts received, Showdown phases and results, Cluster showdowns, and Announcements from Spektt (off unless you turn it on). Collab invites, gift payouts, account, safety and prize notices are always on."
+        },
+        {
+          "q": "How do I filter my notifications?",
+          "a": "Open Notifications and use the tabs at the top: All, Posts, Collabs, Gifts, Showdowns, Clusters, People and Account. Each tab shows only that kind; All shows everything."
         },
         {
           "q": "How do I delete my account?",
-          "a": "Settings → Account → Delete Account. This starts a 30-day grace period — your account is deactivated but not erased. Log back in within 30 days to fully restore it. After 30 days, your profile, uploads, messages and Cluster memberships are permanently deleted and cannot be recovered; comments are anonymised, and a minimal account record is kept (see our Privacy Policy). Your profile photo is deleted too. Entries in Showdowns that haven't reached results are withdrawn; an entry in a Showdown that was already decided stays in its results as \"Deleted User\", with no name or photo. Your uploads stay visible during the 30 days."
+          "a": "Settings → Account Settings → Delete Account. This starts a 30-day grace period — your account is deactivated but not erased. Log back in within 30 days to fully restore it. After 30 days, your profile, uploads, messages and Cluster memberships are permanently deleted and cannot be recovered; comments are anonymised, and a minimal account record is kept (see our Privacy Policy). Your profile photo is deleted too. Entries in Showdowns that haven't reached results are withdrawn; an entry in a Showdown that was already decided stays in its results as \"Deleted User\", with no name or photo. On another creator's collab post, your credit stays as \"Deleted User\" (the post is theirs). Gift money: what's already available is paid with the next payout if your payout details are verified, whatever the minimum; money still on hold, or all of it if your payout details aren't verified, is given up. Your uploads stay visible during the 30 days."
         },
         {
           "q": "I forgot my password. How do I reset it?",
@@ -156,7 +160,7 @@
         },
         {
           "q": "How do I upload a post?",
-          "a": "Tap \"+\" in the bottom bar. Pick up to 10 photos or videos (hold and drag to change their order), check them on the Review step, then add a caption, tell us whether AI was used, add a label if it's a paid partnership or your own business, and invite up to 2 collaborators if you made it together. Tap Post."
+          "a": "Tap \"+\" in the bottom bar. Media: pick up to 10 photos or videos (hold and drag to change their order). Details: first answer \"Did you use AI to make this?\" — Yes or No, it's required — then add a caption, description and tags, invite up to 2 collaborators if you made it together, and add a label if it's a paid partnership or your own business. Review: check everything, then tap Post."
         },
         {
           "q": "Can I upload multiple photos or videos in one post?",
@@ -197,7 +201,7 @@
         },
         {
           "q": "Can I invite someone who isn't on Spektt yet?",
-          "a": "Yes. Instead of picking a person, use an invite link for that slot and share it anywhere. When they sign up and open the link, they get the invite like anyone else and decide whether to accept. Each link works once, lasts 7 days, and you can cancel it while it's open."
+          "a": "Yes. Instead of picking a person, use an invite link for that slot and share it anywhere. When they sign up and open the link, they get the invite like anyone else and decide whether to accept. Each link works once, lasts 7 days, and you can cancel it while it's open. A link stops working while the person who made it is suspended or leaving Spektt."
         },
         {
           "q": "How do I accept or decline an invite?",
@@ -319,7 +323,7 @@
         },
         {
           "q": "What can a Cluster admin do?",
-          "a": "As a Cluster admin you can:\n• Run Cluster Showdowns (Pulse), and invite a verified brand to sponsor a cash one\n• Remove posts that violate the Cluster rules\n• Ban members from the Cluster\n• Temporarily suspend members\n• Appoint moderators to help manage the community\n• Pin posts to the top of the Cluster feed\n• Archive the Cluster\n• Transfer admin rights to another member"
+          "a": "As a Cluster admin you can:\n• Run Cluster Showdowns (Pulse), and invite a verified brand to sponsor a cash one\n• Remove posts that violate the Cluster rules\n• Ban members from the Cluster\n• Temporarily suspend members\n• Appoint moderators once the Cluster has 50 members — 2 at first, up to 20 as it grows. A moderator who leaves the Cluster stops being one\n• Pin posts to the top of the Cluster feed\n• Archive the Cluster\n• Transfer admin rights to another member in good standing"
         },
         {
           "q": "Can a Cluster run more than one Showdown at a time?",
@@ -418,7 +422,7 @@
         },
         {
           "q": "Who can receive gifts?",
-          "a": "Creators whose accounts are in good standing and who share original work. An unlock bar in Settings → Gifts shows what's still needed — for example a verified email, some original posts and a few followers, and no recent strikes. Spektt can also open gifts for a creator. Brands can't send or receive gifts."
+          "a": "Creators whose accounts are in good standing and who share original work. An unlock bar in Settings → Gifts shows what's still needed — for example a verified email, some original posts and a few followers, and no recent strikes. Spektt can also open gifts for a creator. In Nigeria, the gift button appears once your payout details are verified. We tell you when your gift button goes live, and if your payout details need fixing. Brands can't send or receive gifts."
         },
         {
           "q": "How much of a gift does the creator get?",
@@ -427,6 +431,10 @@
         {
           "q": "When and how do creators get paid?",
           "a": "A gift is held for about 30 days, because stores can still refund it, then becomes available. Payouts go out monthly once your balance passes the minimum shown in the app. In Nigeria, add your bank details in Settings → Gifts and we verify them before your first payout; elsewhere your balance builds up until payouts open in your country."
+        },
+        {
+          "q": "What happens to my gift money if I delete my account?",
+          "a": "Money that's already available is paid with the next payout if your payout details are verified, whatever the minimum. Money still on hold, or all of it if your payout details aren't verified or we don't pay out where you live yet, is given up. Delete Account shows what you'd keep before you confirm."
         },
         {
           "q": "Can I get a refund on a gift?",
@@ -438,7 +446,7 @@
         },
         {
           "q": "Why can't I see the gift button on someone's profile?",
-          "a": "They may not have gifts open yet, you may be viewing a brand, or one of you has blocked the other."
+          "a": "They may not have gifts open yet — in Nigeria, the button also waits until their payout details are verified — you may be viewing a brand, or one of you has blocked the other."
         },
         {
           "q": "Is a gift a payment for work or a service?",
@@ -521,11 +529,11 @@
       "articles": [
         {
           "q": "What are the Spektt Community Guidelines?",
-          "a": "Spektt is a community built on respect, authenticity, and creative excellence. We prohibit:\n• Hateful, discriminatory, or abusive content\n• Harassment or bullying of any user\n• Non-consensual use of other people's images or likeness\n• Spam or artificially inflated engagement\n• Copyright infringement or plagiarism\n• Graphic violence or sexually explicit content\n• Impersonation of other users or brands\n• Cheating in Showdowns (vote manipulation, duplicate entries, coordinated voting rings)\n\nViolations may result in content removal, account suspension, or permanent ban."
+          "a": "Spektt is a community built on respect, authenticity, and creative excellence. We prohibit:\n• Hateful, discriminatory, or abusive content\n• Harassment or bullying of any user\n• Non-consensual use of other people's images or likeness\n• Spam or artificially inflated engagement\n• Copyright infringement or plagiarism\n• Graphic violence or sexually explicit content\n• Impersonation of other users or brands\n• Cheating in Showdowns (vote manipulation, duplicate entries, coordinated voting rings)\n• Self-gifting or arranged gifting\n\nViolations may result in content removal, account suspension, or permanent ban."
         },
         {
           "q": "How do I report a user or content?",
-          "a": "Tap the options menu on any post, comment, Showdown entry, or profile and select \"Report.\" Choose the reason that best describes the violation. Our moderation team reviews all reports."
+          "a": "Tap the options menu on any post, comment, message, Showdown entry, or profile and select \"Report.\" Choose the reason that best describes the violation. Our moderation team reviews all reports."
         },
         {
           "q": "How do I report a Showdown entry I believe is plagiarised?",

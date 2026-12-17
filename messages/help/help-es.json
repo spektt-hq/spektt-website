@@ -5,7 +5,7 @@
       "articles": [
         {
           "q": "¿Qué es Spektt?",
-          "a": "Spektt es una plataforma creada para creativos — fotógrafos, videógrafos, animadores 3D, ingenieros de sonido, artistas digitales y más — para compartir su trabajo, competir en Showdowns, hacer crecer su audiencia y ser descubiertos. Ya sea que estés mostrando tu portafolio, participando en competiciones para ganar premios o encontrando tu comunidad creativa a través de Clusters, Spektt está hecha para ti."
+          "a": "Spektt es una plataforma global para creativos — fotógrafos, videógrafos, animadores 3D, ingenieros de sonido, artistas digitales y más — para compartir su trabajo, encontrar su comunidad, conocer marcas y conseguir trabajo. Únete a Clusters creados en torno a tu oficio o tu ciudad, crea un portafolio que las marcas puedan encontrar, activa «Disponible para trabajar» para recibir consultas de trabajo pagado y participa en Showdowns cuando quieras competir."
         },
         {
           "q": "¿Cómo creo una cuenta?",
@@ -37,11 +37,11 @@
         },
         {
           "q": "¿Qué son las cuentas de marca?",
-          "a": "Las empresas pueden unirse a Spektt como marcas: elige «Soy una marca» al registrarte. Spektt verifica cada marca antes de que su página sea visible, confirmando un correo de trabajo en el sitio web de la propia marca, y una marca verificada muestra una insignia dorada. Las marcas pueden patrocinar Showdowns con premios en efectivo (Spektt los sigue organizando y elige a los jueces) y enviar consultas sobre trabajo remunerado a los creadores Disponibles para trabajar. Las marcas no pueden participar ni votar en Showdowns, unirse a Clusters ni ganar XP. Las Condiciones para marcas están en spektt.com/brand-terms."
+          "a": "Las empresas pueden unirse a Spektt como marcas: elige «Soy una marca» al registrarte. Spektt verifica cada marca antes de que su página sea visible — normalmente confirmando un correo de trabajo en el sitio web de la marca — y una marca verificada muestra una insignia dorada. Las marcas pueden patrocinar Showdowns con premios en efectivo (Spektt los sigue organizando y elige a los jueces) y enviar consultas de trabajo pagado a creadores «Disponible para trabajar». Las marcas no pueden participar ni votar en Showdowns, unirse a Clusters, ganar XP, enviar ni recibir regalos, ni figurar como colaboradoras en la publicación de un creador. Las Condiciones para marcas están en spektt.com/brand-terms."
         },
         {
           "q": "¿Qué son los Artículos?",
-          "a": "Historias breves que el equipo de Spektt escribe sobre creadores de la plataforma: su trabajo, cómo lo hacen y lo que aprendieron. Encuéntralas en la sección Artículos de la pestaña Explorar. Nadie paga por aparecer, y solo presentamos a un creador con su consentimiento. Cómo elegimos: spektt.com/featured-creators."
+          "a": "Historias cortas que el equipo de Spektt escribe sobre creadores de la plataforma: su trabajo, cómo lo hacen y lo que han aprendido. Encuéntralas en la sección Artículos de la pestaña Explorar. Un artículo puede destacar hasta tres creadores que hicieron algo juntos, y cada uno da su acuerdo antes de publicarse. Spektt también escribe sobre marcas verificadas (marcas destacadas), con la etiqueta «Colaboración de pago» cuando la marca dio algo a Spektt. Nadie paga por aparecer en un artículo sobre un creador. Cómo elegimos: spektt.com/featured-creators."
         }
       ]
     },
@@ -50,7 +50,7 @@
       "articles": [
         {
           "q": "¿Qué hay en mi perfil de Spektt?",
-          "a": "Tu perfil muestra tu nombre visible, nombre de usuario, categoría creativa, ubicación y foto de perfil, junto con tu número de seguidores/seguidos y visualizaciones totales. Debajo hay pestañas para tu contenido: Uploads, Spotlights, Awards, Collections, Milestones y Bookmarks. Los visitantes de tu perfil pueden ver tus Uploads, Spotlights y Awards; Milestones y Bookmarks solo los ves tú."
+          "a": "Tu perfil muestra tu nombre, tu nombre de usuario, tu categoría creativa, tu ubicación y tu foto de perfil, junto con tus seguidores/seguidos y tus vistas totales. Debajo están las pestañas de tu contenido: Publicaciones, Spotlights, Colaboraciones, Premios, Colecciones, Hitos y Marcadores. Quienes visitan tu perfil ven las pestañas Publicaciones, Spotlights, Colaboraciones y Premios; Colecciones, Hitos y Marcadores solo los ves tú."
         },
         {
           "q": "¿Cómo edito mi perfil?",
@@ -119,11 +119,15 @@
         },
         {
           "q": "¿Cómo gestiono mis notificaciones?",
-          "a": "Settings → Account → Notifications Settings. Activa o desactiva notificaciones push para: follows, comentarios, likes, actualizaciones de Showdown, actividad de Cluster, DMs y más."
+          "a": "Configuración → Configuración de la cuenta → Configuración de notificaciones. Activa o desactiva cada tipo: me gusta, comentarios, respuestas, menciones, nuevos seguidores, mensajes, consultas de marcas, regalos recibidos, fases y resultados de Showdowns, Showdowns de Cluster y los anuncios de Spektt (desactivados salvo que los actives). Las invitaciones a colaborar, los pagos de regalos y los avisos de cuenta, seguridad y premios están siempre activados."
+        },
+        {
+          "q": "¿Cómo filtro mis notificaciones?",
+          "a": "Abre Notificaciones y usa las pestañas de arriba: Todos, Publicaciones, Colaboraciones, Regalos, Showdowns, Clusters, Personas y Cuenta. Cada pestaña muestra solo ese tipo; Todos lo muestra todo."
         },
         {
           "q": "¿Cómo elimino mi cuenta?",
-          "a": "Settings → Account → Delete Account. Esto inicia un período de gracia de 30 días — tu cuenta se desactiva pero no se elimina. Vuelve a iniciar sesión dentro de 30 días para restaurarla completamente. Después de 30 días, tu perfil, subidas, mensajes y membresías de Cluster se eliminan permanentemente y no se pueden recuperar; los comentarios se anonimizan y se conserva un registro de cuenta mínimo (consulta nuestra Política de Privacidad). Tu foto de perfil también se elimina. Tus participaciones en Showdowns que aún no tienen resultados se retiran; una participación en un Showdown ya decidido permanece en sus resultados como «Deleted User», sin nombre ni foto. Tus publicaciones siguen visibles durante esos 30 días."
+          "a": "Configuración → Configuración de la cuenta → Eliminar cuenta. Esto inicia un periodo de gracia de 30 días: tu cuenta se desactiva pero no se borra. Vuelve a iniciar sesión dentro de esos 30 días para restaurarla por completo. Pasados los 30 días, tu perfil, publicaciones, mensajes y membresías de Clusters se eliminan para siempre y no se pueden recuperar; tus comentarios se anonimizan y se conserva un registro mínimo de la cuenta (consulta nuestra Política de privacidad). Tu foto de perfil también se elimina. Tus participaciones en Showdowns que aún no tienen resultados se retiran; una participación en un Showdown ya decidido se queda en sus resultados como «Usuario eliminado», sin nombre ni foto. En la publicación colaborativa de otro creador, tu crédito queda como «Usuario eliminado» (la publicación es suya). Dinero de regalos: lo que ya está disponible se paga con el siguiente pago si tus datos de pago están verificados, sea cual sea el mínimo; el dinero aún retenido, o todo si tus datos de pago no están verificados, se pierde. Tus publicaciones siguen visibles durante los 30 días."
         },
         {
           "q": "Olvidé mi contraseña. ¿Cómo la restablezco?",
@@ -156,7 +160,7 @@
         },
         {
           "q": "¿Cómo subo una publicación?",
-          "a": "Toca «+» en la barra inferior. Elige hasta 10 fotos o vídeos (mantén pulsado y arrastra para cambiar el orden), revísalos en el paso de Revisión, añade un texto, indica si se usó IA, añade una etiqueta si es una colaboración pagada o tu propio negocio, e invita hasta 2 colaboradores si lo hicisteis juntos. Toca Publicar."
+          "a": "Toca «+» en la barra inferior. Medios: elige hasta 10 fotos o videos (mantén pulsado y arrastra para cambiar su orden). Detalles: primero responde «¿Has usado IA para hacer esto?» — Sí o No, es obligatorio — y luego añade un pie de foto, una descripción y etiquetas, invita hasta 2 colaboradores si lo hicisteis juntos y añade una etiqueta si es una colaboración de pago o tu propio negocio. Revisión: comprueba todo y toca Publicar."
         },
         {
           "q": "¿Puedo subir varias fotos o videos en una sola publicación?",
@@ -197,7 +201,7 @@
         },
         {
           "q": "¿Puedo invitar a alguien que aún no está en Spektt?",
-          "a": "Sí. En lugar de elegir a una persona, usa un enlace de invitación para ese hueco y compártelo donde quieras. Cuando se registre y abra el enlace, recibirá la invitación como cualquiera y decidirá si acepta. Cada enlace sirve una vez, dura 7 días y puedes cancelarlo mientras esté abierto."
+          "a": "Sí. En lugar de elegir a una persona, usa un enlace de invitación para ese lugar y compártelo donde quieras. Cuando se registre y abra el enlace, recibirá la invitación como cualquier otra persona y decidirá si la acepta. Cada enlace funciona una vez, dura 7 días y puedes cancelarlo mientras esté abierto. Un enlace deja de funcionar mientras la persona que lo creó esté suspendida o dejando Spektt."
         },
         {
           "q": "¿Cómo acepto o rechazo una invitación?",
@@ -319,7 +323,7 @@
         },
         {
           "q": "¿Qué puede hacer un administrador de Cluster?",
-          "a": "Como administrador puedes:\n• Ejecutar Showdowns de Cluster (Pulse), e invitar a una marca verificada a patrocinar uno con premios en efectivo\n• Eliminar publicaciones que violen las reglas\n• Banear miembros\n• Suspender temporalmente miembros\n• Asignar moderadores\n• Fijar publicaciones\n• Archivar el Cluster\n• Transferir la administración a otro miembro"
+          "a": "Como administrador de un Cluster puedes:\n• Organizar Showdowns de Cluster (Pulse) e invitar a una marca verificada a patrocinar uno con premio en efectivo\n• Quitar publicaciones que incumplan las normas del Cluster\n• Expulsar miembros del Cluster\n• Suspender miembros temporalmente\n• Nombrar moderadores cuando el Cluster tenga 50 miembros: 2 al principio y hasta 20 a medida que crece. Un moderador que deja el Cluster deja de serlo\n• Fijar publicaciones arriba del feed del Cluster\n• Archivar el Cluster\n• Transferir los derechos de administrador a otro miembro con la cuenta en regla"
         },
         {
           "q": "¿Puede un Cluster tener más de un Showdown a la vez?",
@@ -418,7 +422,7 @@
         },
         {
           "q": "¿Quién puede recibir regalos?",
-          "a": "Los creadores con la cuenta en regla que comparten trabajo original. Una barra de desbloqueo en Configuración → Regalos muestra lo que falta — por ejemplo un correo verificado, algunas publicaciones originales y algunos seguidores, y ninguna sanción reciente. Spektt también puede abrir los regalos a un creador. Las marcas no pueden enviar ni recibir regalos."
+          "a": "Creadores con la cuenta en regla que comparten trabajo original. Una barra de desbloqueo en Configuración → Regalos muestra lo que aún falta — por ejemplo un correo verificado, algunas publicaciones originales, algunos seguidores y ninguna advertencia reciente. Spektt también puede abrir los regalos para un creador. En Nigeria, el botón de regalo aparece cuando tus datos de pago están verificados. Te avisamos cuando tu botón de regalo está activo y si tus datos de pago necesitan corrección. Las marcas no pueden enviar ni recibir regalos."
         },
         {
           "q": "¿Cuánto de un regalo recibe el creador?",
@@ -427,6 +431,10 @@
         {
           "q": "¿Cuándo y cómo cobran los creadores?",
           "a": "Un regalo queda retenido unos 30 días, porque las tiendas aún pueden reembolsarlo, y después pasa a estar disponible. Los pagos se hacen cada mes cuando tu saldo supera el mínimo indicado en la app. En Nigeria, añade tus datos bancarios en Configuración → Regalos y los verificamos antes de tu primer pago; en otros países tu saldo se acumula hasta que abramos los pagos allí."
+        },
+        {
+          "q": "¿Qué pasa con el dinero de mis regalos si elimino mi cuenta?",
+          "a": "El dinero ya disponible se paga con el siguiente pago si tus datos de pago están verificados, sea cual sea el mínimo. El dinero aún retenido, o todo si tus datos de pago no están verificados o aún no pagamos donde vives, se pierde. La pantalla Eliminar cuenta te muestra lo que conservarías antes de confirmar."
         },
         {
           "q": "¿Puedo pedir el reembolso de un regalo?",
@@ -438,7 +446,7 @@
         },
         {
           "q": "¿Por qué no veo el botón de regalo en un perfil?",
-          "a": "Puede que aún no tenga los regalos abiertos, que sea una marca, o que uno de los dos haya bloqueado al otro."
+          "a": "Puede que aún no tenga los regalos abiertos — en Nigeria, el botón también espera a que sus datos de pago estén verificados —, que estés viendo una marca o que uno de los dos haya bloqueado al otro."
         },
         {
           "q": "¿Un regalo es un pago por un trabajo o un servicio?",
@@ -521,11 +529,11 @@
       "articles": [
         {
           "q": "¿Cuáles son las Normas de la Comunidad de Spektt?",
-          "a": "Spektt es una comunidad basada en el respeto, la autenticidad y la excelencia creativa. Prohibimos:\n• Contenido de odio, discriminatorio o abusivo\n• Acoso o intimidación a cualquier usuario\n• Uso no consentido de imágenes o identidad de otras personas\n• Spam o engagement manipulado artificialmente\n• Infracción de derechos de autor o plagio\n• Violencia gráfica o contenido sexual explícito\n• Suplantación de otros usuarios o marcas\n• Trampas en Showdowns (manipulación de votos, entradas duplicadas, redes de votación coordinadas)\n\nLas violaciones pueden resultar en eliminación de contenido, suspensión o prohibición permanente de la cuenta."
+          "a": "Spektt es una comunidad basada en el respeto, la autenticidad y la excelencia creativa. Prohibimos:\n• Contenido de odio, discriminatorio o abusivo\n• Acoso o intimidación a cualquier usuario\n• Uso no consentido de imágenes o identidad de otras personas\n• Spam o engagement manipulado artificialmente\n• Infracción de derechos de autor o plagio\n• Violencia gráfica o contenido sexual explícito\n• Suplantación de otros usuarios o marcas\n• Trampas en Showdowns (manipulación de votos, entradas duplicadas, redes de votación coordinadas)\n• Regalos a uno mismo o concertados\n\nLas violaciones pueden resultar en eliminación de contenido, suspensión o prohibición permanente de la cuenta."
         },
         {
           "q": "¿Cómo reporto a un usuario o contenido?",
-          "a": "Toca el menú de opciones en cualquier publicación, comentario, entrada de Showdown o perfil y selecciona \"Report.\" Elige la razón que mejor describa la violación. Nuestro equipo de moderación revisa todos los reportes."
+          "a": "Toca el menú de opciones en cualquier publicación, comentario, mensaje, entrada de Showdown o perfil y selecciona \"Report.\" Elige la razón que mejor describa la violación. Nuestro equipo de moderación revisa todos los reportes."
         },
         {
           "q": "¿Cómo reporto una entrada de Showdown que creo que es plagio?",
