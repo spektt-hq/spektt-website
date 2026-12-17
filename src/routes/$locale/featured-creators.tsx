@@ -82,6 +82,7 @@ function FeaturedCreatorsRoute() {
                 </>
               ))}
             />
+            <p>{d.whyMany}</p>
           </Section>
 
           <Section title={d.whoTitle}>
@@ -97,6 +98,10 @@ function FeaturedCreatorsRoute() {
             <Bullets items={d.consent} />
             <p>{d.consentAfter}</p>
             <p>{d.disclosure}</p>
+          </Section>
+
+          <Section title={d.brandTitle}>
+            <p>{d.brand}</p>
           </Section>
 
           <Section title={d.liveTitle}>

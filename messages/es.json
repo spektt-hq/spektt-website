@@ -251,13 +251,14 @@
         "text": "personas de Spektt nos pidieron que escribiéramos sobre ti."
       }
     ],
+    "whyMany": "Varios creadores: un artículo puede destacar hasta tres creadores que hicieron una obra juntos. Cada uno da primero su acuerdo, y el motivo es siempre «Elegido por el equipo de Spektt» o «Nominado por miembros»: un puesto o un logro pertenece a una sola persona.",
     "whoTitle": "A quién podemos destacar",
     "who": [
       "A cualquier persona en Spektt, de cualquier país y cualquier oficio: fotografía, videografía, animación 3D, ingeniería de sonido, arte digital.",
       "Debes tener 18 años o más. No destacamos a nadie más joven ni mostramos su trabajo o su perfil en un artículo.",
       "Tu cuenta debe estar en regla: ni suspendida, ni bloqueada, ni en proceso de eliminación.",
       "El trabajo que mostramos debe ser tuyo y original.",
-      "Las cuentas de marcas y empresas no aparecen en estos artículos."
+      "Las marcas no aparecen junto a los creadores. Una marca verificada puede tener su propio artículo, una marca destacada, con su acuerdo (ver abajo)."
     ],
     "notTitle": "Qué impide que te destaquemos",
     "not": [
@@ -272,8 +273,10 @@
       "cada imagen de tu trabajo que mostramos,",
       "cada cita tuya que usamos."
     ],
-    "consentAfter": "Si algo cambia antes de publicarse, te volvemos a preguntar. Nadie paga por aparecer, y Spektt no acepta pagos por estos artículos: no son anuncios.",
+    "consentAfter": "Si algo cambia antes de publicarse, te volvemos a preguntar. Nadie paga por aparecer en un artículo sobre un creador, y Spektt no acepta pagos por estos artículos: no son anuncios.",
     "disclosure": "Si quien escribe te conoce personalmente, el artículo lo indica en una nota breve sobre el texto.",
+    "brandTitle": "Marcas destacadas",
+    "brand": "A veces Spektt escribe sobre una marca verificada por sí sola: lo que hace y cómo trabaja con creadores. La marca da primero su acuerdo, y se aplica el mismo plazo de 30 días. Si la marca dio algo a Spektt a cambio (dinero, productos o un acuerdo), el artículo dice «Colaboración de pago» arriba, con lo que se dio; si no, dice «Marca destacada». Esa línea nunca se quita de un artículo publicado.",
     "liveTitle": "Cuando se publica tu artículo",
     "live": "Recibes una notificación en la app: «Apareces en un artículo de Spektt». El artículo muestra tu nombre, un enlace a tu perfil y un botón Seguir. Los lectores pueden comentarlo, y nuestras herramientas habituales de denuncia y bloqueo se aplican a esos comentarios.",
     "nominateTitle": "Nomina a alguien",

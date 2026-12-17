@@ -251,13 +251,14 @@
         "text": "des membres de Spektt nous ont demandé d'écrire sur vous."
       }
     ],
+    "whyMany": "Plusieurs créateurs : un article peut mettre en avant jusqu'à trois créateurs qui ont réalisé une œuvre ensemble. Chacun d'eux donne d'abord son accord, et le motif est toujours « Choisi par l'équipe Spektt » ou « Proposé par les membres » : un classement ou une étape franchie appartient à une seule personne.",
     "whoTitle": "Qui peut être mis en avant",
     "who": [
       "Toute personne sur Spektt, dans n'importe quel pays et n'importe quel métier : photographie, vidéographie, animation 3D, ingénierie du son, art numérique.",
       "Vous devez avoir 18 ans ou plus. Nous ne mettons en avant personne de plus jeune et ne montrons ni son travail ni son profil dans un article.",
       "Votre compte doit être en règle : ni suspendu, ni banni, ni en cours de suppression.",
       "Le travail que nous montrons doit être votre propre travail original.",
-      "Les comptes de marques et d'entreprises ne sont pas mis en avant dans ces articles."
+      "Les marques ne sont pas mises en avant aux côtés des créateurs. Une marque vérifiée peut avoir son propre article, une mise en avant de marque, avec son accord (voir ci-dessous)."
     ],
     "notTitle": "Ce qui empêche d'être mis en avant",
     "not": [
@@ -272,8 +273,10 @@
       "chaque image de votre travail que nous montrons,",
       "chaque citation de vous que nous utilisons."
     ],
-    "consentAfter": "Si quelque chose change avant la publication, nous vous redemandons. Personne ne paie pour être mis en avant, et Spektt n'accepte aucun paiement pour ces articles : ce ne sont pas des publicités.",
+    "consentAfter": "Si quelque chose change avant la publication, nous vous redemandons. Personne ne paie pour être mis en avant dans un article sur un créateur, et Spektt n'accepte aucun paiement pour ces articles : ce ne sont pas des publicités.",
     "disclosure": "Si l'auteur vous connaît personnellement, l'article le précise dans une courte note au-dessus du texte.",
+    "brandTitle": "Mises en avant de marques",
+    "brand": "Spektt écrit parfois sur une marque vérifiée seule : ce qu'elle fabrique et comment elle travaille avec les créateurs. La marque donne d'abord son accord, et le même délai de 30 jours s'applique. Si la marque a donné quelque chose à Spektt en échange (de l'argent, des produits ou un accord), l'article indique « Partenariat rémunéré » en haut, avec ce qui a été donné ; sinon, il indique « Mise en avant de marque ». Cette mention n'est jamais retirée d'un article publié.",
     "liveTitle": "Quand votre article est publié",
     "live": "Vous recevez une notification dans l'application : « Vous apparaissez dans un article de Spektt ». L'article affiche votre nom, un lien vers votre profil et un bouton S'abonner. Les lecteurs peuvent le commenter, et nos outils habituels de signalement et de blocage s'appliquent à ces commentaires.",
     "nominateTitle": "Proposer quelqu'un",

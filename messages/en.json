@@ -251,13 +251,14 @@
         "text": "people on Spektt asked us to write about you."
       }
     ],
+    "whyMany": "More than one creator: an article can feature up to three creators who made a piece together. Each of them agrees first, and the reason is always \"Chosen by the Spektt team\" or \"Nominated by members\": a placement or a milestone belongs to one person.",
     "whoTitle": "Who can be featured",
     "who": [
       "Anyone on Spektt, in any country and any craft: photography, videography, 3D animation, sound engineering, digital art.",
       "You must be 18 or over. We don't feature anyone younger, or show their work or profile in an article.",
       "Your account must be in good standing: not suspended, banned or being deleted.",
       "The work we show must be your own original work.",
-      "Brand and company accounts aren't featured in these articles."
+      "Brands aren't featured alongside creators. A verified brand can have an article of its own, a brand spotlight, with its agreement (below)."
     ],
     "notTitle": "What keeps someone from being featured",
     "not": [
@@ -272,8 +273,10 @@
       "every image of your work we show,",
       "every quote we use from you."
     ],
-    "consentAfter": "If anything changes before it goes out, we ask again. Nobody pays to be featured, and Spektt doesn't take payment for these articles: they aren't ads.",
+    "consentAfter": "If anything changes before it goes out, we ask again. Nobody pays to be featured in an article about a creator, and Spektt takes no payment for these articles: they aren't ads.",
     "disclosure": "If the writer knows you personally, the article says so, in a short note above the story.",
+    "brandTitle": "Brand spotlights",
+    "brand": "Spektt sometimes writes about a verified brand on its own: what it makes and how it works with creators. The brand agrees first, and the same 30-day spacing applies. If the brand gave Spektt anything for it (money, products or a deal), the article says \"Paid partnership\" at the top, with what was given; otherwise it says \"Brand spotlight\". That line is never removed from a published article.",
     "liveTitle": "When your article goes live",
     "live": "You get a notification in the app: \"You're featured in a Spektt article\". The article shows your name, a link to your profile and a Follow button. Readers can comment on it, and our usual reporting and blocking tools apply to those comments.",
     "nominateTitle": "Nominate someone",
