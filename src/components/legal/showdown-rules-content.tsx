@@ -88,6 +88,7 @@ export default function ShowdownRulesContent({
             <p className='privacy-policy-text mt-3'>{d.s6.c}</p>
             <p className='privacy-policy-text mt-3'>{d.s6.d}</p>
             <p className='privacy-policy-text mt-3'>{d.s6.e}</p>
+            <p className='privacy-policy-text mt-3'>{d.s6.f}</p>
             <p className='privacy-policy-text mt-3'>{d.s6.reserve}</p>
           </section>
 
