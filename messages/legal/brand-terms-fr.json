@@ -1,6 +1,6 @@
 {
   "title": "Conditions pour les marques",
-  "lastUpdated": "Dernière mise à jour : November 26th, 2026",
+  "lastUpdated": "Dernière mise à jour : December 17th, 2026",
   "intro": [
     "Les présentes Conditions pour les marques s'appliquent aux entreprises qui utilisent Spektt en tant que marque (« Marque », « vous »), en complément des Conditions générales de Spektt (spektt.com/terms) et de sa Politique de confidentialité (spektt.com/privacy). Spektt est exploité par Axlume Tech Limited (« Spektt », « nous »), immatriculée auprès de la Corporate Affairs Commission de la République fédérale du Nigeria.",
     "Si les présentes Conditions pour les marques et les Conditions générales divergent sur un point concernant les comptes de marque ou les Showdowns de marque, les présentes Conditions pour les marques s'appliquent."
@@ -21,8 +21,8 @@
       "paras": [],
       "items": [
         "Nous envoyons un code à 6 chiffres à votre adresse e-mail professionnelle. Le confirmer prouve que vous recevez le courrier sur le domaine de la marque.",
-        "Nous vérifions aussi si le nom de la marque est proche de celui d'une marque connue et à quelle date le domaine du site a été enregistré. Si le nom est proche d'une marque connue, ou si le domaine a moins de 6 mois ou si son âge ne peut pas être confirmé, une personne de Spektt examine la demande, généralement sous 2 jours ouvrables. Sinon, la marque est vérifiée dès la confirmation de l'e-mail.",
-        "Une marque vérifiée affiche un badge doré à côté de son nom partout sur Spektt. Le badge signifie que Spektt a confirmé le contrôle du domaine e-mail de la marque ; ce n'est pas une approbation de la marque, de ses produits ou de ses affirmations.",
+        "Nous vérifions aussi si le nom de la marque est proche de celui d'une marque connue et à quelle date le domaine du site a été enregistré. Si le nom est proche d'une marque connue, ou si le domaine a moins de 6 mois ou si son âge ne peut pas être confirmé, une personne de Spektt examine la demande, généralement sous 2 jours ouvrables. Sinon, la marque est vérifiée dès la confirmation de l'e-mail. Si une marque ne peut pas recevoir le code, une personne de Spektt peut la confirmer autrement.",
+        "Une marque vérifiée affiche un badge doré à côté de son nom partout sur Spektt. Le badge signifie que Spektt a confirmé la marque, généralement par le contrôle de son domaine e-mail ; ce n'est pas une approbation de la marque, de ses produits ou de ses affirmations.",
         "Si nous refusons une demande, nous vous en indiquons la raison. Vous pouvez la corriger et redemander depuis l'application (trois demandes par compte au total), ou faire appel d'un refus sous 3 jours ouvrables par e-mail à safety@spektt.com.",
         "Votre site web et votre e-mail professionnel sont fixés une fois la marque vérifiée. Passer à un nouveau domaine nécessite une nouvelle vérification (contactez support@spektt.com). Un nouveau nom de marque est vérifié à nouveau ; un nom proche d'une autre marque connue est refusé."
       ]
@@ -32,7 +32,7 @@
       "items": [],
       "paras": [
         "Une marque vérifiée peut tenir une page de marque publique (logo, nom, secteur, À propos, site web), publier du contenu comme des briefs et des supports de campagne, suivre des créateurs et présenter des Showdowns (section 5).",
-        "Un compte de marque ne peut pas participer ni voter aux Showdowns ; créer ni rejoindre des Clusters ; gagner de l'XP, des badges ou une place au classement ; acheter Spektt Pro ; ni ouvrir une conversation privée ordinaire. Son seul moyen de contacter un créateur est une demande de marque (ci-dessous). Tant qu'elle n'est pas vérifiée, la page d'une marque n'est visible que par la marque, et celle-ci ne peut ni publier, ni suivre, ni apparaître dans la recherche.",
+        "Un compte de marque ne peut pas participer ni voter aux Showdowns ; créer ni rejoindre des Clusters ; envoyer ni recevoir de cadeaux ; être créditée comme collaboratrice sur la publication d'un créateur ; gagner de l'XP, des badges ou une place au classement ; acheter Spektt Pro ; ni ouvrir une conversation privée ordinaire. Son seul moyen de contacter un créateur est une demande de marque (ci-dessous). Tant qu'elle n'est pas vérifiée, la page d'une marque n'est visible que par la marque, et celle-ci ne peut ni publier, ni suivre, ni apparaître dans la recherche.",
         "La Console privée d'une marque vérifiée lui permet d'enregistrer des créateurs, des publications et des Showdowns (seule la marque les voit ; personne n'est prévenu) et de consulter un rapport pour chaque Showdown qu'elle présente : participations, vues, votes après les résultats et nombre de participants par ville, jamais leur identité."
       ]
     },

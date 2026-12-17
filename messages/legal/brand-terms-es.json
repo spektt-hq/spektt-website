@@ -1,6 +1,6 @@
 {
   "title": "Condiciones para marcas",
-  "lastUpdated": "Última actualización: November 26th, 2026",
+  "lastUpdated": "Última actualización: December 17th, 2026",
   "intro": [
     "Estas Condiciones para marcas se aplican a las empresas que usan Spektt como marca («Marca», «usted»), además de los Términos y Condiciones generales de Spektt (spektt.com/terms) y su Política de Privacidad (spektt.com/privacy). Spektt es operado por Axlume Tech Limited («Spektt», «nosotros»), registrada ante la Corporate Affairs Commission de la República Federal de Nigeria.",
     "Si estas Condiciones para marcas y los Términos generales difieren en algo sobre las cuentas de marca o los Showdowns de marca, se aplican estas Condiciones para marcas."
@@ -21,8 +21,8 @@
       "paras": [],
       "items": [
         "Enviamos un código de 6 dígitos a su correo de trabajo. Confirmarlo demuestra que puede recibir correo en el dominio de la marca.",
-        "También comprobamos si el nombre de la marca se parece al de una marca conocida y cuándo se registró el dominio del sitio. Si el nombre se parece al de una marca conocida, o el dominio tiene menos de 6 meses o no se puede confirmar su antigüedad, una persona de Spektt revisa la solicitud, normalmente en un plazo de 2 días hábiles. En caso contrario, la marca queda verificada en cuanto se confirma el correo.",
-        "Una marca verificada muestra una insignia dorada junto a su nombre en todo Spektt. La insignia significa que Spektt confirmó el control del dominio de correo de la marca; no es un respaldo de la marca, sus productos ni sus afirmaciones.",
+        "También comprobamos si el nombre de la marca se parece al de una marca conocida y cuándo se registró el dominio del sitio. Si el nombre se parece al de una marca conocida, o el dominio tiene menos de 6 meses o no se puede confirmar su antigüedad, una persona de Spektt revisa la solicitud, normalmente en un plazo de 2 días hábiles. En caso contrario, la marca queda verificada en cuanto se confirma el correo. Si una marca no puede recibir el código, una persona de Spektt puede confirmarla de otra forma.",
+        "Una marca verificada muestra una insignia dorada junto a su nombre en todo Spektt. La insignia significa que Spektt confirmó la marca, normalmente mediante el control de su dominio de correo; no es un respaldo de la marca, sus productos ni sus afirmaciones.",
         "Si rechazamos una solicitud, le explicamos por qué. Puede corregirla y volver a solicitarla desde la aplicación (tres solicitudes por cuenta en total), o apelar el rechazo en un plazo de 3 días hábiles por correo a safety@spektt.com.",
         "Su sitio web y su correo de trabajo quedan fijados una vez verificada la marca. Cambiar a un nuevo dominio requiere una nueva verificación (escriba a support@spektt.com). Un nuevo nombre de marca se vuelve a comprobar; un nombre parecido al de otra marca conocida se rechaza."
       ]
@@ -32,7 +32,7 @@
       "items": [],
       "paras": [
         "Una marca verificada puede mantener una página de marca pública (logotipo, nombre, sector, Acerca de, sitio web), publicar contenido como briefs y material de campaña, seguir a creadores y presentar Showdowns (sección 5).",
-        "Una cuenta de marca no puede participar ni votar en Showdowns; crear ni unirse a Clusters; ganar XP, insignias ni un puesto en la clasificación; comprar Spektt Pro; ni iniciar un mensaje directo ordinario. Su única forma de contactar con un creador es una consulta (abajo). Hasta que se verifique, la página de una marca solo la ve la propia marca, que no puede publicar, seguir ni aparecer en las búsquedas.",
+        "Una cuenta de marca no puede participar ni votar en Showdowns; crear ni unirse a Clusters; enviar ni recibir regalos; figurar como colaboradora en la publicación de un creador; ganar XP, insignias ni un puesto en la clasificación; comprar Spektt Pro; ni iniciar un mensaje directo ordinario. Su única forma de contactar con un creador es una consulta (abajo). Hasta que se verifique, la página de una marca solo la ve la propia marca, que no puede publicar, seguir ni aparecer en las búsquedas.",
         "La Consola privada de una marca verificada le permite guardar creadores, publicaciones y Showdowns (solo la marca los ve; no se avisa a nadie) y ver un informe de cada Showdown que presenta: participaciones, vistas, votos tras los resultados y cuántos participantes hay por ciudad, nunca quiénes."
       ]
     },

@@ -1,6 +1,6 @@
 {
   "title": "Brand Terms",
-  "lastUpdated": "Last Updated: November 26th, 2026",
+  "lastUpdated": "Last Updated: December 17th, 2026",
   "intro": [
     "These Brand Terms apply to companies that use Spektt as a brand (\"Brand\", \"you\"), on top of Spektt's general Terms and Conditions (spektt.com/terms) and Privacy Policy (spektt.com/privacy). Spektt is operated by Axlume Tech Limited (\"Spektt\", \"we\", \"us\"), registered with the Corporate Affairs Commission of the Federal Republic of Nigeria.",
     "If these Brand Terms and the general Terms disagree on something about brand accounts or brand Showdowns, these Brand Terms apply."
@@ -21,8 +21,8 @@
       "paras": [],
       "items": [
         "We email a 6-digit code to your work email. Confirming it proves you can receive mail at the brand's domain.",
-        "We also check whether the brand name is close to a well-known brand and when the website's domain was registered. If the name is close to a well-known brand, or the domain is under 6 months old or its age cannot be confirmed, a person at Spektt reviews the application, usually within 2 business days. Otherwise the brand is verified as soon as the email is confirmed.",
-        "A verified brand shows a gold badge beside its name everywhere on Spektt. The badge means Spektt confirmed control of the brand's email domain; it is not an endorsement of the brand, its products or its claims.",
+        "We also check whether the brand name is close to a well-known brand and when the website's domain was registered. If the name is close to a well-known brand, or the domain is under 6 months old or its age cannot be confirmed, a person at Spektt reviews the application, usually within 2 business days. Otherwise the brand is verified as soon as the email is confirmed. Where a brand can't receive the code, a person at Spektt may confirm the brand another way.",
+        "A verified brand shows a gold badge beside its name everywhere on Spektt. The badge means Spektt confirmed the brand, usually through control of its email domain; it is not an endorsement of the brand, its products or its claims.",
         "If we reject an application we tell you why. You may fix it and apply again from the app (three applications per account in all), or appeal a rejection within 3 business days by email to safety@spektt.com.",
         "Your website and work email are fixed once verified. Moving to a new domain is a new verification (contact support@spektt.com). A new brand name is checked again; a name close to a different well-known brand is refused."
       ]
@@ -31,7 +31,7 @@
       "heading": "3. What a Brand Account Can and Cannot Do",
       "paras": [
         "A verified brand can keep a public brand page (logo, name, industry, About, website), post work such as briefs and campaign material, follow creators, and present Showdowns (section 5).",
-        "A brand account cannot enter or vote in Showdowns; create or join Clusters; earn XP, badges or a leaderboard place; buy Spektt Pro; or start an ordinary direct message. Its only way to contact a creator is an inquiry (below). Until verified, a brand's page is visible only to the brand, and it cannot post, follow or appear in search.",
+        "A brand account cannot enter or vote in Showdowns; create or join Clusters; send or receive gifts; be credited as a collaborator on a creator's post; earn XP, badges or a leaderboard place; buy Spektt Pro; or start an ordinary direct message. Its only way to contact a creator is an inquiry (below). Until verified, a brand's page is visible only to the brand, and it cannot post, follow or appear in search.",
         "A verified brand's private Console lets it save creators, posts and Showdowns (only the brand sees them; nobody is told) and see a report for each Showdown it presents: entries, views, votes after results, and how many entrants come from each city, never who."
       ],
       "items": []
