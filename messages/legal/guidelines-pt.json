@@ -1,8 +1,8 @@
 {
   "pageTitle": "Diretrizes da comunidade",
   "effectiveDate": "Data de entrada em vigor: 12 de agosto de 2026",
-  "lastUpdated": "Última atualização: 19 de novembro de 2026",
-  "intro": "O Spektt foi criado para criativos — fotógrafos, videógrafos, animadores 3D, engenheiros de som e artistas digitais — para partilharem trabalho real e competirem de forma justa. Estas diretrizes existem para que a plataforma continue a valer a pena.",
+  "lastUpdated": "Última atualização: 17 de dezembro de 2026",
+  "intro": "O Spektt foi criado para criativos — fotógrafos, videógrafos, animadores 3D, engenheiros de som e artistas digitais — para partilharem trabalho real, encontrarem a sua comunidade, conhecerem marcas e serem contratados. Estas diretrizes existem para que a plataforma continue a valer a pena.",
   "appliesTo": "Aplicam-se em todo o Spektt: publicações, Spotlights, comentários, legendas, perfis, publicações de Clusters, participações em Showdowns e mensagens diretas.",
   "ageNote": "Tem de ter 18 anos ou mais para usar o Spektt.",
   "toc": {
@@ -70,7 +70,8 @@
       "Nada de participações duplicadas ou a partir de várias contas",
       "Não anuncie prémios que não vai atribuir",
       "Nada de júris viciados",
-      "Não explore um erro do sistema para obter vantagem — denuncie-o"
+      "Não explore um erro do sistema para obter vantagem — denuncie-o",
+      "Nada de presentes a si próprio nem presentes combinados. Os presentes ligados a isso são retidos ou revertidos, e a conta pode perder os presentes."
     ],
     "note": "Os problemas de integridade de um Showdown podem ser denunciados diretamente no Showdown."
   },
@@ -102,7 +103,7 @@
   },
   "s9": {
     "heading": "9. Como funcionam as denúncias",
-    "intro": "Toque no menu de opções em qualquer publicação, comentário, Showdown, participação ou perfil e selecione Denunciar; depois escolha o motivo mais adequado. As denúncias são analisadas por pessoas reais, não apenas por sistemas automáticos.",
+    "intro": "Toque no menu de opções em qualquer publicação, comentário, mensagem, Showdown, participação ou perfil e selecione Denunciar; depois escolha o motivo mais adequado. As denúncias são analisadas por pessoas reais, não apenas por sistemas automáticos.",
     "tableIntro": "Prazos de análise, por gravidade:",
     "tableHeadSeverity": "Gravidade",
     "tableHeadExamples": "Exemplos",
@@ -124,7 +125,8 @@
       "Suspensão — 7 dias, 14 dias, 30 dias ou permanente. Uma suspensão temporária termina automaticamente quando expira. Enquanto durar, não pode usar a aplicação. Enviamos-lhe um e-mail quando uma suspensão começa (o motivo e quando termina) e outro quando termina.",
       "Banimento permanente — para as infrações mais graves ou repetidas."
     ],
-    "clusterNote": "Separadamente, um administrador ou moderador de Cluster pode remover a sua publicação do Cluster dele ou excluí-lo desse Cluster, sem que isso afete a sua conta Spektt."
+    "clusterNote": "Separadamente, um administrador ou moderador de Cluster pode remover a sua publicação do Cluster dele ou excluí-lo desse Cluster, sem que isso afete a sua conta Spektt.",
+    "collabNote": "Publicações colaborativas: um aviso sobre uma publicação feita em conjunto aplica-se a todas as pessoas creditadas nela."
   },
   "s11": {
     "heading": "11. Recursos",

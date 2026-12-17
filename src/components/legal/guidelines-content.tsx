@@ -142,6 +142,7 @@ export default function GuidelinesContent({ d }: { d: GuidelinesDictionary }) {
               {d.s10.items.map((item, i) => <li key={i} className='privacy-policy-text'>{item}</li>)}
             </ol>
             <p className='privacy-policy-text mt-3'>{d.s10.clusterNote}</p>
+            <p className='privacy-policy-text mt-3'>{d.s10.collabNote}</p>
           </section>
 
           {/* 11. Appealing */}

@@ -1,8 +1,8 @@
 {
   "pageTitle": "Règles de la communauté",
   "effectiveDate": "Date d'entrée en vigueur : 12 août 2026",
-  "lastUpdated": "Dernière mise à jour : 19 novembre 2026",
-  "intro": "Spektt est conçu pour les créatifs — photographes, vidéastes, animateurs 3D, ingénieurs du son et artistes numériques — afin de partager un vrai travail et de concourir loyalement. Ces règles existent pour que la plateforme reste un endroit où il vaut la peine de publier.",
+  "lastUpdated": "Dernière mise à jour : 17 décembre 2026",
+  "intro": "Spektt est conçu pour les créatifs — photographes, vidéastes, animateurs 3D, ingénieurs du son et artistes numériques — afin de partager un vrai travail, trouver leur communauté, rencontrer des marques et être recrutés. Ces règles existent pour que la plateforme reste un endroit où il vaut la peine de publier.",
   "appliesTo": "Elles s'appliquent partout sur Spektt : publications, Spotlights, commentaires, légendes, profils, publications de Clusters, participations aux Showdowns et messages privés.",
   "ageNote": "Vous devez avoir 18 ans ou plus pour utiliser Spektt.",
   "toc": {
@@ -70,7 +70,8 @@
       "Pas de participations en double ni via plusieurs comptes",
       "Ne promettez pas des prix que vous n'attribuerez pas",
       "Pas de jury truqué",
-      "N'exploitez pas un bug à votre avantage — signalez-le plutôt"
+      "N'exploitez pas un bug à votre avantage — signalez-le plutôt",
+      "Pas de cadeaux à soi-même ni de cadeaux organisés. Les cadeaux concernés sont retenus ou annulés, et le compte peut perdre l'accès aux cadeaux."
     ],
     "note": "Les problèmes d'intégrité d'un Showdown peuvent être signalés directement depuis le Showdown."
   },
@@ -102,7 +103,7 @@
   },
   "s9": {
     "heading": "9. Comment fonctionne le signalement",
-    "intro": "Appuyez sur le menu d'options d'une publication, d'un commentaire, d'un Showdown, d'une participation ou d'un profil et sélectionnez Signaler, puis choisissez le motif le plus adapté. Les signalements sont examinés par de vraies personnes, et pas uniquement par des systèmes automatisés.",
+    "intro": "Appuyez sur le menu d'options d'une publication, d'un commentaire, d'un message, d'un Showdown, d'une participation ou d'un profil et sélectionnez Signaler, puis choisissez le motif le plus adapté. Les signalements sont examinés par de vraies personnes, et pas uniquement par des systèmes automatisés.",
     "tableIntro": "Nos délais d'examen, par niveau de gravité :",
     "tableHeadSeverity": "Gravité",
     "tableHeadExamples": "Exemples",
@@ -124,7 +125,8 @@
       "Suspension — 7 jours, 14 jours, 30 jours ou définitive. Une suspension à durée déterminée prend fin automatiquement à son expiration. Pendant la suspension, vous ne pouvez pas utiliser l'application. Nous vous écrivons par e-mail au début d'une suspension (pourquoi, et quand elle prend fin), puis à sa fin.",
       "Bannissement définitif — pour les infractions les plus graves ou répétées."
     ],
-    "clusterNote": "Par ailleurs, un administrateur ou un modérateur de Cluster peut retirer votre publication de son Cluster ou vous en exclure, sans que cela n'affecte votre compte Spektt."
+    "clusterNote": "Par ailleurs, un administrateur ou un modérateur de Cluster peut retirer votre publication de son Cluster ou vous en exclure, sans que cela n'affecte votre compte Spektt.",
+    "collabNote": "Publications collaboratives : un avertissement concernant une publication réalisée à plusieurs s'applique à toutes les personnes créditées."
   },
   "s11": {
     "heading": "11. Faire appel",

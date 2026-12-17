@@ -1,8 +1,8 @@
 {
   "pageTitle": "Community Guidelines",
   "effectiveDate": "Effective Date: August 12th, 2026",
-  "lastUpdated": "Last Updated: November 19th, 2026",
-  "intro": "Spektt is built for creatives — photographers, videographers, 3D animators, sound engineers, and digital artists — to share real work and compete fairly. These guidelines exist so the platform stays worth posting to.",
+  "lastUpdated": "Last Updated: December 17th, 2026",
+  "intro": "Spektt is built for creatives — photographers, videographers, 3D animators, sound engineers, and digital artists — to share real work, find their community, meet brands and get hired. These guidelines exist so the platform stays worth posting to.",
   "appliesTo": "They apply everywhere on Spektt: uploads, Spotlights, comments, captions, profiles, Cluster posts, Showdown entries, and direct messages.",
   "ageNote": "You must be 18 or older to use Spektt.",
   "toc": {
@@ -70,7 +70,8 @@
       "No duplicate or multi-account entries",
       "No advertising prizes you will not award",
       "No rigged judging",
-      "No exploiting a bug for advantage — report it instead"
+      "No exploiting a bug for advantage — report it instead",
+      "No self-gifting or arranged gifting. Gifts tied to it are held or reversed, and the account can lose gifts."
     ],
     "note": "Showdown integrity issues can be reported directly on the Showdown."
   },
@@ -102,7 +103,7 @@
   },
   "s9": {
     "heading": "9. How reporting works",
-    "intro": "Tap the options menu on any post, comment, Showdown, Showdown entry, or profile and select Report, then choose the reason that fits best. Reports are reviewed by real people, not only by automated systems.",
+    "intro": "Tap the options menu on any post, comment, message, Showdown, Showdown entry, or profile and select Report, then choose the reason that fits best. Reports are reviewed by real people, not only by automated systems.",
     "tableIntro": "How quickly we review, by severity:",
     "tableHeadSeverity": "Severity",
     "tableHeadExamples": "Examples",
@@ -124,7 +125,8 @@
       "Suspension — 7 days, 14 days, 30 days, or permanent. A timed suspension lifts automatically when it expires. While suspended you cannot use the app. We email you when a suspension starts (why, and when it ends) and again when it ends.",
       "Permanent ban — for the most serious violations, or repeated ones."
     ],
-    "clusterNote": "Separately, a Cluster admin or moderator can remove your post from their Cluster or remove you from that Cluster, without affecting your Spektt account."
+    "clusterNote": "Separately, a Cluster admin or moderator can remove your post from their Cluster or remove you from that Cluster, without affecting your Spektt account.",
+    "collabNote": "Collab posts: a warning over a post made together reaches everyone credited on it."
   },
   "s11": {
     "heading": "11. Appealing",
